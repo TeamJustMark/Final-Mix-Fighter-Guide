@@ -1,0 +1,711 @@
+{
+  "fighters": 86,
+  "moves": 2943,
+  "withClip": 2768,
+  "withoutMatchedClip": [
+    [
+      "Mario",
+      "Z Air"
+    ],
+    [
+      "Mario",
+      "Directional Air Dodge"
+    ],
+    [
+      "Luigi",
+      "Directional Air Dodge"
+    ],
+    [
+      "Dr. Mario",
+      "Z Air"
+    ],
+    [
+      "Dr. Mario",
+      "Directional Air Dodge"
+    ],
+    [
+      "Peach",
+      "Z Air"
+    ],
+    [
+      "Peach",
+      "Directional Air Dodge"
+    ],
+    [
+      "Daisy",
+      "Z Air"
+    ],
+    [
+      "Daisy",
+      "Directional Air Dodge"
+    ],
+    [
+      "Rosalina & Luma",
+      "Z Air"
+    ],
+    [
+      "Rosalina & Luma",
+      "Directional Air Dodge"
+    ],
+    [
+      "Bowser",
+      "Z Air"
+    ],
+    [
+      "Bowser",
+      "Directional Air Dodge"
+    ],
+    [
+      "Bowser Jr.",
+      "Z Air"
+    ],
+    [
+      "Bowser Jr.",
+      "Directional Air Dodge"
+    ],
+    [
+      "Piranha Plant",
+      "Footstooled Attack"
+    ],
+    [
+      "Piranha Plant",
+      "Z Air"
+    ],
+    [
+      "Piranha Plant",
+      "Directional Air Dodge"
+    ],
+    [
+      "Yoshi",
+      "Z Air"
+    ],
+    [
+      "Yoshi",
+      "Directional Air Dodge"
+    ],
+    [
+      "Wario",
+      "Z Air"
+    ],
+    [
+      "Wario",
+      "Directional Air Dodge"
+    ],
+    [
+      "Donkey Kong",
+      "Z Air"
+    ],
+    [
+      "Donkey Kong",
+      "Directional Air Dodge"
+    ],
+    [
+      "Diddy Kong",
+      "Z Air"
+    ],
+    [
+      "Diddy Kong",
+      "Directional Air Dodge"
+    ],
+    [
+      "King K. Rool",
+      "Z Air"
+    ],
+    [
+      "King K. Rool",
+      "Directional Air Dodge"
+    ],
+    [
+      "Banjo & Kazooie",
+      "Z Air"
+    ],
+    [
+      "Banjo & Kazooie",
+      "Directional Air Dodge"
+    ],
+    [
+      "Villager",
+      "Z Air"
+    ],
+    [
+      "Villager",
+      "Directional Air Dodge"
+    ],
+    [
+      "Isabelle",
+      "Directional Air Dodge"
+    ],
+    [
+      "Link",
+      "Z Air"
+    ],
+    [
+      "Link",
+      "Directional Air Dodge"
+    ],
+    [
+      "Young Link",
+      "Directional Air Dodge"
+    ],
+    [
+      "Toon Link",
+      "Directional Air Dodge"
+    ],
+    [
+      "Zelda",
+      "Z Air"
+    ],
+    [
+      "Zelda",
+      "Directional Air Dodge"
+    ],
+    [
+      "Sheik",
+      "Z Air"
+    ],
+    [
+      "Sheik",
+      "Directional Air Dodge"
+    ],
+    [
+      "Ganondorf",
+      "Z Air"
+    ],
+    [
+      "Ganondorf",
+      "Directional Air Dodge"
+    ],
+    [
+      "Samus",
+      "Directional Air Dodge"
+    ],
+    [
+      "Zero Suit Samus",
+      "Directional Air Dodge"
+    ],
+    [
+      "Ridley",
+      "Z Air"
+    ],
+    [
+      "Ridley",
+      "Directional Air Dodge"
+    ],
+    [
+      "Dark Samus",
+      "Directional Air Dodge"
+    ],
+    [
+      "Kirby",
+      "Z Air"
+    ],
+    [
+      "Kirby",
+      "Directional Air Dodge"
+    ],
+    [
+      "Meta Knight",
+      "Z Air"
+    ],
+    [
+      "Meta Knight",
+      "Directional Air Dodge"
+    ],
+    [
+      "King Dedede",
+      "Z Air"
+    ],
+    [
+      "King Dedede",
+      "Directional Air Dodge"
+    ],
+    [
+      "Fox",
+      "Z Air"
+    ],
+    [
+      "Fox",
+      "Directional Air Dodge"
+    ],
+    [
+      "Falco",
+      "Z Air"
+    ],
+    [
+      "Falco",
+      "Directional Air Dodge"
+    ],
+    [
+      "Wolf",
+      "Z Air"
+    ],
+    [
+      "Wolf",
+      "Directional Air Dodge"
+    ],
+    [
+      "Ness",
+      "Z Air"
+    ],
+    [
+      "Ness",
+      "Directional Air Dodge"
+    ],
+    [
+      "Lucas",
+      "Directional Air Dodge"
+    ],
+    [
+      "Pikachu",
+      "Z Air"
+    ],
+    [
+      "Pikachu",
+      "Directional Air Dodge"
+    ],
+    [
+      "Pichu",
+      "Z Air"
+    ],
+    [
+      "Pichu",
+      "Directional Air Dodge"
+    ],
+    [
+      "Jigglypuff",
+      "Z Air"
+    ],
+    [
+      "Jigglypuff",
+      "Directional Air Dodge"
+    ],
+    [
+      "Mewtwo",
+      "Z Air"
+    ],
+    [
+      "Mewtwo",
+      "Directional Air Dodge"
+    ],
+    [
+      "Squirtle",
+      "Z Air"
+    ],
+    [
+      "Squirtle",
+      "Directional Air Dodge"
+    ],
+    [
+      "Ivysaur",
+      "Directional Air Dodge"
+    ],
+    [
+      "Charizard",
+      "Z Air"
+    ],
+    [
+      "Charizard",
+      "Directional Air Dodge"
+    ],
+    [
+      "Lucario",
+      "Z Air"
+    ],
+    [
+      "Lucario",
+      "Directional Air Dodge"
+    ],
+    [
+      "Greninja",
+      "Z Air"
+    ],
+    [
+      "Greninja",
+      "Directional Air Dodge"
+    ],
+    [
+      "Incineroar",
+      "Z Air"
+    ],
+    [
+      "Incineroar",
+      "Directional Air Dodge"
+    ],
+    [
+      "Marth",
+      "Z Air"
+    ],
+    [
+      "Marth",
+      "Directional Air Dodge"
+    ],
+    [
+      "Roy",
+      "Z Air"
+    ],
+    [
+      "Roy",
+      "Directional Air Dodge"
+    ],
+    [
+      "Ike",
+      "Z Air"
+    ],
+    [
+      "Ike",
+      "Directional Air Dodge"
+    ],
+    [
+      "Robin",
+      "Z Air"
+    ],
+    [
+      "Robin",
+      "Directional Air Dodge"
+    ],
+    [
+      "Chrom",
+      "Z Air"
+    ],
+    [
+      "Chrom",
+      "Directional Air Dodge"
+    ],
+    [
+      "Lucina",
+      "Z Air"
+    ],
+    [
+      "Lucina",
+      "Directional Air Dodge"
+    ],
+    [
+      "Corrin",
+      "Z Air"
+    ],
+    [
+      "Corrin",
+      "Directional Air Dodge"
+    ],
+    [
+      "Byleth",
+      "Directional Air Dodge"
+    ],
+    [
+      "Captain Falcon",
+      "Z Air"
+    ],
+    [
+      "Captain Falcon",
+      "Directional Air Dodge"
+    ],
+    [
+      "Ice Climbers",
+      "Z Air"
+    ],
+    [
+      "Ice Climbers",
+      "Directional Air Dodge"
+    ],
+    [
+      "Mr. Game & Watch",
+      "Forward Special"
+    ],
+    [
+      "Mr. Game & Watch",
+      "Z Air"
+    ],
+    [
+      "Mr. Game & Watch",
+      "Directional Air Dodge"
+    ],
+    [
+      "Pit",
+      "Z Air"
+    ],
+    [
+      "Pit",
+      "Directional Air Dodge"
+    ],
+    [
+      "Dark Pit",
+      "Z Air"
+    ],
+    [
+      "Dark Pit",
+      "Directional Air Dodge"
+    ],
+    [
+      "Palutena",
+      "Z Air"
+    ],
+    [
+      "Palutena",
+      "Directional Air Dodge"
+    ],
+    [
+      "Olimar",
+      "Z Air"
+    ],
+    [
+      "Olimar",
+      "Directional Air Dodge"
+    ],
+    [
+      "R.O.B.",
+      "Z Air"
+    ],
+    [
+      "R.O.B.",
+      "Directional Air Dodge"
+    ],
+    [
+      "Wii Fit Trainer",
+      "Z Air"
+    ],
+    [
+      "Wii Fit Trainer",
+      "Directional Air Dodge"
+    ],
+    [
+      "Little Mac",
+      "Z Air"
+    ],
+    [
+      "Little Mac",
+      "Directional Air Dodge"
+    ],
+    [
+      "Shulk",
+      "Z Air"
+    ],
+    [
+      "Shulk",
+      "Directional Air Dodge"
+    ],
+    [
+      "Pyra",
+      "Z Air"
+    ],
+    [
+      "Pyra",
+      "Directional Air Dodge"
+    ],
+    [
+      "Mythra",
+      "Z Air"
+    ],
+    [
+      "Mythra",
+      "Directional Air Dodge"
+    ],
+    [
+      "Duck Hunt",
+      "Z Air"
+    ],
+    [
+      "Duck Hunt",
+      "Directional Air Dodge"
+    ],
+    [
+      "Inkling",
+      "Z Air"
+    ],
+    [
+      "Inkling",
+      "Directional Air Dodge"
+    ],
+    [
+      "Min Min",
+      "Forward Special"
+    ],
+    [
+      "Min Min",
+      "Directional Air Dodge"
+    ],
+    [
+      "Snake",
+      "Z Air"
+    ],
+    [
+      "Snake",
+      "Directional Air Dodge"
+    ],
+    [
+      "Simon",
+      "Directional Air Dodge"
+    ],
+    [
+      "Richter",
+      "Directional Air Dodge"
+    ],
+    [
+      "Sonic",
+      "Z Air"
+    ],
+    [
+      "Sonic",
+      "Directional Air Dodge"
+    ],
+    [
+      "Bayonetta",
+      "Z Air"
+    ],
+    [
+      "Bayonetta",
+      "Directional Air Dodge"
+    ],
+    [
+      "Bayonetta",
+      "Down Taunt"
+    ],
+    [
+      "Joker",
+      "Directional Air Dodge"
+    ],
+    [
+      "Mega Man",
+      "Z Air"
+    ],
+    [
+      "Mega Man",
+      "Directional Air Dodge"
+    ],
+    [
+      "Ryu",
+      "Z Air"
+    ],
+    [
+      "Ryu",
+      "Directional Air Dodge"
+    ],
+    [
+      "Ken",
+      "Z Air"
+    ],
+    [
+      "Ken",
+      "Directional Air Dodge"
+    ],
+    [
+      "Terry",
+      "Dodge Attack"
+    ],
+    [
+      "Terry",
+      "Z Air"
+    ],
+    [
+      "Terry",
+      "Directional Air Dodge"
+    ],
+    [
+      "Kazuya",
+      "Crouch Dash / f,d,df"
+    ],
+    [
+      "Kazuya",
+      "f,f+\ud83c\udde6,\ud83c\udde6 \u2013 Tsunami Kick"
+    ],
+    [
+      "Kazuya",
+      "While crouching d+\ud83c\udde6 \u2013 Crouch Jab"
+    ],
+    [
+      "Kazuya",
+      "While rising \ud83c\udde6 \u2013 Demon God Fist"
+    ],
+    [
+      "Kazuya",
+      "f,d,df \u2013 Crouch Dash"
+    ],
+    [
+      "Kazuya",
+      "f,d,df+\ud83c\udde6 \u2013 Wind God Fist"
+    ],
+    [
+      "Kazuya",
+      "f,d,df#\ud83c\udde6 \u2013 Electric Wind God Fist"
+    ],
+    [
+      "Kazuya",
+      "f,d,df+\ud83c\udd71\ufe0f \u2013 Spinning Demon to Left Hook"
+    ],
+    [
+      "Kazuya",
+      "Rage Drive"
+    ],
+    [
+      "Kazuya",
+      "df,d,df+ [Z] \u2013 Gates of Hell"
+    ],
+    [
+      "Kazuya",
+      "Up-Forward Tilt / uf + A \u2014 Flash Tornado"
+    ],
+    [
+      "Kazuya",
+      "Down-Forward Tilt / df + A \u2014 Stature Smash"
+    ],
+    [
+      "Kazuya",
+      "Nejiri Uraken Cancel follow-ups"
+    ],
+    [
+      "Kazuya",
+      "Z Air"
+    ],
+    [
+      "Kazuya",
+      "Directional Air Dodge"
+    ],
+    [
+      "Pac-Man",
+      "Z Air"
+    ],
+    [
+      "Pac-Man",
+      "Directional Air Dodge"
+    ],
+    [
+      "Cloud",
+      "Z Air"
+    ],
+    [
+      "Cloud",
+      "Directional Air Dodge"
+    ],
+    [
+      "Sephiroth",
+      "Z Air"
+    ],
+    [
+      "Sephiroth",
+      "Directional Air Dodge"
+    ],
+    [
+      "Sora",
+      "Z Air"
+    ],
+    [
+      "Sora",
+      "Directional Air Dodge"
+    ],
+    [
+      "Hero",
+      "Z Air"
+    ],
+    [
+      "Hero",
+      "Directional Air Dodge"
+    ],
+    [
+      "Steve",
+      "Directional Air Dodge"
+    ]
+  ],
+  "tableFighters": 89,
+  "models": 86,
+  "motionFiles": 9362,
+  "supportedScriptOverlays": 1542
+}

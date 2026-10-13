@@ -1,0 +1,37 @@
+{
+  "version": "v0.50.7-prerelease",
+  "ultimate": "13.0.5",
+  "sourceCommit": "4c1bdf29876263d6e3426b071986e45591e3db7d",
+  "frameDataCommit": "12c97f2f5700cd900ddea135b1e8254713aa1ac7",
+  "sources": {
+    "release": "https://github.com/HDR-Development/HewDraw-Remix/wiki/v0.50.7%E2%80%90pre%E2%80%90release",
+    "scripts": "https://github.com/HDR-Development/HewDraw-Remix/tree/4c1bdf29876263d6e3426b071986e45591e3db7d",
+    "frameData": "https://github.com/HDR-Development/HDR-Frame-Data-Site/tree/12c97f2f5700cd900ddea135b1e8254713aa1ac7/prerelease",
+    "extractionTools": "https://github.com/Denkishi/ssbu-recomp"
+  },
+  "coverage": {
+    "fighters": 86,
+    "moves": 2943,
+    "withClip": 2768,
+    "tableFighters": 89,
+    "models": 86,
+    "motionFiles": 9362,
+    "supportedScriptOverlays": 1542
+  },
+  "limitations": [
+    "Native animation frames and published game frames are distinct when scripts change motion rate.",
+    "Physics, hitlag, conditional states, helper-bone constraints, articles, opponents, and partner behavior are not simulated.",
+    "Base hurtboxes do not account for status-specific intangibility, invulnerability, or replacements.",
+    "Only supported literal, straight-line fighter collision scripts are overlaid. Unsupported scripts and unmatched clips are explicitly labeled.",
+    "The 89 frame-data fighters include three Miis; the original guide roster and exported models cover 86 characters."
+  ],
+  "sourceDiscrepancies": [
+    {
+      "fighter": "Bowser",
+      "move": "Back Throw",
+      "releaseNotesFrame": 22,
+      "verifiedGameFrame": 23,
+      "reason": "The source script releases at animation frame 19 after a motion-rate range adds four game frames; the published table agrees with game frame 23."
+    }
+  ]
+}
