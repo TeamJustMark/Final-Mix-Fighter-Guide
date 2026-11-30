@@ -1,0 +1,50 @@
+{
+ "name": "Monster Hunter",
+ "series": "Monster Hunter",
+ "base": "Ike",
+ "summary": "A slow, hard-hitting fighter with her own Final Smash and Classic Mode route. Her specials use a bow, a lance charge, a Wirebug recovery and a barrel bomb; her average normal-move startup (16.9 frames) was the slowest of the added fighters.",
+ "moves": {
+  "Neutral Special": {
+   "alt": "Icicle Bow",
+   "desc": "Fires an arrow from the bow. Angle it upwards for a powerful arc shot that rains projectiles down."
+  },
+  "Forward Special": {
+   "alt": "Duke's Impaler",
+   "desc": "She pulls out a lance and charges forward. Pressing B again during the run gives a final stab that launches the opponent."
+  },
+  "Up Special": {
+   "alt": "Wiredash",
+   "desc": "Uses a Wirebug to dash upwards at an angle. Hold the button in midair to hang from the Wirebug. In Final Mix she is helpless after it, so it can be used once per airtime."
+  },
+  "Down Special": {
+   "alt": "Barrel Bomb",
+   "desc": "Places a barrel bomb in front of her. It explodes when damaged or when left alone for too long."
+  },
+  "Final Smash": {
+   "alt": "Wyvern Riding",
+   "desc": "She rides a passing Rathalos; you aim and shoot three fireballs before the move ends. In the Final Mix check it did 37.8% and KO'd the dummy."
+  }
+ },
+ "tech": [
+  {
+   "title": "Wirebug hang",
+   "points": [
+    "Holding the button during an aerial Wiredash hangs her from the Wirebug so she stays in the air.",
+    "Her up special leaves her helpless afterwards."
+   ]
+  },
+  {
+   "title": "Arc shot",
+   "points": [
+    "Angling the Icicle Bow upwards fires an arc shot that rains projectiles down."
+   ]
+  }
+ ],
+ "finalMixChanges": [
+  "Up special now leaves her helpless: one use per airtime. Total recovery height fell from 204 to 131 and airtime from 396 to 271 frames in the probe.",
+  "Slowed to sit just faster than Bowser: extra endlag on down tilt (+2), dash attack (+9), forward throw (+2), back throw (+8) and up throw (+9); landing lag +4 on back air and +5 on down air; initial dash speed x0.834 (1.87 to about 1.56).",
+  "Damage and knockback rows: jab damage x1.5 with knockback growth x1.25; forward tilt x1.1; up tilt x1.2 with base knockback +12; down tilt x1.13; dash attack knockback growth x1.42 with base knockback -33; neutral air x1.17; forward air x1.08; down air knockback growth x0.67; forward and back throw knockback growth x1.15. The earlier-cancel rows used for other added fighters are switched off for her.",
+  "The 11-11 balance pass flagged forward smash (about 25%) and forward air (about 17%) as above the usual range but inside the maximum, and changed nothing.",
+  "Her Final Smash and victory cameras use her own files."
+ ]
+}

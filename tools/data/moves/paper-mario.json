@@ -1,0 +1,98 @@
+{
+ "name": "Paper Mario",
+ "series": "Paper Mario series",
+ "base": "Olimar",
+ "summary": "Paper Mario fights with a Partner Ring: his neutral special summons one of eight partners who follows him and lends an ability three times. Two of his attacks have timed Stylish follow-ups, as in The Thousand-Year Door. He has 16 colours, including Paper Luigi.",
+ "moves": {
+  "Down Tilt": {
+   "desc": "He pulls a sticker out of the ground. The sticker shows a random character from the Paper Mario games; there are 64."
+  },
+  "Forward Smash": {
+   "desc": "Press attack within 10 frames of the hit landing and he does a Stylish backflip. Press attack again as he lands each flip for more flips. The flips are for show only."
+  },
+  "Down Air": {
+   "desc": "A ground pound. Press attack within 10 frames of it landing on an opponent to bounce off them and act again in the air. Miss the timing and he falls straight through the opponent."
+  },
+  "Neutral Special": {
+   "alt": "Partner Ring",
+   "desc": "Hold to open the ring and pick a partner with the stick. With a partner out, the same button uses that partner's ability instead."
+  },
+  "Forward Special": {
+   "alt": "Thoreau",
+   "desc": "He throws the Pixl Thoreau forward. Thoreau lifts any enemy he hits above Paper Mario's head, and Paper Mario can move around while holding them."
+  },
+  "Up Special": {
+   "alt": "Spring Jump / Parakarry",
+   "desc": "On the ground it is a Spring Jump with up to three levels of charge. In the air Parakarry carries him back towards the stage."
+  },
+  "Down Special": {
+   "alt": "Hold Fast",
+   "desc": "Bobbery appears for a counterattack. The power of his explosion depends on the attack that was countered."
+  },
+  "Final Smash": {
+   "alt": "Peach Beam",
+   "desc": "Paper Peach calls the Star Spirits, who fly forward after a short prayer. If they touch an opponent, a Peach Beam comes down from the sky."
+  }
+ },
+ "tech": [
+  {
+   "title": "Partner Ring rules",
+   "points": [
+    "A summoned partner follows Paper Mario and cannot be KO'd.",
+    "Each partner's ability can be used three times. The Flower Points above Paper Mario's head show how many uses are left.",
+    "Once a partner is out you cannot swap until all three Flower Points are used.",
+    "A used-up partner leaves and comes back only after Paper Mario loses a stock.",
+    "An ability only works while the partner is close to Paper Mario.",
+    "Press shield and neutral special together to teleport a lost partner back.",
+    "A partner that stays too far away for too long is lost. Partners are also lost if they touch water.",
+    "A partner that reaches a blast zone teleports back, but only while Paper Mario is on the ground."
+   ]
+  },
+  {
+   "title": "Partners 1-4",
+   "points": [
+    "Koops, Shell Toss: he launches forward in his shell and then returns.",
+    "Yoshi Kid, Stampede and Flutter Kick: Paper Mario rides him along the ground at speed, and at top speed he knocks opponents back. Neutral special again does a hovering Flutter Kick.",
+    "Bombette, Power Bomb: she is tossed forward, walks until she touches an opponent and then explodes. Neutral special near her throws her again.",
+    "Lakilester, Spiny Flip: he throws a spiny egg that bounces several times after landing."
+   ]
+  },
+  {
+   "title": "Partners 5-8",
+   "points": [
+    "Lady Bow, Spook: she fades into the background and stuns an opponent who comes too close.",
+    "Goombario, Headbonk and Goomba Charge: on the ground he searches for an opponent, then charges and buries them. In the air he launches forward with a headbonk; if that misses and he lands, he starts the ground search.",
+    "Ms. Mowz, Love Slap: she launches at an opponent and does three sets of double slaps before returning.",
+    "Madame Flurrie, Gale Force: on the ground, hold neutral special to blow in the direction Paper Mario faces; it can be aimed but loses power quickly. In the air it launches Paper Mario and Flurrie sideways."
+   ]
+  },
+  {
+   "title": "Stylish system",
+   "points": [
+    "Forward smash and down air each have a timed Stylish input (attack within 10 frames of the hit).",
+    "Only the down air Stylish has a gameplay benefit: the bounce allows another aerial."
+   ]
+  },
+  {
+   "title": "Text pop-ups and extras",
+   "points": [
+    "Dodging shows \"Lucky!\", shielding shows \"Guard\" and parrying shows \"Superguard\".",
+    "The \"Danger!\" and \"Critical!\" sounds may play when he has taken enough damage.",
+    "Each partner has three taunt animations of its own.",
+    "The Paper Luigi colour has some animations of its own, including taunts and the aerial Stylish move."
+   ]
+  },
+  {
+   "title": "Grounded up special leads into the aerial one",
+   "points": [
+    "The grounded Spring Jump hop has a hitbox (6%) and ends with Paper Mario free to act, so he can use the aerial up special straight after it."
+   ]
+  }
+ ],
+ "finalMixChanges": [
+  "Up special recovery is trimmed: rise x0.7, sideways drift x0.75, and since 16 November the flight is capped at 80 frames (it was uncapped, about 120).",
+  "His tilts, jab, aerials and throws get Final Mix's standard \"rush\" adjustment set for added fighters (damage, knockback and earlier-cancel values applied per move).",
+  "A crash fix for Paper Mario was added on 23 November.",
+  "His Final Smash and victory cameras were fixed to use his own camera files."
+ ]
+}

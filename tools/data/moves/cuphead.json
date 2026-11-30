@@ -1,0 +1,69 @@
+{
+ "name": "Cuphead",
+ "series": "Cuphead",
+ "base": "Banjo & Kazooie",
+ "summary": "Cuphead is a run-and-gun fighter: his neutral special fires one of six shot types while he moves, down special swaps the shot, and building up enough damage earns a card for a powerful EX shot. His card meter shows beside his portrait.",
+ "moves": {
+  "Neutral Special": {
+   "alt": "Finger Gun",
+   "desc": "Run, gun and jump while shooting the selected shot type. Hold shield to lock in place for better aim. Press attack while holding neutral special to fire an EX shot when a card is ready."
+  },
+  "Forward Special": {
+   "alt": "Smoke Bomb",
+   "desc": "Dashes forward using a smoke bomb. There is a 4-second cooldown after the first smoke bomb."
+  },
+  "Down Special": {
+   "alt": "Card Swap",
+   "desc": "Swaps between 6 different weapons."
+  },
+  "Back Throw": {
+   "desc": "About 12% in Final Mix matches; flagged as marginally above the usual range, not changed."
+  },
+  "Final Smash": {
+   "desc": "A cinematic Final Smash. In testing it did about 52% and KO'd the dummy."
+  }
+ },
+ "tech": [
+  {
+   "title": "Shot types (cycle with down special)",
+   "points": [
+    "Peashooter: a simple projectile that comes out fast.",
+    "Spread: 3 projectiles at 3 different angles.",
+    "Roundabout: a slower projectile that acts as a boomerang.",
+    "Lobber: a projectile that acts as a bouncy ball.",
+    "Chaser: a weaker projectile that homes in on opponents.",
+    "Charge: a very strong projectile that needs about a second of charge."
+   ]
+  },
+  {
+   "title": "EX Shot and the card meter",
+   "points": [
+    "When Cuphead accumulates enough damage, a card appears above his head; the card meter is also drawn beside his portrait.",
+    "Press attack while holding neutral special to release the EX shot.",
+    "Peashooter EX: a single large projectile. Spread EX: 4 large projectiles in 4 main directions.",
+    "Roundabout EX: a large buzzsaw that keeps trying to return to him. Lobber EX: a single large bouncing projectile.",
+    "Chaser EX: 4 projectiles circle around Cuphead. Charge EX: a large explosion."
+   ]
+  },
+  {
+   "title": "Parry chain",
+   "points": [
+    "If the up special hits an opponent, Cuphead may parry again."
+   ]
+  },
+  {
+   "title": "Mugman",
+   "points": [
+    "In Final Mix his odd colours are named Mugman on the select screen, HUD and results, with their own announcer call."
+   ]
+  }
+ ],
+ "finalMixChanges": [
+  "Final Mix applies its standard added-fighter adjustments to this slot: jab damage x1.5 and able to act 4 frames sooner; tilts about 11-12% more damage and 1-2 frames less endlag; dash attack knockback growth x1.25 with base knockback -33; aerials end 2-6 frames sooner; down air knockback growth x0.71; throws end 2-3 frames sooner; aerial landing lag 1-2 frames lower.",
+  "His card meter layout was merged with Final Mix's own battle HUD so both show.",
+  "Odd colours are named Mugman, with a Mugman announcer call.",
+  "A crash when Cuphead entered the flying status without Banjo in the match was fixed (11-23).",
+  "A ledge-dash body-box buff was tried on 11-14 and reverted on 11-15; his ledge-dash numbers were found to be inside the stock range already.",
+  "The 11-11 balance pass changed nothing: he won 16% of CPU matches against Banjo's 44%."
+ ]
+}

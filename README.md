@@ -1,51 +1,65 @@
-# HDR Fighter Guide
+# Final Mix Fighter Guide
 
-A browser-based move reference and training guide for **HewDraw Remix v0.50.7 prerelease**, built around **Super Smash Bros. Ultimate 13.0.5**.
+A browser-based move reference and training guide for **Super Smash Bros. Final Mix** (Ver. 0.01, Ultimate 13.0.5).
 
-Browse fighters, review inputs and techniques, inspect frame data, and explore moves with animated character wireframes, skeletons, base hurtboxes, and supported hitbox overlays. The interface supports desktop and mobile layouts.
+Browse the whole roster and the 16 new challengers, review inputs and techniques, inspect frame data, and explore moves with animated character wireframes, skeletons, base hurtboxes and supported hitbox overlays. The page is a minimal risograph print on Final Mix's grey, in its four colours, and works on desktop and phone. Roster portraits are the character select screen art, printed in one ink each, and fade to full colour on hover.
 
-This release is a versioned snapshot. It does not automatically track newer HDR builds.
+An unofficial, fan-made guide. Not made, endorsed or sold by Nintendo.
 
-## Features
+## What is in it
 
-- Searchable character selection with labeled portraits.
-- Basic controls, move inputs, advanced techniques, and character-specific notes.
-- **HEWDRAW REMIX** and **ULTIMATE** badges identifying the source of move descriptions.
-- Updated v0.50.7 release notes, fighter attributes, and frame tables.
-- Original skinned character models and skeletal motion clips, including available HDR replacements.
-- Interactive camera rotation and zoom.
-- Frame stepping, timeline scrubbing, looping, and playback at quarter, half, or normal speed.
-- Separate controls for wireframes, skeletons, base hurtboxes, and supported script hitboxes.
-- An exportable JSON database with source metadata and coverage information.
+- **102 fighters**: the original 86 plus Paper Mario, Conker, Dread Samus, Bandana Dee, Masked Man, Blood Falcon, Tails, Knuckles, Shadow, X, Phoenix Wright, Monster Hunter, Nu-13, Bomberman, Sans and Cuphead, in select-screen order. Search, or filter to the new challengers.
+- **What's in Final Mix** pages, taken from the Final Mix instruction booklet: the new challengers, the controls Final Mix adds, a technique quick reference, Training with BEATBREAK, online play (lobby, Battle Arenas, rollback), the launcher, My Music and competitive stages.
+- A **Final Mix tip** on each fighter's page.
+- For the new fighters: move names and notes where a source describes them (the moveset's own in-game text, its source code where available, and project notes), script-derived frame data and hitbox overlays, and animated previews for all 16.
+- Basic controls, advanced techniques and character-specific notes for every fighter, with **FINAL MIX** and **ULTIMATE** badges showing where each move description comes from.
 
-## Included coverage
+### Where the new-fighter data comes from, and its limits
 
-| Content | Coverage |
-| --- | ---: |
-| Characters in the guide | 86 |
-| Guide move entries | 2,943 |
-| Fighters in the frame-data database | 89 |
-| Exported character models | 86 |
-| Exported motion clips | 9,362 |
-| Guide entries with at least one matched clip | 2,768 |
-| Guide entries without a matched clip | 175 |
-| Supported collision-script records | 1,542 |
+- **Phoenix Wright, Nu-13, Bomberman:** frame tables and hitbox overlays are read from their move scripts' source (`tools/acmd_frames.py`).
+- **The other 13:** read from the compiled plugins by running each move script in a CPU emulator and recording its hitbox calls (`tools/nro_acmd_extract.py`). The method reproduces Nu-13's and Bomberman's source exactly, and agrees with in-game measurements on startup to within one frame.
+- Final Mix's per-move balance adjustments are applied, so values are the shipped ones.
+- FAF is shown for the 13 only where the script agrees with a measurement; many are blank. Shield advantage is blank for all 16.
+- Charge levels, held variants and other branches show the default only. Projectiles and spawned objects are noted but mostly have no hitbox rows.
+- Moves no source describes are listed with their input and data only; nothing is invented.
+- Previews use each fighter's own hurtboxes, minus any on bones its model lacks. Hair on Peach and Young Link is static.
 
-The frame-data database includes Mii Brawler, Mii Swordfighter, and Mii Gunner. The guide's existing character roster and exported model library contain the other 86 characters.
+Peach is documented as she ships in Final Mix (see `tools/data/overrides/peach.json`). Peach, Fox, Falco, Young Link and Sonic are previewed with their modpack models.
 
-Motion clips, guide entries, and collision scripts are separate counts. A guide entry may have several motion variants, and an available animation does not guarantee a supported hitbox overlay. Some generic guide entries do not correspond to a move that the selected fighter possesses.
+## Rebuilding the page
+
+`index.html` is generated. Edit the inputs and run:
+
+```bash
+python3 tools/build_finalmix.py
+```
+
+| File | Purpose |
+| --- | --- |
+| `tools/build_finalmix.py` | Builds `index.html` from the pinned base page (`git show 821414d:index.html`) plus the files below |
+| `tools/finalmix.css`, `tools/finalmix.js` | Final Mix styling and the added pages |
+| `tools/data/booklet.json` | Text from the instruction booklet |
+| `tools/data/portraits/`, `tools/extract_css_art.py` | Character select screen art for every fighter (modpack art where a costume replaces the base look) |
+| `tools/data/moves/<fighter>.json` | Sourced move notes for the 16 new fighters (each entry records its source) |
+| `tools/data/frames/`, `tools/data/collisions/` | Extracted frame tables and hitbox overlays per fighter (overlays are merged into `rig-assets/collisions.js`) |
+| `tools/data/overrides/` | Replacement guide data for an existing fighter (Peach) |
+| `tools/acmd_frames.py`, `tools/nro_acmd_extract.py` | Extract move data from script source / compiled plugins |
+| `tools/data/slot_movedata.json` | In-game measured hit windows, used as a cross-check |
+| `tools/prep_finalmix_data.py` | Refreshes `tools/data` and `brand/` from the booklet project |
+| `tools/export_rig.py` | Exports a fighter's model and motion clips into `rig-assets/` |
+| `brand/` | Four-colour Smash ball (page icon) |
 
 ## Run locally
 
 1. Extract the complete guide package.
-2. Keep `rig-assets` in the same directory as `hdr-fighter-guide.html`.
+2. Keep `rig-assets` in the same directory as `index.html`.
 3. From that directory, start a local web server:
 
    ```bash
    python3 -m http.server 8765 --bind 127.0.0.1
    ```
 
-4. Open [the local guide](http://127.0.0.1:8765/hdr-fighter-guide.html).
+4. Open [the local guide](http://127.0.0.1:8765/index.html).
 
 The prepared build does not require an emulator, game installation, API key, npm install, or compilation to view. Python is only used by the optional local server command above.
 
@@ -63,25 +77,23 @@ Prepare the publishing directory as follows:
 
 ```text
 /
-├── index.html                         # Copy of hdr-fighter-guide.html
+├── index.html                         # Copy of index.html
 ├── README.md
 ├── .nojekyll                          # Empty file
-├── hdr-v0.50.7-database.json           # Optional downloadable database
 └── rig-assets/
     ├── viewer.js
     ├── manifest.js
     ├── collisions.js
     ├── provenance.json
     ├── coverage.json
-    ├── THREE-LICENSE.txt
-    ├── HDR-LICENSE.txt
+    ├── (license files)
     └── <fighter>/
         ├── model.js
         ├── index.json
         └── <motion>.js
 ```
 
-1. Copy `hdr-fighter-guide.html` into the publishing directory as `index.html`, alongside the complete `rig-assets` directory.
+1. Copy `index.html` into the publishing directory as `index.html`, alongside the complete `rig-assets` directory.
 2. Add this README and an empty `.nojekyll` file. Keep the extracted runtime files together; the ZIP archive itself is not the website.
 3. Commit and push the publishing directory to your repository.
 4. Open **Settings → Pages**.
@@ -114,19 +126,19 @@ Choose a fighter, open **Basic Controls**, and select a move category. Select an
 | Base hurtboxes | Show or hide the base hurtbox definitions |
 | Script hitboxes | Show or hide supported source-script collision geometry |
 
-Expand **v0.50.7 frame data & source notes** to inspect active frames, damage, angles, knockback values, shield values, and source qualifications where available.
+Expand **Frame data & source notes** to inspect active frames, damage, angles, knockback values, shield values, and source qualifications where available.
 
 ## Reading the visualization
 
 ### Motion and timing
 
-The viewer plays extracted skeletal animation clips. The timeline displays **animation frames**. Frame tables report **game frames** from the pinned HDR frame-data snapshot.
+The viewer plays extracted skeletal animation clips. The timeline displays **animation frames**. Frame tables report **game frames** from the pinned frame-data snapshot.
 
 These values can differ when a move script changes animation speed. Playing a clip at 1× uses its native animation rate; it does not reproduce every motion-rate change or the complete in-game timing sequence.
 
 ### Hitboxes
 
-Red collision shapes come from supported literal commands in HDR fighter scripts. The parser handles a limited set of explicit hitbox and grab commands with defined positions, sizes, and lifetimes.
+Red collision shapes come from supported literal commands in fighter scripts. The parser handles a limited set of explicit hitbox and grab commands with defined positions, sizes, and lifetimes.
 
 Scripts requiring unsupported branches, loops, dynamic geometry, or runtime behavior do not receive an approximate substitute. The viewer explains when an overlay is unavailable. Script-derived overlays use animation-frame timing.
 
@@ -139,52 +151,6 @@ Green shapes show base hurtbox definitions attached to the character skeleton. T
 The preview does not simulate movement physics, hitlag, conditional game states, helper-bone constraints, projectiles and other generated objects, opponent models, or partner behavior. Ice Climbers previews show Popo without Nana's partner behavior.
 
 A missing clip is labeled explicitly. An animation with no supported overlay remains useful for inspecting the pose and motion, but should not be interpreted as a complete collision simulation.
-
-## Data sources and versioning
-
-This build combines the original guide content with the v0.50.7 release update and pinned frame-data sources:
-
-| Source | Use |
-| --- | --- |
-| [Official v0.50.7 release notes](https://github.com/HDR-Development/HewDraw-Remix/wiki/v0.50.7%E2%80%90pre%E2%80%90release) | Fighter, system, and stage changes |
-| [Pinned HDR source](https://github.com/HDR-Development/HewDraw-Remix/tree/4c1bdf29876263d6e3426b071986e45591e3db7d) | Move scripts and version-specific behavior |
-| [Pinned frame-data snapshot](https://github.com/HDR-Development/HDR-Frame-Data-Site/tree/12c97f2f5700cd900ddea135b1e8254713aa1ac7/prerelease) | Frame tables, attributes, and source qualifications |
-| [HDR guide document](https://docs.google.com/document/d/1dv7XGIRGmmYVPWyREW39VAehTUFeXqRGn2Zch5O-Fyw/edit) | Original move descriptions and technique notes |
-| [SmashWiki](https://www.ssbwiki.com/Super_Smash_Bros._Ultimate) | Ultimate descriptions for entries not covered by the original document |
-| [ssbu-recomp](https://github.com/Denkishi/ssbu-recomp) | Extraction tooling used in preparing the local assets |
-
-**HDR source commit:** `4c1bdf29876263d6e3426b071986e45591e3db7d`  
-**Frame-data commit:** `12c97f2f5700cd900ddea135b1e8254713aa1ac7`
-
-Models and motions were prepared from Ultimate 13.0.5 assets, with available replacements from the official HDR v0.50.7 package. Individual motion records identify their source. Emulator key files are not included in the prepared output.
-
-The source badge beside a move describes its text source. The viewer separately identifies the motion source, while the adjacent frame table uses the pinned HDR snapshot.
-
-### Recorded source discrepancy
-
-Bowser's back-throw release is recorded as **game frame 23**. The release notes list frame 22, while the v0.50.7 script and rate-adjusted frame table support frame 23. The script releases at animation frame 19 after a motion-rate segment adds four game frames.
-
-This discrepancy is preserved in the database metadata and `rig-assets/provenance.json`.
-
-## JSON database
-
-`hdr-v0.50.7-database.json` includes:
-
-| Field | Contents |
-| --- | --- |
-| `metadata` | Build versions, source commits, coverage, limitations, and discrepancies |
-| `frameData` | Motion records and frame tables for 89 fighters |
-| `attributesAndQualifications` | Fighter parameters and source notes |
-| `releaseChanges` | Structured fighter changes |
-| `officialReleaseNotes` | The official release-note text |
-| `guide` | Character-specific guide content |
-| `sharedMoves` | Shared move definitions |
-| `roster` | The guide's character list |
-| `motionManifest` | Available clips, aliases, source paths, and frame counts |
-| `collisions` | Supported collision definitions and unsupported-script reasons |
-| `unmatchedGuideEntries` | Guide entries without matched motion clips |
-
-The JSON stores metadata and structured move information. Character meshes and motion-track payloads remain in the separate `rig-assets` files.
 
 ## Troubleshooting
 
@@ -199,14 +165,10 @@ The JSON stores metadata and structured move information. Character meshes and m
 | Pages shows documentation instead of the app | Ensure `index.html` is at the top of the selected publishing directory. |
 | An updated deployment still looks old | Reload the page after the Pages deployment completes; inspect the deployment status if needed. |
 
-## Validation
-
-The prepared build passed checks for all exported model meshes, bone matrices, motion-track values, motion-file mappings, and supported collision intervals. Version-specific frame-data checks, roster search checks, desktop and phone-width browser checks, and package-integrity checks also passed.
-
-These checks validate the exported data and viewer behavior. They do not establish frame-perfect equivalence with the running game.
-
 ## Attribution and licenses
 
-HewDraw Remix, its source-derived material, and its dependencies retain their respective licenses. The package includes `HDR-LICENSE.txt` and `THREE-LICENSE.txt` in `rig-assets`.
+The original 86 fighters' move notes, frame tables and scripts in this guide come from the game's own source and frame-data snapshot, its community guide document and SmashWiki (CC BY-SA 4.0). Source-derived material and its dependencies retain their respective licenses; the license files are in `rig-assets`.
+
+The new fighters' movesets, models and animations belong to their authors. Bomberman comes from Ultimate S (AGPL-3.0).
 
 Game models, animations, character names, and artwork retain their respective owners' rights. Their inclusion in an asset export does not assign them the license of the viewer or extraction tools. No blanket license is asserted here for the combined package.

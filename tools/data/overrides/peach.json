@@ -1,0 +1,3392 @@
+{
+ "summary": "Final Mix Peach uses an older set of moves than the one this guide showed before. Her ground attacks, aerials and throws have different timing and damage, and Toad is the base game counter again. She keeps the air Down Special item grab and floats by the shared float rules. Her default look, voice and victory theme come from the Melee Peach Deluxe pack.",
+ "moves": {
+  "Jab & Tilts": [
+   {
+    "name": "Jab",
+    "groups": [
+     [
+      "A Button"
+     ]
+    ],
+    "desc": "Slaps the enemy twice with her leading arm : the first being an inward forehand slap, and the second being an outward backhand slap. The first hit can lock .",
+    "alt": "Royal Slap",
+    "source": "wiki"
+   },
+   {
+    "name": "Up Tilt",
+    "groups": [
+     [
+      "R-Stick Up"
+     ]
+    ],
+    "alt": "Royal Heart",
+    "source": "finalmix",
+    "bullets": [
+     [
+      "Up Tilt",
+      [
+       [
+        "The hit above her head deals 11% on frames 8 and 9",
+        []
+       ],
+       [
+        "Weak 3% hits at her body launch foes upward",
+        []
+       ],
+       [
+        "A late hit deals 7% on frames 10 to 14",
+        []
+       ]
+      ]
+     ]
+    ]
+   },
+   {
+    "name": "Down Tilt",
+    "groups": [
+     [
+      "R-Stick Down"
+     ]
+    ],
+    "bullets": [
+     [
+      "Down Tilt",
+      [
+       [
+        "Hits on frames 8 to 11 for 10%",
+        []
+       ],
+       [
+        "Spikes grounded foes straight down",
+        []
+       ],
+       [
+        "Launches airborne foes upward",
+        []
+       ]
+      ]
+     ]
+    ],
+    "source": "finalmix"
+   },
+   {
+    "name": "Forward Tilt",
+    "groups": [
+     [
+      "R-Stick Right",
+      "R-Stick Left"
+     ]
+    ],
+    "alt": "Can-Can Kick",
+    "source": "finalmix",
+    "bullets": [
+     [
+      "Forward Tilt",
+      [
+       [
+        "Hits on frames 7 to 9 for 10% to 12%, strongest at the end of her leg",
+        []
+       ],
+       [
+        "A late hit deals 6% to 7% on frames 10 to 15",
+        []
+       ],
+       [
+        "Launches foes upward",
+        []
+       ]
+      ]
+     ]
+    ]
+   }
+  ],
+  "Smash Attacks": [
+   {
+    "name": "Up Smash",
+    "groups": [
+     [
+      "L-Stick Up"
+     ],
+     [
+      "A Button"
+     ]
+    ],
+    "note": "Press simultaneously",
+    "bullets": [
+     [
+      "Up Smash",
+      [
+       [
+        "Her arm deals 15% to 17% on frames 14 to 16",
+        []
+       ],
+       [
+        "Hits at her sides deal 12%",
+        []
+       ],
+       [
+        "A late hit deals 10% to 12% on frames 17 to 20",
+        []
+       ],
+       [
+        "Her head and arms are intangible on frames 14 to 20",
+        []
+       ]
+      ]
+     ]
+    ],
+    "source": "finalmix"
+   },
+   {
+    "name": "Down Smash",
+    "groups": [
+     [
+      "L-Stick Down"
+     ],
+     [
+      "A Button"
+     ]
+    ],
+    "note": "Press simultaneously",
+    "alt": "Dress Edge",
+    "source": "finalmix",
+    "bullets": [
+     [
+      "Down Smash",
+      [
+       [
+        "Six hits of 2% from frame 6, one every 4 frames",
+        []
+       ],
+       [
+        "A last hit deals 4% on frames 30 and 31",
+        []
+       ]
+      ]
+     ]
+    ]
+   },
+   {
+    "name": "Forward Smash",
+    "groups": [
+     [
+      "L-Stick Left",
+      "L-Stick Right"
+     ],
+     [
+      "A Button"
+     ]
+    ],
+    "note": "Press simultaneously",
+    "desc": "Strikes with a bludgeon, depending on the angle of the attack: angling it upward uses a frying pan from Super Mario RPG: Legend of the Seven Stars , angling it downward uses the tennis racket from the Mario Tennis games, and no angling uses the golf club from the Mario Golf games. Each weapon has different properties—the frying pan has more vertical knockback (and the most damage), the golf club has more diagonal knockback (and the most range), and the tennis racket has more horizontal knockback and is a strong semi-spike.",
+    "alt": "Peach Smash",
+    "source": "wiki"
+   }
+  ],
+  "Special Moves": [
+   {
+    "name": "Neutral Special",
+    "groups": [
+     [
+      "B Button"
+     ]
+    ],
+    "bullets": [
+     [
+      "Neutral Special – <em>Toad</em>",
+      [
+       [
+        "Toad is the base game counter",
+        [
+         [
+          "It does not fire spores on its own",
+          []
+         ]
+        ]
+       ],
+       [
+        "Peach can fast-fall during the move in the air",
+        []
+       ]
+      ]
+     ]
+    ],
+    "source": "finalmix",
+    "alt": "Toad"
+   },
+   {
+    "name": "Up Special",
+    "groups": [
+     [
+      "L-Stick Up"
+     ],
+     [
+      "B Button"
+     ]
+    ],
+    "note": "Recovery",
+    "bullets": [
+     [
+      "Up Special – <em>Peach Parasol</em>",
+      [
+       [
+        "Going into special fall by putting away <em>Parasol</em> land-cancels",
+        []
+       ]
+      ]
+     ]
+    ],
+    "source": "document",
+    "alt": "Peach Parasol"
+   },
+   {
+    "name": "Down Special",
+    "groups": [
+     [
+      "L-Stick Down"
+     ],
+     [
+      "B Button"
+     ]
+    ],
+    "bullets": [
+     [
+      "Down Special – <em>Vegetable</em>",
+      [
+       [
+        "Turnips are color-coded",
+        [
+         [
+          "(Damage listed as normal-thrown, point-blank; staling will affect real damage in practice)",
+          []
+         ],
+         [
+          "White - Normal - 8.6% damage",
+          []
+         ],
+         [
+          "Yellow - Wink - 13.6% damage",
+          []
+         ],
+         [
+          "Orange - Dot-eyes - 19.6% damage",
+          []
+         ],
+         [
+          "Pink - Stitch - 27.6% damage",
+          [
+           [
+            "Accompanied with special voiceline when pulled",
+            []
+           ]
+          ]
+         ]
+        ]
+       ],
+       [
+        "<em>Vegetable</em> now bounces off shields, instead of despawning on impact",
+        [
+         [
+          "Hitbox is disabled upon hitting shield",
+          [
+           [
+            "Reported exception: a Down Special toss may retain its hitbox against a shield when thrown at very close range or arced over its back.",
+            []
+           ]
+          ]
+         ],
+         [
+          "This allows a brief opportunity, for either Peach or the shielding foe, to regrab the item",
+          []
+         ]
+        ]
+       ],
+       [
+        "Can now pull beam sword",
+        [
+         [
+          "Beam sword odds: 1 in 166 pulls",
+          []
+         ],
+         [
+          "Bob-omb odds: 1 in 250 → 1 in 248 pulls",
+          []
+         ]
+        ]
+       ],
+       [
+        "Peach can slide off edges to continue pulling in midair",
+        []
+       ],
+       [
+        "Now has an aerial version",
+        [
+         [
+          "Peach performs a plucking motion that can catch items during startup",
+          []
+         ]
+        ]
+       ],
+       [
+        "With an item in hand, Down Special throws it as a normal item throw",
+        []
+       ]
+      ]
+     ]
+    ],
+    "source": "finalmix",
+    "alt": "Vegetable"
+   },
+   {
+    "name": "Forward Special",
+    "groups": [
+     [
+      "L-Stick Left",
+      "L-Stick Right"
+     ],
+     [
+      "B Button"
+     ]
+    ],
+    "note": "Works grounded and airborne",
+    "bullets": [
+     [
+      "Side Special – <em>Peach Bomber</em>",
+      [
+       [
+        "Deals 15% on hit",
+        []
+       ],
+       [
+        "Bounces off walls",
+        []
+       ],
+       [
+        "Slides off edges during the ending",
+        []
+       ],
+       [
+        "Can be used once per airtime",
+        []
+       ]
+      ]
+     ]
+    ],
+    "source": "finalmix",
+    "alt": "Peach Bomber"
+   }
+  ],
+  "Aerials": [
+   {
+    "name": "Neutral Air",
+    "groups": [
+     [
+      "A Button"
+     ]
+    ],
+    "alt": "Peach Spin",
+    "source": "finalmix",
+    "note": "While airborne",
+    "bullets": [
+     [
+      "Neutral Air",
+      [
+       [
+        "Hits on frame 3 for 14%",
+        []
+       ],
+       [
+        "A late hit deals 9% to 10% on frames 7 to 16",
+        []
+       ]
+      ]
+     ]
+    ]
+   },
+   {
+    "name": "Up Air",
+    "groups": [
+     [
+      "R-Stick Up"
+     ]
+    ],
+    "alt": "Rainbow Bridge",
+    "source": "finalmix",
+    "note": "While airborne",
+    "bullets": [
+     [
+      "Up Air",
+      [
+       [
+        "Two sweeps: 4.5% from frame 9, then 7% from frame 14",
+        []
+       ]
+      ]
+     ]
+    ]
+   },
+   {
+    "name": "Down Air",
+    "groups": [
+     [
+      "R-Stick Down"
+     ]
+    ],
+    "alt": "Super Piston Kick",
+    "source": "finalmix",
+    "note": "While airborne",
+    "bullets": [
+     [
+      "Down Air",
+      [
+       [
+        "Three kicks of 1% to 2% from frame 12, one every 6 frames",
+        []
+       ],
+       [
+        "A last kick deals 5% on frames 30 and 31",
+        []
+       ]
+      ]
+     ]
+    ]
+   },
+   {
+    "name": "Forward Air",
+    "groups": [
+     [
+      "R-Stick Left",
+      "R-Stick Right"
+     ]
+    ],
+    "note": "Toward the direction you’re facing; while airborne",
+    "alt": "Crown Knuckle",
+    "source": "finalmix",
+    "bullets": [
+     [
+      "Forward Air",
+      [
+       [
+        "Hits on frames 16 to 23 for 14%, or 15% farther out along her arm",
+        []
+       ]
+      ]
+     ]
+    ]
+   },
+   {
+    "name": "Back Air",
+    "groups": [
+     [
+      "R-Stick Left",
+      "R-Stick Right"
+     ]
+    ],
+    "note": "Away from the direction you’re facing; while airborne",
+    "alt": "Sky Hip",
+    "source": "finalmix",
+    "bullets": [
+     [
+      "Back Air",
+      [
+       [
+        "Hits on frames 6 and 7 for 13%",
+        []
+       ],
+       [
+        "A late hit deals 10% on frames 8 to 19",
+        []
+       ]
+      ]
+     ]
+    ]
+   },
+   {
+    "name": "Z Air",
+    "groups": [
+     [
+      "R Button"
+     ]
+    ],
+    "note": "Character specific",
+    "desc": "This fighter has no separate grab aerial in the Ultimate moveset. See Neutral Air for the aerial attack.",
+    "source": "wiki"
+   }
+  ],
+  "Throws": [
+   {
+    "name": "Pummel",
+    "groups": [
+     [
+      "A Button"
+     ]
+    ],
+    "note": "After grabbing an opponent, while holding them",
+    "desc": "Toad punches the opponent. Average power and speed.",
+    "alt": "Grab Toad Punch",
+    "source": "wiki"
+   },
+   {
+    "name": "Up Throw",
+    "groups": [
+     [
+      "L-Stick Up",
+      "R-Stick Up"
+     ]
+    ],
+    "note": "After grabbing an opponent, while holding them",
+    "alt": "Hand Toss",
+    "source": "finalmix",
+    "bullets": [
+     [
+      "Up Throw",
+      [
+       [
+        "Deals 8% in total: a 2% hit, then a 6% throw",
+        []
+       ],
+       [
+        "Releases the foe on frame 26",
+        []
+       ]
+      ]
+     ]
+    ]
+   },
+   {
+    "name": "Down Throw",
+    "groups": [
+     [
+      "L-Stick Down",
+      "R-Stick Down"
+     ]
+    ],
+    "note": "After grabbing an opponent, while holding them",
+    "desc": "After putting the opponent on the ground, Toad leaps up and headbutts them, sending them upward and behind Peach. Good for starting combos, as it can lead to her back aerial and forward tilt at low to mid percents.",
+    "alt": "Toad Drop",
+    "source": "wiki"
+   },
+   {
+    "name": "Forward Throw",
+    "groups": [
+     [
+      "L-Stick Left",
+      "L-Stick Right",
+      "R-Stick Left",
+      "R-Stick Right"
+     ]
+    ],
+    "note": "While holding an opponent — toward the direction you’re facing",
+    "desc": "Toad leaps forward, headbutting the opponent away.",
+    "alt": "Toad Rocket",
+    "source": "wiki"
+   },
+   {
+    "name": "Back Throw",
+    "groups": [
+     [
+      "L-Stick Left",
+      "L-Stick Right",
+      "R-Stick Left",
+      "R-Stick Right"
+     ]
+    ],
+    "note": "While holding an opponent — away from the direction you’re facing",
+    "alt": "Iron Hip",
+    "source": "finalmix",
+    "bullets": [
+     [
+      "Back Throw",
+      [
+       [
+        "Deals 11% in total: a 2% hit, then a 9% throw",
+        []
+       ],
+       [
+        "Releases the foe on frame 22",
+        []
+       ]
+      ]
+     ]
+    ]
+   }
+  ],
+  "Movement": [
+   {
+    "name": "Jump",
+    "groups": [
+     [
+      "X Button"
+     ]
+    ],
+    "desc": "Press Jump to leave the ground; press again in the air for an available midair jump.",
+    "source": "controls"
+   },
+   {
+    "name": "Short Hop",
+    "groups": [
+     [
+      "Y Button"
+     ]
+    ],
+    "desc": "Press the dedicated Short Hop button in the recommended Final Mix mapping.",
+    "source": "controls"
+   },
+   {
+    "name": "Dash Attack",
+    "groups": [
+     [
+      "A Button"
+     ]
+    ],
+    "note": "While moving",
+    "alt": "Lady Push",
+    "source": "finalmix",
+    "bullets": [
+     [
+      "Dash Attack",
+      [
+       [
+        "Two hits: 5% on frames 6 to 9, then 6% on frames 16 to 19",
+        []
+       ]
+      ]
+     ]
+    ]
+   }
+  ]
+ },
+ "tech": [
+  {
+   "name": "Character notes",
+   "short": "Character notes",
+   "body": [
+    [
+     "Double Jump",
+     [
+      [
+       "Double jump cancel: The rise of Peach’s double jump can be canceled with an aerial",
+       [
+        [
+         "Release the jump button within three frames of performing the aerial to perform a double jump cancel",
+         []
+        ],
+        [
+         "This enables quick aerial attacks very low to the ground",
+         []
+        ]
+       ]
+      ]
+     ]
+    ],
+    [
+     "Float",
+     [
+      [
+       "Hold Jump in the air to float. Peach must be falling and Jump must be held for 5 frames",
+       []
+      ],
+      [
+       "Hold L-Stick Down with Jump to float at once. This also works as she leaves the ground, for a low float",
+       []
+      ],
+      [
+       "A float lasts up to 150 frames and can be used once per airtime",
+       []
+      ],
+      [
+       "Floating within 3 frames of a double jump gives the double jump back",
+       []
+      ],
+      [
+       "Release Jump to stop floating. An aerial in progress carries on",
+       []
+      ]
+     ]
+    ],
+    [
+     "Float Canceling",
+     [
+      [
+       "All aerials performed during float will incur only 4F of landing lag",
+       []
+      ]
+     ]
+    ],
+    [
+     "Down Tilt",
+     [
+      [
+       "Hits on frames 8 to 11 for 10%",
+       []
+      ],
+      [
+       "Spikes grounded foes straight down",
+       []
+      ],
+      [
+       "Launches airborne foes upward",
+       []
+      ]
+     ]
+    ],
+    [
+     "Up Smash",
+     [
+      [
+       "Her arm deals 15% to 17% on frames 14 to 16",
+       []
+      ],
+      [
+       "Hits at her sides deal 12%",
+       []
+      ],
+      [
+       "A late hit deals 10% to 12% on frames 17 to 20",
+       []
+      ],
+      [
+       "Her head and arms are intangible on frames 14 to 20",
+       []
+      ]
+     ]
+    ],
+    [
+     "Neutral Special – <em>Toad</em>",
+     [
+      [
+       "Toad is the base game counter",
+       [
+        [
+         "It does not fire spores on its own",
+         []
+        ]
+       ]
+      ],
+      [
+       "Peach can fast-fall during the move in the air",
+       []
+      ]
+     ]
+    ],
+    [
+     "Side Special – <em>Peach Bomber</em>",
+     [
+      [
+       "Deals 15% on hit",
+       []
+      ],
+      [
+       "Bounces off walls",
+       []
+      ],
+      [
+       "Slides off edges during the ending",
+       []
+      ],
+      [
+       "Can be used once per airtime",
+       []
+      ]
+     ]
+    ],
+    [
+     "Up Special – <em>Peach Parasol</em>",
+     [
+      [
+       "Going into special fall by putting away <em>Parasol</em> land-cancels",
+       []
+      ]
+     ]
+    ],
+    [
+     "Down Special – <em>Vegetable</em>",
+     [
+      [
+       "Turnips are color-coded",
+       [
+        [
+         "(Damage listed as normal-thrown, point-blank; staling will affect real damage in practice)",
+         []
+        ],
+        [
+         "White - Normal - 8.6% damage",
+         []
+        ],
+        [
+         "Yellow - Wink - 13.6% damage",
+         []
+        ],
+        [
+         "Orange - Dot-eyes - 19.6% damage",
+         []
+        ],
+        [
+         "Pink - Stitch - 27.6% damage",
+         [
+          [
+           "Accompanied with special voiceline when pulled",
+           []
+          ]
+         ]
+        ]
+       ]
+      ],
+      [
+       "<em>Vegetable</em> now bounces off shields, instead of despawning on impact",
+       [
+        [
+         "Hitbox is disabled upon hitting shield",
+         [
+          [
+           "Reported exception: a Down Special toss may retain its hitbox against a shield when thrown at very close range or arced over its back.",
+           []
+          ]
+         ]
+        ],
+        [
+         "This allows a brief opportunity, for either Peach or the shielding foe, to regrab the item",
+         []
+        ]
+       ]
+      ],
+      [
+       "Can now pull beam sword",
+       [
+        [
+         "Beam sword odds: 1 in 166 pulls",
+         []
+        ],
+        [
+         "Bob-omb odds: 1 in 250 → 1 in 248 pulls",
+         []
+        ]
+       ]
+      ],
+      [
+       "Peach can slide off edges to continue pulling in midair",
+       []
+      ],
+      [
+       "Now has an aerial version",
+       [
+        [
+         "Peach performs a plucking motion that can catch items during startup",
+         []
+        ]
+       ]
+      ],
+      [
+       "With an item in hand, Down Special throws it as a normal item throw",
+       []
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Float",
+   "short": "Float",
+   "body": [
+    [
+     "Hold Jump while falling, or press Jump with L-Stick Down, to float. A float lasts up to 150 frames.",
+     []
+    ],
+    [
+     "Hold L-Stick Down and Jump as she leaves the ground for a low float.",
+     []
+    ],
+    [
+     "Each airtime allows one float. Release Jump to end it.",
+     []
+    ]
+   ],
+   "inputs": [
+    {
+     "label": "Initiate Float",
+     "groups": [
+      [
+       "X Button",
+       "Y Button"
+      ],
+      [
+       "L-Stick Down"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Double Jump",
+   "short": "Double Jump",
+   "body": [
+    [
+     "Double jump cancel: the rise of Peach’s double jump can be cancelled with an aerial",
+     [
+      [
+       "Release the jump button within three frames of performing the aerial to perform a double jump cancel",
+       []
+      ],
+      [
+       "This enables quick aerial attacks very low to the ground",
+       []
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Float Cancelling",
+   "short": "Float Cancel",
+   "body": [
+    [
+     "All aerials performed during float will incur only 4F of landing lag",
+     []
+    ]
+   ]
+  }
+ ],
+ "frames": [
+  {
+   "id": "attack11",
+   "label": "Jab",
+   "category": "Jabs",
+   "source": "hdr",
+   "startup": "3",
+   "faf": "17",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "3",
+     "Damage": "3",
+     "Angle": "74°",
+     "BKB / KBG": "20 / 60",
+     "On shield": "-10",
+     "ID": "0, 1, 2, 3, 4",
+     "Hitbox": "top"
+    },
+    {
+     "Active": "3",
+     "Damage": "3",
+     "Angle": "Sakurai",
+     "BKB / KBG": "30 / 15",
+     "On shield": "-10",
+     "ID": "5",
+     "Hitbox": "top"
+    }
+   ]
+  },
+  {
+   "id": "attack12",
+   "label": "Jab",
+   "category": "Jabs",
+   "source": "vanilla",
+   "startup": "2",
+   "faf": "20",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "2-3",
+     "Damage": "3",
+     "Angle": "35°",
+     "BKB / KBG": "60 / 70",
+     "On shield": "-14",
+     "ID": "0, 1, 2",
+     "Hitbox": "arml, shoulderl"
+    }
+   ]
+  },
+  {
+   "id": "attackdash",
+   "label": "Dash Attack",
+   "category": "Dash Attack",
+   "source": "hdr",
+   "startup": "6",
+   "faf": "36",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "6-9",
+     "Damage": "5",
+     "Angle": "25°",
+     "BKB / KBG": "42 / 22",
+     "On shield": "-25",
+     "ID": "0",
+     "Hitbox": "bust"
+    },
+    {
+     "Active": "6-9",
+     "Damage": "5",
+     "Angle": "25°",
+     "BKB / KBG": "36 / 22",
+     "On shield": "-25",
+     "ID": "1",
+     "Hitbox": "top"
+    },
+    {
+     "Active": "6-9",
+     "Damage": "5",
+     "Angle": "365°",
+     "BKB / KBG": "36 / 22",
+     "On shield": "-25",
+     "ID": "2",
+     "Hitbox": "top"
+    },
+    {
+     "Active": "16-19",
+     "Damage": "6",
+     "Angle": "65°",
+     "BKB / KBG": "55 / 93",
+     "On shield": "-14",
+     "ID": "0, 1",
+     "Hitbox": "bust, top"
+    },
+    {
+     "Active": "16-19",
+     "Damage": "6",
+     "Angle": "80°",
+     "BKB / KBG": "55 / 93",
+     "On shield": "-14",
+     "ID": "2",
+     "Hitbox": "top"
+    }
+   ]
+  },
+  {
+   "id": "attacks3",
+   "label": "Forward Tilt",
+   "category": "Tilt Attacks",
+   "source": "hdr",
+   "startup": "7",
+   "faf": "37",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "7-9",
+     "Damage": "10",
+     "Angle": "92°",
+     "BKB / KBG": "60 / 82",
+     "On shield": "-22",
+     "ID": "0",
+     "Hitbox": "legr"
+    },
+    {
+     "Active": "7-9",
+     "Damage": "11",
+     "Angle": "97°",
+     "BKB / KBG": "60 / 82",
+     "On shield": "-21",
+     "ID": "1",
+     "Hitbox": "kneer"
+    },
+    {
+     "Active": "7-9",
+     "Damage": "12",
+     "Angle": "92°",
+     "BKB / KBG": "60 / 82",
+     "On shield": "-21",
+     "ID": "2",
+     "Hitbox": "kneer"
+    },
+    {
+     "Active": "10-15",
+     "Damage": "6",
+     "Angle": "92°",
+     "BKB / KBG": "60 / 50",
+     "On shield": "-21",
+     "ID": "0, 1",
+     "Hitbox": "legr, kneer"
+    },
+    {
+     "Active": "10-15",
+     "Damage": "7",
+     "Angle": "92°",
+     "BKB / KBG": "60 / 50",
+     "On shield": "-21",
+     "ID": "2",
+     "Hitbox": "kneer"
+    }
+   ]
+  },
+  {
+   "id": "attackhi3",
+   "label": "Up Tilt",
+   "category": "Tilt Attacks",
+   "source": "hdr",
+   "startup": "8",
+   "faf": "34",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "8-9",
+     "Damage": "3",
+     "Angle": "115°",
+     "BKB / KBG": "85 / 20",
+     "On shield": "-22",
+     "ID": "0",
+     "Hitbox": "top"
+    },
+    {
+     "Active": "8-9",
+     "Damage": "11",
+     "Angle": "90°",
+     "BKB / KBG": "60 / 90",
+     "On shield": "-17",
+     "ID": "1",
+     "Hitbox": "top"
+    },
+    {
+     "Active": "8-9",
+     "Damage": "3",
+     "Angle": "110°",
+     "BKB / KBG": "60 / 20",
+     "On shield": "-22",
+     "ID": "2",
+     "Hitbox": "top"
+    },
+    {
+     "Active": "10-14",
+     "Damage": "7",
+     "Angle": "90°",
+     "BKB / KBG": "70 / 80",
+     "On shield": "-18",
+     "ID": "0, 1",
+     "Hitbox": "top"
+    }
+   ]
+  },
+  {
+   "id": "attacklw3",
+   "label": "Down Tilt",
+   "category": "Tilt Attacks",
+   "source": "hdr",
+   "startup": "8",
+   "faf": "28",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "8-11",
+     "Damage": "10",
+     "Angle": "270°",
+     "BKB / KBG": "45 / 94",
+     "On shield": "-12",
+     "ID": "0, 1, 2",
+     "Hitbox": "legl, kneel"
+    },
+    {
+     "Active": "8-11",
+     "Damage": "10",
+     "Angle": "80°",
+     "BKB / KBG": "45 / 94",
+     "On shield": "-12",
+     "ID": "3, 4, 5",
+     "Hitbox": "legl, kneel"
+    }
+   ]
+  },
+  {
+   "id": "attacks4charge",
+   "label": "Forward Smash",
+   "category": "Smash Attacks",
+   "source": "vanilla",
+   "startup": "–",
+   "faf": "61",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "no hitboxes",
+     "Damage": "no hitboxes",
+     "Angle": "no hitboxes",
+     "BKB / KBG": "no hitboxes",
+     "On shield": "no hitboxes",
+     "ID": "–",
+     "Hitbox": "–"
+    }
+   ]
+  },
+  {
+   "id": "attacks4",
+   "label": "Forward Smash",
+   "category": "Smash Attacks",
+   "source": "hdr",
+   "startup": "15",
+   "faf": "52",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "15-17",
+     "Damage": "15",
+     "Angle": "45°",
+     "BKB / KBG": "60 / 65",
+     "On shield": "-26",
+     "ID": "0, 1",
+     "Hitbox": "havel"
+    },
+    {
+     "Active": "15-17",
+     "Damage": "15",
+     "Angle": "45°",
+     "BKB / KBG": "65 / 68",
+     "On shield": "-26",
+     "ID": "2",
+     "Hitbox": "havel"
+    }
+   ]
+  },
+  {
+   "id": "attacks4hi",
+   "label": "Forward Smash",
+   "category": "Smash Attacks",
+   "source": "hdr",
+   "startup": "15",
+   "faf": "48",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "15-17",
+     "Damage": "18",
+     "Angle": "80°",
+     "BKB / KBG": "68 / 65",
+     "On shield": "-21",
+     "ID": "0, 1",
+     "Hitbox": "havel"
+    }
+   ]
+  },
+  {
+   "id": "attacks4lw",
+   "label": "Forward Smash",
+   "category": "Smash Attacks",
+   "source": "hdr",
+   "startup": "15",
+   "faf": "56",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "15-17",
+     "Damage": "13.5",
+     "Angle": "27°",
+     "BKB / KBG": "65 / 60",
+     "On shield": "-31",
+     "ID": "0, 1, 2",
+     "Hitbox": "havel"
+    }
+   ]
+  },
+  {
+   "id": "attackhi4charge",
+   "label": "Up Smash",
+   "category": "Smash Attacks",
+   "source": "vanilla",
+   "startup": "–",
+   "faf": "61",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "no hitboxes",
+     "Damage": "no hitboxes",
+     "Angle": "no hitboxes",
+     "BKB / KBG": "no hitboxes",
+     "On shield": "no hitboxes",
+     "ID": "–",
+     "Hitbox": "–"
+    }
+   ]
+  },
+  {
+   "id": "attackhi4",
+   "label": "Up Smash",
+   "category": "Smash Attacks",
+   "source": "hdr",
+   "startup": "14",
+   "faf": "47",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "14-16",
+     "Damage": "17",
+     "Angle": "90°",
+     "BKB / KBG": "24 / 97",
+     "On shield": "-21",
+     "ID": "0",
+     "Hitbox": "armr"
+    },
+    {
+     "Active": "14-16",
+     "Damage": "15",
+     "Angle": "90°",
+     "BKB / KBG": "50 / 97",
+     "On shield": "-22",
+     "ID": "1",
+     "Hitbox": "armr"
+    },
+    {
+     "Active": "14-16",
+     "Damage": "12",
+     "Angle": "75°",
+     "BKB / KBG": "40 / 97",
+     "On shield": "-24",
+     "ID": "2, 3",
+     "Hitbox": "top"
+    },
+    {
+     "Active": "17-20",
+     "Damage": "10",
+     "Angle": "85°",
+     "BKB / KBG": "60 / 100",
+     "On shield": "-22",
+     "ID": "0",
+     "Hitbox": "shoulderr"
+    },
+    {
+     "Active": "17-20",
+     "Damage": "12",
+     "Angle": "85°",
+     "BKB / KBG": "60 / 100",
+     "On shield": "-21",
+     "ID": "1",
+     "Hitbox": "handr"
+    }
+   ]
+  },
+  {
+   "id": "attacklw4charge",
+   "label": "Down Smash",
+   "category": "Smash Attacks",
+   "source": "vanilla",
+   "startup": "–",
+   "faf": "61",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "no hitboxes",
+     "Damage": "no hitboxes",
+     "Angle": "no hitboxes",
+     "BKB / KBG": "no hitboxes",
+     "On shield": "no hitboxes",
+     "ID": "–",
+     "Hitbox": "–"
+    }
+   ]
+  },
+  {
+   "id": "attacklw4",
+   "label": "Down Smash",
+   "category": "Smash Attacks",
+   "source": "hdr",
+   "startup": "6",
+   "faf": "55",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "6-26 (every 4)",
+     "Damage": "2",
+     "Angle": "0°",
+     "BKB / KBG": "20 fixed",
+     "On shield": "-45",
+     "ID": "0",
+     "Hitbox": "top"
+    },
+    {
+     "Active": "6-26 (every 4)",
+     "Damage": "2",
+     "Angle": "180°",
+     "BKB / KBG": "25 fixed",
+     "On shield": "-45",
+     "ID": "1, 2",
+     "Hitbox": "top"
+    },
+    {
+     "Active": "30-31",
+     "Damage": "4",
+     "Angle": "Sakurai",
+     "BKB / KBG": "40 / 201",
+     "On shield": "-20",
+     "ID": "0",
+     "Hitbox": "top"
+    }
+   ]
+  },
+  {
+   "id": "attackairn",
+   "label": "Neutral Air",
+   "category": "Aerial Attacks",
+   "source": "hdr",
+   "startup": "3",
+   "faf": "42",
+   "landing": "8",
+   "autocancel": "1-2, 33–",
+   "hits": [
+    {
+     "Active": "3-6",
+     "Damage": "14",
+     "Angle": "Sakurai",
+     "BKB / KBG": "20 / 100",
+     "On shield": "+1",
+     "ID": "0, 1, 2",
+     "Hitbox": "handr, handl, hip"
+    },
+    {
+     "Active": "7-16",
+     "Damage": "10",
+     "Angle": "Sakurai",
+     "BKB / KBG": "5 / 100",
+     "On shield": "-1",
+     "ID": "0, 1",
+     "Hitbox": "handr, handl"
+    },
+    {
+     "Active": "7-16",
+     "Damage": "9",
+     "Angle": "Sakurai",
+     "BKB / KBG": "0 / 100",
+     "On shield": "-2",
+     "ID": "2",
+     "Hitbox": "hip"
+    }
+   ]
+  },
+  {
+   "id": "attackairf",
+   "label": "Forward Air",
+   "category": "Aerial Attacks",
+   "source": "hdr",
+   "startup": "16",
+   "faf": "52",
+   "landing": "11",
+   "autocancel": "1-9, 41–",
+   "hits": [
+    {
+     "Active": "16-23",
+     "Damage": "14",
+     "Angle": "Sakurai",
+     "BKB / KBG": "50 / 80",
+     "On shield": "-2",
+     "ID": "0",
+     "Hitbox": "shoulderl"
+    },
+    {
+     "Active": "16-23",
+     "Damage": "15",
+     "Angle": "Sakurai",
+     "BKB / KBG": "50 / 85",
+     "On shield": "-1",
+     "ID": "1",
+     "Hitbox": "arml"
+    }
+   ]
+  },
+  {
+   "id": "attackairb",
+   "label": "Back Air",
+   "category": "Aerial Attacks",
+   "source": "hdr",
+   "startup": "6",
+   "faf": "42",
+   "landing": "8",
+   "autocancel": "1-4, 30–",
+   "hits": [
+    {
+     "Active": "6-7",
+     "Damage": "13",
+     "Angle": "Sakurai",
+     "BKB / KBG": "30 / 95",
+     "On shield": "+1",
+     "ID": "0",
+     "Hitbox": "top"
+    },
+    {
+     "Active": "8-19",
+     "Damage": "10",
+     "Angle": "Sakurai",
+     "BKB / KBG": "10 / 85",
+     "On shield": "-1",
+     "ID": "0",
+     "Hitbox": "top"
+    }
+   ]
+  },
+  {
+   "id": "attackairhi",
+   "label": "Up Air",
+   "category": "Aerial Attacks",
+   "source": "hdr",
+   "startup": "9",
+   "faf": "43",
+   "landing": "7",
+   "autocancel": "1-4, 41–",
+   "hits": [
+    {
+     "Active": "9-13",
+     "Damage": "4.5",
+     "Angle": "367°",
+     "BKB / KBG": "55 fixed",
+     "On shield": "-3",
+     "ID": "0",
+     "Hitbox": "bust"
+    },
+    {
+     "Active": "9",
+     "Damage": "4.5",
+     "Angle": "367°",
+     "BKB / KBG": "55 fixed",
+     "On shield": "-3",
+     "ID": "1",
+     "Hitbox": "top"
+    },
+    {
+     "Active": "9-10",
+     "Damage": "4.5",
+     "Angle": "366°",
+     "BKB / KBG": "55 fixed",
+     "On shield": "-3",
+     "ID": "2",
+     "Hitbox": "top"
+    },
+    {
+     "Active": "10-12",
+     "Damage": "4.5",
+     "Angle": "366°",
+     "BKB / KBG": "55 fixed",
+     "On shield": "-3",
+     "ID": "1",
+     "Hitbox": "top"
+    },
+    {
+     "Active": "11-13",
+     "Damage": "4.5",
+     "Angle": "366°",
+     "BKB / KBG": "55 fixed",
+     "On shield": "-3",
+     "ID": "2",
+     "Hitbox": "top"
+    },
+    {
+     "Active": "14-19",
+     "Damage": "7",
+     "Angle": "79°",
+     "BKB / KBG": "50 / 100",
+     "On shield": "-2",
+     "ID": "0",
+     "Hitbox": "bust"
+    },
+    {
+     "Active": "14-16",
+     "Damage": "7",
+     "Angle": "79°",
+     "BKB / KBG": "50 / 100",
+     "On shield": "-2",
+     "ID": "1",
+     "Hitbox": "top"
+    },
+    {
+     "Active": "16-18",
+     "Damage": "7",
+     "Angle": "79°",
+     "BKB / KBG": "50 / 100",
+     "On shield": "-2",
+     "ID": "2",
+     "Hitbox": "top"
+    },
+    {
+     "Active": "18-19",
+     "Damage": "7",
+     "Angle": "79°",
+     "BKB / KBG": "50 / 100",
+     "On shield": "-2",
+     "ID": "1",
+     "Hitbox": "top"
+    }
+   ]
+  },
+  {
+   "id": "attackairlw",
+   "label": "Down Air",
+   "category": "Aerial Attacks",
+   "source": "hdr",
+   "startup": "12",
+   "faf": "37",
+   "landing": "7",
+   "autocancel": "1-10, 38–",
+   "hits": [
+    {
+     "Active": "12-24 (every 6)",
+     "Damage": "2",
+     "Angle": "70°",
+     "BKB / KBG": "22 / 30",
+     "On shield": "-4",
+     "ID": "0",
+     "Hitbox": "top"
+    },
+    {
+     "Active": "12-24 (every 6)",
+     "Damage": "1",
+     "Angle": "70°",
+     "BKB / KBG": "22 / 30",
+     "On shield": "-5",
+     "ID": "1",
+     "Hitbox": "top"
+    },
+    {
+     "Active": "30-31",
+     "Damage": "5",
+     "Angle": "75°",
+     "BKB / KBG": "70 / 65",
+     "On shield": "-3",
+     "ID": "0, 1",
+     "Hitbox": "top"
+    }
+   ]
+  },
+  {
+   "id": "specialn",
+   "label": "Neutral Special",
+   "category": "Special Attacks",
+   "source": "vanilla",
+   "startup": "–",
+   "faf": "63",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "base game counter",
+     "Damage": "base game counter",
+     "Angle": "base game counter",
+     "BKB / KBG": "base game counter",
+     "On shield": "base game counter",
+     "ID": "–",
+     "Hitbox": "–"
+    }
+   ]
+  },
+  {
+   "id": "specialnhit",
+   "label": "Neutral Special",
+   "category": "Special Attacks",
+   "source": "vanilla",
+   "startup": "–",
+   "faf": "55",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "base game counter",
+     "Damage": "base game counter",
+     "Angle": "base game counter",
+     "BKB / KBG": "base game counter",
+     "On shield": "base game counter",
+     "ID": "–",
+     "Hitbox": "–"
+    }
+   ]
+  },
+  {
+   "id": "specialnturn",
+   "label": "Neutral Special",
+   "category": "Special Attacks",
+   "source": "vanilla",
+   "startup": "15",
+   "faf": "70",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "spawns kinopiospore",
+     "Damage": "spawns kinopiospore",
+     "Angle": "spawns kinopiospore",
+     "BKB / KBG": "spawns kinopiospore",
+     "On shield": "spawns kinopiospore",
+     "ID": "–",
+     "Hitbox": "–"
+    }
+   ]
+  },
+  {
+   "id": "specialairn",
+   "label": "Neutral Special",
+   "category": "Special Attacks",
+   "source": "vanilla",
+   "startup": "–",
+   "faf": "63",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "base game counter",
+     "Damage": "base game counter",
+     "Angle": "base game counter",
+     "BKB / KBG": "base game counter",
+     "On shield": "base game counter",
+     "ID": "–",
+     "Hitbox": "–"
+    }
+   ]
+  },
+  {
+   "id": "specialairnhit",
+   "label": "Neutral Special",
+   "category": "Special Attacks",
+   "source": "vanilla",
+   "startup": "–",
+   "faf": "55",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "base game counter",
+     "Damage": "base game counter",
+     "Angle": "base game counter",
+     "BKB / KBG": "base game counter",
+     "On shield": "base game counter",
+     "ID": "–",
+     "Hitbox": "–"
+    }
+   ]
+  },
+  {
+   "id": "specialairnturn",
+   "label": "Neutral Special",
+   "category": "Special Attacks",
+   "source": "vanilla",
+   "startup": "15",
+   "faf": "70",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "spawns kinopiospore",
+     "Damage": "spawns kinopiospore",
+     "Angle": "spawns kinopiospore",
+     "BKB / KBG": "spawns kinopiospore",
+     "On shield": "spawns kinopiospore",
+     "ID": "–",
+     "Hitbox": "–"
+    }
+   ]
+  },
+  {
+   "id": "specialsstart",
+   "label": "Side Special",
+   "category": "Special Attacks",
+   "source": "vanilla",
+   "startup": "–",
+   "faf": "12",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "no hitboxes",
+     "Damage": "no hitboxes",
+     "Angle": "no hitboxes",
+     "BKB / KBG": "no hitboxes",
+     "On shield": "no hitboxes",
+     "ID": "–",
+     "Hitbox": "–"
+    }
+   ]
+  },
+  {
+   "id": "specialsjump",
+   "label": "Side Special",
+   "category": "Special Attacks",
+   "source": "hdr",
+   "startup": "1",
+   "faf": "31",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "1-30",
+     "Damage": "–",
+     "Angle": "–",
+     "BKB / KBG": "– / –",
+     "On shield": "–",
+     "ID": "0",
+     "Hitbox": "hip (search)"
+    }
+   ]
+  },
+  {
+   "id": "specialsend",
+   "label": "Side Special",
+   "category": "Special Attacks",
+   "source": "vanilla",
+   "startup": "–",
+   "faf": "36",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "no hitboxes",
+     "Damage": "no hitboxes",
+     "Angle": "no hitboxes",
+     "BKB / KBG": "no hitboxes",
+     "On shield": "no hitboxes",
+     "ID": "–",
+     "Hitbox": "–"
+    }
+   ]
+  },
+  {
+   "id": "specialshitend",
+   "label": "Side Special",
+   "category": "Special Attacks",
+   "source": "hdr",
+   "startup": "1",
+   "faf": "27",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "1-4",
+     "Damage": "15",
+     "Angle": "55°",
+     "BKB / KBG": "60 / 80",
+     "On shield": "-15",
+     "ID": "0",
+     "Hitbox": "top"
+    }
+   ]
+  },
+  {
+   "id": "specialairsstart",
+   "label": "Side Special",
+   "category": "Special Attacks",
+   "source": "vanilla",
+   "startup": "–",
+   "faf": "12",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "no hitboxes",
+     "Damage": "no hitboxes",
+     "Angle": "no hitboxes",
+     "BKB / KBG": "no hitboxes",
+     "On shield": "no hitboxes",
+     "ID": "–",
+     "Hitbox": "–"
+    }
+   ]
+  },
+  {
+   "id": "specialairsend",
+   "label": "Side Special",
+   "category": "Special Attacks",
+   "source": "hdr",
+   "startup": "–",
+   "faf": "52",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "no hitboxes",
+     "Damage": "no hitboxes",
+     "Angle": "no hitboxes",
+     "BKB / KBG": "no hitboxes",
+     "On shield": "no hitboxes",
+     "ID": "–",
+     "Hitbox": "–"
+    }
+   ]
+  },
+  {
+   "id": "specialhistart",
+   "label": "Up Special",
+   "category": "Special Attacks",
+   "source": "hdr",
+   "startup": "7",
+   "faf": "41",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "7-9",
+     "Damage": "3",
+     "Angle": "88°",
+     "BKB / KBG": "160 fixed",
+     "On shield": "-30",
+     "ID": "0",
+     "Hitbox": "top"
+    },
+    {
+     "Active": "7-9",
+     "Damage": "3",
+     "Angle": "100°",
+     "BKB / KBG": "130 fixed",
+     "On shield": "-30",
+     "ID": "1",
+     "Hitbox": "head"
+    },
+    {
+     "Active": "11-15",
+     "Damage": "1",
+     "Angle": "93°",
+     "BKB / KBG": "160 fixed",
+     "On shield": "-27",
+     "ID": "0",
+     "Hitbox": "top"
+    },
+    {
+     "Active": "11-21",
+     "Damage": "1",
+     "Angle": "367°",
+     "BKB / KBG": "70 fixed",
+     "On shield": "-27",
+     "ID": "2",
+     "Hitbox": "havel"
+    },
+    {
+     "Active": "22-27",
+     "Damage": "1",
+     "Angle": "368°",
+     "BKB / KBG": "80 fixed",
+     "On shield": "-16",
+     "ID": "1",
+     "Hitbox": "havel"
+    },
+    {
+     "Active": "22-27",
+     "Damage": "1",
+     "Angle": "368°",
+     "BKB / KBG": "70 fixed",
+     "On shield": "-16",
+     "ID": "2",
+     "Hitbox": "havel"
+    },
+    {
+     "Active": "31-32",
+     "Damage": "4",
+     "Angle": "81°",
+     "BKB / KBG": "90 / 105",
+     "On shield": "-5",
+     "ID": "0, 1",
+     "Hitbox": "havel, arml"
+    }
+   ]
+  },
+  {
+   "id": "specialhiopen",
+   "label": "Up Special",
+   "category": "Special Attacks",
+   "source": "vanilla",
+   "startup": "–",
+   "faf": "21",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "no hitboxes",
+     "Damage": "no hitboxes",
+     "Angle": "no hitboxes",
+     "BKB / KBG": "no hitboxes",
+     "On shield": "no hitboxes",
+     "ID": "–",
+     "Hitbox": "–"
+    }
+   ]
+  },
+  {
+   "id": "specialhifall",
+   "label": "Up Special",
+   "category": "Special Attacks",
+   "source": "vanilla",
+   "startup": "–",
+   "faf": "–",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "no hitboxes",
+     "Damage": "no hitboxes",
+     "Angle": "no hitboxes",
+     "BKB / KBG": "no hitboxes",
+     "On shield": "no hitboxes",
+     "ID": "–",
+     "Hitbox": "–"
+    }
+   ]
+  },
+  {
+   "id": "specialairhistart",
+   "label": "Up Special",
+   "category": "Special Attacks",
+   "source": "hdr",
+   "startup": "7",
+   "faf": "41",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "7-9",
+     "Damage": "3",
+     "Angle": "88°",
+     "BKB / KBG": "160 fixed",
+     "On shield": "-30",
+     "ID": "0",
+     "Hitbox": "top"
+    },
+    {
+     "Active": "7-9",
+     "Damage": "3",
+     "Angle": "100°",
+     "BKB / KBG": "130 fixed",
+     "On shield": "-30",
+     "ID": "1",
+     "Hitbox": "head"
+    },
+    {
+     "Active": "11-15",
+     "Damage": "1",
+     "Angle": "93°",
+     "BKB / KBG": "160 fixed",
+     "On shield": "-27",
+     "ID": "0",
+     "Hitbox": "top"
+    },
+    {
+     "Active": "11-21",
+     "Damage": "1",
+     "Angle": "367°",
+     "BKB / KBG": "70 fixed",
+     "On shield": "-27",
+     "ID": "2",
+     "Hitbox": "havel"
+    },
+    {
+     "Active": "22-27",
+     "Damage": "1",
+     "Angle": "368°",
+     "BKB / KBG": "80 fixed",
+     "On shield": "-16",
+     "ID": "1",
+     "Hitbox": "havel"
+    },
+    {
+     "Active": "22-27",
+     "Damage": "1",
+     "Angle": "368°",
+     "BKB / KBG": "70 fixed",
+     "On shield": "-16",
+     "ID": "2",
+     "Hitbox": "havel"
+    },
+    {
+     "Active": "31-32",
+     "Damage": "4",
+     "Angle": "81°",
+     "BKB / KBG": "90 / 105",
+     "On shield": "-5",
+     "ID": "0, 1",
+     "Hitbox": "havel, arml"
+    }
+   ]
+  },
+  {
+   "id": "specialairhiend",
+   "label": "Up Special",
+   "category": "Special Attacks",
+   "source": "vanilla",
+   "startup": "–",
+   "faf": "16",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "no hitboxes",
+     "Damage": "no hitboxes",
+     "Angle": "no hitboxes",
+     "BKB / KBG": "no hitboxes",
+     "On shield": "no hitboxes",
+     "ID": "–",
+     "Hitbox": "–"
+    }
+   ]
+  },
+  {
+   "id": "speciallw",
+   "label": "Down Special",
+   "category": "Special Attacks",
+   "source": "hdr",
+   "startup": "1",
+   "faf": "40",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "spawns daikon",
+     "Damage": "spawns daikon",
+     "Angle": "spawns daikon",
+     "BKB / KBG": "spawns daikon",
+     "On shield": "spawns daikon",
+     "ID": "–",
+     "Hitbox": "–"
+    }
+   ]
+  },
+  {
+   "id": "specialairlw",
+   "label": "Down Special",
+   "category": "Special Attacks",
+   "source": "hdr",
+   "startup": "–",
+   "faf": "20",
+   "landing": "5",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "no hitboxes",
+     "Damage": "no hitboxes",
+     "Angle": "no hitboxes",
+     "BKB / KBG": "no hitboxes",
+     "On shield": "no hitboxes",
+     "ID": "–",
+     "Hitbox": "–"
+    }
+   ]
+  },
+  {
+   "id": "catch",
+   "label": "Grab",
+   "category": "Grabs",
+   "source": "hdr",
+   "startup": "–",
+   "faf": "36",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "7-8",
+     "Damage": "–",
+     "Angle": "–",
+     "BKB / KBG": "– / –",
+     "On shield": "–",
+     "ID": "0",
+     "Hitbox": "grab"
+    }
+   ]
+  },
+  {
+   "id": "catchpull",
+   "label": "Grab",
+   "category": "Grabs",
+   "source": "vanilla",
+   "startup": "1",
+   "faf": "2",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "spawns kinopio",
+     "Damage": "spawns kinopio",
+     "Angle": "spawns kinopio",
+     "BKB / KBG": "spawns kinopio",
+     "On shield": "spawns kinopio",
+     "ID": "–",
+     "Hitbox": "–"
+    }
+   ]
+  },
+  {
+   "id": "catchwait",
+   "label": "Grab",
+   "category": "Grabs",
+   "source": "vanilla",
+   "startup": "1",
+   "faf": "–",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "spawns kinopio",
+     "Damage": "spawns kinopio",
+     "Angle": "spawns kinopio",
+     "BKB / KBG": "spawns kinopio",
+     "On shield": "spawns kinopio",
+     "ID": "–",
+     "Hitbox": "–"
+    }
+   ]
+  },
+  {
+   "id": "catchattack",
+   "label": "Pummel",
+   "category": "Grabs",
+   "source": "vanilla",
+   "startup": "1",
+   "faf": "8",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "1",
+     "Damage": "1.3",
+     "Angle": "Sakurai",
+     "BKB / KBG": "30 fixed",
+     "On shield": "–",
+     "ID": "0",
+     "Hitbox": "top"
+    }
+   ]
+  },
+  {
+   "id": "catchcut",
+   "label": "Grab",
+   "category": "Grabs",
+   "source": "vanilla",
+   "startup": "–",
+   "faf": "30",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "no hitboxes",
+     "Damage": "no hitboxes",
+     "Angle": "no hitboxes",
+     "BKB / KBG": "no hitboxes",
+     "On shield": "no hitboxes",
+     "ID": "–",
+     "Hitbox": "–"
+    }
+   ]
+  },
+  {
+   "id": "catchdash",
+   "label": "Dash Grab",
+   "category": "Grabs",
+   "source": "hdr",
+   "startup": "–",
+   "faf": "41",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "9-10",
+     "Damage": "–",
+     "Angle": "–",
+     "BKB / KBG": "– / –",
+     "On shield": "–",
+     "ID": "0",
+     "Hitbox": "grab"
+    }
+   ]
+  },
+  {
+   "id": "catchturn",
+   "label": "Pivot Grab",
+   "category": "Grabs",
+   "source": "hdr",
+   "startup": "–",
+   "faf": "38",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "10-11",
+     "Damage": "–",
+     "Angle": "–",
+     "BKB / KBG": "– / –",
+     "On shield": "–",
+     "ID": "0",
+     "Hitbox": "grab"
+    }
+   ]
+  },
+  {
+   "id": "throwf",
+   "label": "Forward Throw",
+   "category": "Throws",
+   "source": "hdr",
+   "startup": "19",
+   "faf": "34",
+   "landing": "15",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "1",
+     "Damage": "8",
+     "Angle": "45°",
+     "BKB / KBG": "55 / 118",
+     "On shield": "–",
+     "ID": "0",
+     "Hitbox": "–"
+    },
+    {
+     "Active": "1-14",
+     "Damage": "3",
+     "Angle": "Sakurai",
+     "BKB / KBG": "40 / 100",
+     "On shield": "–",
+     "ID": "0",
+     "Hitbox": "–"
+    },
+    {
+     "Active": "15-18",
+     "Damage": "2",
+     "Angle": "Sakurai",
+     "BKB / KBG": "28 / 295",
+     "On shield": "–",
+     "ID": "0",
+     "Hitbox": "top"
+    }
+   ]
+  },
+  {
+   "id": "throwb",
+   "label": "Back Throw",
+   "category": "Throws",
+   "source": "hdr",
+   "startup": "22",
+   "faf": "43",
+   "landing": "21",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "1",
+     "Damage": "9",
+     "Angle": "127°",
+     "BKB / KBG": "40 / 84",
+     "On shield": "–",
+     "ID": "0",
+     "Hitbox": "–"
+    },
+    {
+     "Active": "1-19",
+     "Damage": "3",
+     "Angle": "Sakurai",
+     "BKB / KBG": "40 / 100",
+     "On shield": "–",
+     "ID": "0",
+     "Hitbox": "–"
+    },
+    {
+     "Active": "20-21",
+     "Damage": "2",
+     "Angle": "70°",
+     "BKB / KBG": "10 / 200",
+     "On shield": "–",
+     "ID": "0",
+     "Hitbox": "top"
+    }
+   ]
+  },
+  {
+   "id": "throwhi",
+   "label": "Up Throw",
+   "category": "Throws",
+   "source": "hdr",
+   "startup": "26",
+   "faf": "42",
+   "landing": "16",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "1",
+     "Damage": "6",
+     "Angle": "88°",
+     "BKB / KBG": "40 / 65",
+     "On shield": "–",
+     "ID": "0",
+     "Hitbox": "–"
+    },
+    {
+     "Active": "1-18",
+     "Damage": "3",
+     "Angle": "Sakurai",
+     "BKB / KBG": "40 / 100",
+     "On shield": "–",
+     "ID": "0",
+     "Hitbox": "–"
+    },
+    {
+     "Active": "19-20",
+     "Damage": "2",
+     "Angle": "80°",
+     "BKB / KBG": "20 fixed",
+     "On shield": "–",
+     "ID": "0",
+     "Hitbox": "handr"
+    }
+   ]
+  },
+  {
+   "id": "throwlw",
+   "label": "Down Throw",
+   "category": "Throws",
+   "source": "vanilla",
+   "startup": "–",
+   "faf": "65",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "base game throw",
+     "Damage": "base game throw",
+     "Angle": "base game throw",
+     "BKB / KBG": "base game throw",
+     "On shield": "base game throw",
+     "ID": "–",
+     "Hitbox": "–"
+    }
+   ]
+  },
+  {
+   "id": "escapen",
+   "label": "Spot Dodge",
+   "category": "Defensive",
+   "source": "vanilla",
+   "startup": "–",
+   "faf": "27",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "intangible 3–15",
+     "Damage": "intangible 3–15",
+     "Angle": "intangible 3–15",
+     "BKB / KBG": "intangible 3–15",
+     "On shield": "intangible 3–15",
+     "ID": "–",
+     "Hitbox": "–"
+    }
+   ]
+  },
+  {
+   "id": "escapef",
+   "label": "Forward Roll",
+   "category": "Defensive",
+   "source": "vanilla",
+   "startup": "–",
+   "faf": "34",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "intangible 4–13",
+     "Damage": "intangible 4–13",
+     "Angle": "intangible 4–13",
+     "BKB / KBG": "intangible 4–13",
+     "On shield": "intangible 4–13",
+     "ID": "–",
+     "Hitbox": "–"
+    }
+   ]
+  },
+  {
+   "id": "escapeb",
+   "label": "Back Roll",
+   "category": "Defensive",
+   "source": "vanilla",
+   "startup": "–",
+   "faf": "34",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "intangible 4–13",
+     "Damage": "intangible 4–13",
+     "Angle": "intangible 4–13",
+     "BKB / KBG": "intangible 4–13",
+     "On shield": "intangible 4–13",
+     "ID": "–",
+     "Hitbox": "–"
+    }
+   ]
+  },
+  {
+   "id": "escapeair",
+   "label": "Air Dodge",
+   "category": "Defensive",
+   "source": "hdr",
+   "startup": "–",
+   "faf": "62",
+   "landing": "10",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "intangible 4–26",
+     "Damage": "intangible 4–26",
+     "Angle": "intangible 4–26",
+     "BKB / KBG": "intangible 4–26",
+     "On shield": "intangible 4–26",
+     "ID": "–",
+     "Hitbox": "–"
+    }
+   ]
+  },
+  {
+   "id": "escapeairslide",
+   "label": "Air Dodge",
+   "category": "Defensive",
+   "source": "hdr",
+   "startup": "–",
+   "faf": "62",
+   "landing": "10",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "intangible 4–26",
+     "Damage": "intangible 4–26",
+     "Angle": "intangible 4–26",
+     "BKB / KBG": "intangible 4–26",
+     "On shield": "intangible 4–26",
+     "ID": "–",
+     "Hitbox": "–"
+    }
+   ]
+  },
+  {
+   "id": "cliffattack",
+   "label": "Ledge Attack",
+   "category": "Defensive",
+   "source": "vanilla",
+   "startup": "18",
+   "faf": "56",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "18-20",
+     "Damage": "9",
+     "Angle": "45°",
+     "BKB / KBG": "90 / 20",
+     "On shield": "-31",
+     "ID": "0",
+     "Hitbox": "top"
+    }
+   ]
+  },
+  {
+   "id": "downattacku",
+   "label": "Get-Up Attack",
+   "category": "Defensive",
+   "source": "vanilla",
+   "startup": "14",
+   "faf": "50",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "14-15",
+     "Damage": "7",
+     "Angle": "48°",
+     "BKB / KBG": "80 / 48",
+     "On shield": "-30",
+     "ID": "0",
+     "Hitbox": "top"
+    },
+    {
+     "Active": "22-23",
+     "Damage": "7",
+     "Angle": "48°",
+     "BKB / KBG": "80 / 48",
+     "On shield": "-22",
+     "ID": "0",
+     "Hitbox": "top"
+    }
+   ]
+  },
+  {
+   "id": "downattackd",
+   "label": "Get-Up Attack",
+   "category": "Defensive",
+   "source": "vanilla",
+   "startup": "14",
+   "faf": "50",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "14-15",
+     "Damage": "7",
+     "Angle": "48°",
+     "BKB / KBG": "80 / 48",
+     "On shield": "-30",
+     "ID": "0",
+     "Hitbox": "top"
+    },
+    {
+     "Active": "23-24",
+     "Damage": "7",
+     "Angle": "48°",
+     "BKB / KBG": "80 / 48",
+     "On shield": "-21",
+     "ID": "0",
+     "Hitbox": "top"
+    }
+   ]
+  },
+  {
+   "id": "damagefall",
+   "label": "DamageFall",
+   "category": "Defensive",
+   "source": "vanilla",
+   "startup": "–",
+   "faf": "–",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "no hitboxes",
+     "Damage": "no hitboxes",
+     "Angle": "no hitboxes",
+     "BKB / KBG": "no hitboxes",
+     "On shield": "no hitboxes",
+     "ID": "–",
+     "Hitbox": "–"
+    }
+   ]
+  },
+  {
+   "id": "downboundu",
+   "label": "DownBoundU",
+   "category": "Defensive",
+   "source": "vanilla",
+   "startup": "–",
+   "faf": "26",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "no hitboxes",
+     "Damage": "no hitboxes",
+     "Angle": "no hitboxes",
+     "BKB / KBG": "no hitboxes",
+     "On shield": "no hitboxes",
+     "ID": "–",
+     "Hitbox": "–"
+    }
+   ]
+  },
+  {
+   "id": "downwaitu",
+   "label": "DownWaitU",
+   "category": "Defensive",
+   "source": "vanilla",
+   "startup": "–",
+   "faf": "–",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "no hitboxes",
+     "Damage": "no hitboxes",
+     "Angle": "no hitboxes",
+     "BKB / KBG": "no hitboxes",
+     "On shield": "no hitboxes",
+     "ID": "–",
+     "Hitbox": "–"
+    }
+   ]
+  },
+  {
+   "id": "downdamageu",
+   "label": "DownDamageU",
+   "category": "Defensive",
+   "source": "vanilla",
+   "startup": "–",
+   "faf": "14",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "no hitboxes",
+     "Damage": "no hitboxes",
+     "Angle": "no hitboxes",
+     "BKB / KBG": "no hitboxes",
+     "On shield": "no hitboxes",
+     "ID": "–",
+     "Hitbox": "–"
+    }
+   ]
+  },
+  {
+   "id": "downdamageu3",
+   "label": "DownDamageU3",
+   "category": "Defensive",
+   "source": "vanilla",
+   "startup": "–",
+   "faf": "40",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "no hitboxes",
+     "Damage": "no hitboxes",
+     "Angle": "no hitboxes",
+     "BKB / KBG": "no hitboxes",
+     "On shield": "no hitboxes",
+     "ID": "–",
+     "Hitbox": "–"
+    }
+   ]
+  },
+  {
+   "id": "downeatu",
+   "label": "DownEatU",
+   "category": "Defensive",
+   "source": "vanilla",
+   "startup": "–",
+   "faf": "30",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "no hitboxes",
+     "Damage": "no hitboxes",
+     "Angle": "no hitboxes",
+     "BKB / KBG": "no hitboxes",
+     "On shield": "no hitboxes",
+     "ID": "–",
+     "Hitbox": "–"
+    }
+   ]
+  },
+  {
+   "id": "downstandu",
+   "label": "Get-Up",
+   "category": "Defensive",
+   "source": "vanilla",
+   "startup": "–",
+   "faf": "30",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "no hitboxes",
+     "Damage": "no hitboxes",
+     "Angle": "no hitboxes",
+     "BKB / KBG": "no hitboxes",
+     "On shield": "no hitboxes",
+     "ID": "–",
+     "Hitbox": "–"
+    }
+   ]
+  },
+  {
+   "id": "downforwardu",
+   "label": "Get-Up Roll",
+   "category": "Defensive",
+   "source": "vanilla",
+   "startup": "–",
+   "faf": "36",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "no hitboxes",
+     "Damage": "no hitboxes",
+     "Angle": "no hitboxes",
+     "BKB / KBG": "no hitboxes",
+     "On shield": "no hitboxes",
+     "ID": "–",
+     "Hitbox": "–"
+    }
+   ]
+  },
+  {
+   "id": "downbacku",
+   "label": "Get-Up Roll",
+   "category": "Defensive",
+   "source": "vanilla",
+   "startup": "–",
+   "faf": "36",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "no hitboxes",
+     "Damage": "no hitboxes",
+     "Angle": "no hitboxes",
+     "BKB / KBG": "no hitboxes",
+     "On shield": "no hitboxes",
+     "ID": "–",
+     "Hitbox": "–"
+    }
+   ]
+  },
+  {
+   "id": "downspot",
+   "label": "DownSpot",
+   "category": "Defensive",
+   "source": "vanilla",
+   "startup": "–",
+   "faf": "30",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "no hitboxes",
+     "Damage": "no hitboxes",
+     "Angle": "no hitboxes",
+     "BKB / KBG": "no hitboxes",
+     "On shield": "no hitboxes",
+     "ID": "–",
+     "Hitbox": "–"
+    }
+   ]
+  },
+  {
+   "id": "downboundd",
+   "label": "DownBoundD",
+   "category": "Defensive",
+   "source": "vanilla",
+   "startup": "–",
+   "faf": "26",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "no hitboxes",
+     "Damage": "no hitboxes",
+     "Angle": "no hitboxes",
+     "BKB / KBG": "no hitboxes",
+     "On shield": "no hitboxes",
+     "ID": "–",
+     "Hitbox": "–"
+    }
+   ]
+  },
+  {
+   "id": "downwaitd",
+   "label": "DownWaitD",
+   "category": "Defensive",
+   "source": "vanilla",
+   "startup": "–",
+   "faf": "–",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "no hitboxes",
+     "Damage": "no hitboxes",
+     "Angle": "no hitboxes",
+     "BKB / KBG": "no hitboxes",
+     "On shield": "no hitboxes",
+     "ID": "–",
+     "Hitbox": "–"
+    }
+   ]
+  },
+  {
+   "id": "downdamaged",
+   "label": "DownDamageD",
+   "category": "Defensive",
+   "source": "vanilla",
+   "startup": "–",
+   "faf": "14",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "no hitboxes",
+     "Damage": "no hitboxes",
+     "Angle": "no hitboxes",
+     "BKB / KBG": "no hitboxes",
+     "On shield": "no hitboxes",
+     "ID": "–",
+     "Hitbox": "–"
+    }
+   ]
+  },
+  {
+   "id": "downdamaged3",
+   "label": "DownDamageD3",
+   "category": "Defensive",
+   "source": "vanilla",
+   "startup": "–",
+   "faf": "40",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "no hitboxes",
+     "Damage": "no hitboxes",
+     "Angle": "no hitboxes",
+     "BKB / KBG": "no hitboxes",
+     "On shield": "no hitboxes",
+     "ID": "–",
+     "Hitbox": "–"
+    }
+   ]
+  },
+  {
+   "id": "downeatd",
+   "label": "DownEatD",
+   "category": "Defensive",
+   "source": "vanilla",
+   "startup": "–",
+   "faf": "30",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "no hitboxes",
+     "Damage": "no hitboxes",
+     "Angle": "no hitboxes",
+     "BKB / KBG": "no hitboxes",
+     "On shield": "no hitboxes",
+     "ID": "–",
+     "Hitbox": "–"
+    }
+   ]
+  },
+  {
+   "id": "downstandd",
+   "label": "Get-Up",
+   "category": "Defensive",
+   "source": "vanilla",
+   "startup": "–",
+   "faf": "30",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "no hitboxes",
+     "Damage": "no hitboxes",
+     "Angle": "no hitboxes",
+     "BKB / KBG": "no hitboxes",
+     "On shield": "no hitboxes",
+     "ID": "–",
+     "Hitbox": "–"
+    }
+   ]
+  },
+  {
+   "id": "downforwardd",
+   "label": "Get-Up Roll",
+   "category": "Defensive",
+   "source": "vanilla",
+   "startup": "–",
+   "faf": "36",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "no hitboxes",
+     "Damage": "no hitboxes",
+     "Angle": "no hitboxes",
+     "BKB / KBG": "no hitboxes",
+     "On shield": "no hitboxes",
+     "ID": "–",
+     "Hitbox": "–"
+    }
+   ]
+  },
+  {
+   "id": "downbackd",
+   "label": "Get-Up Roll",
+   "category": "Defensive",
+   "source": "vanilla",
+   "startup": "–",
+   "faf": "36",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "no hitboxes",
+     "Damage": "no hitboxes",
+     "Angle": "no hitboxes",
+     "BKB / KBG": "no hitboxes",
+     "On shield": "no hitboxes",
+     "ID": "–",
+     "Hitbox": "–"
+    }
+   ]
+  },
+  {
+   "id": "passive",
+   "label": "Tech",
+   "category": "Defensive",
+   "source": "vanilla",
+   "startup": "–",
+   "faf": "27",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "no hitboxes",
+     "Damage": "no hitboxes",
+     "Angle": "no hitboxes",
+     "BKB / KBG": "no hitboxes",
+     "On shield": "no hitboxes",
+     "ID": "–",
+     "Hitbox": "–"
+    }
+   ]
+  },
+  {
+   "id": "passivestandf",
+   "label": "Tech",
+   "category": "Defensive",
+   "source": "vanilla",
+   "startup": "–",
+   "faf": "41",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "no hitboxes",
+     "Damage": "no hitboxes",
+     "Angle": "no hitboxes",
+     "BKB / KBG": "no hitboxes",
+     "On shield": "no hitboxes",
+     "ID": "–",
+     "Hitbox": "–"
+    }
+   ]
+  },
+  {
+   "id": "passivestandb",
+   "label": "Tech",
+   "category": "Defensive",
+   "source": "vanilla",
+   "startup": "–",
+   "faf": "41",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "no hitboxes",
+     "Damage": "no hitboxes",
+     "Angle": "no hitboxes",
+     "BKB / KBG": "no hitboxes",
+     "On shield": "no hitboxes",
+     "ID": "–",
+     "Hitbox": "–"
+    }
+   ]
+  },
+  {
+   "id": "passivewall",
+   "label": "Tech",
+   "category": "Defensive",
+   "source": "vanilla",
+   "startup": "–",
+   "faf": "27",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "no hitboxes",
+     "Damage": "no hitboxes",
+     "Angle": "no hitboxes",
+     "BKB / KBG": "no hitboxes",
+     "On shield": "no hitboxes",
+     "ID": "–",
+     "Hitbox": "–"
+    }
+   ]
+  },
+  {
+   "id": "passivewalljump",
+   "label": "Tech",
+   "category": "Defensive",
+   "source": "vanilla",
+   "startup": "–",
+   "faf": "41",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "no hitboxes",
+     "Damage": "no hitboxes",
+     "Angle": "no hitboxes",
+     "BKB / KBG": "no hitboxes",
+     "On shield": "no hitboxes",
+     "ID": "–",
+     "Hitbox": "–"
+    }
+   ]
+  },
+  {
+   "id": "passiveceil",
+   "label": "Tech",
+   "category": "Defensive",
+   "source": "vanilla",
+   "startup": "–",
+   "faf": "27",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "no hitboxes",
+     "Damage": "no hitboxes",
+     "Angle": "no hitboxes",
+     "BKB / KBG": "no hitboxes",
+     "On shield": "no hitboxes",
+     "ID": "–",
+     "Hitbox": "–"
+    }
+   ]
+  },
+  {
+   "id": "pass",
+   "label": "Pass",
+   "category": "Defensive",
+   "source": "vanilla",
+   "startup": "–",
+   "faf": "31",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "no hitboxes",
+     "Damage": "no hitboxes",
+     "Angle": "no hitboxes",
+     "BKB / KBG": "no hitboxes",
+     "On shield": "no hitboxes",
+     "ID": "–",
+     "Hitbox": "–"
+    }
+   ]
+  },
+  {
+   "id": "cliffcatch",
+   "label": "Ledge Grab",
+   "category": "Defensive",
+   "source": "vanilla",
+   "startup": "–",
+   "faf": "20",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "intangible 1–29",
+     "Damage": "intangible 1–29",
+     "Angle": "intangible 1–29",
+     "BKB / KBG": "intangible 1–29",
+     "On shield": "intangible 1–29",
+     "ID": "–",
+     "Hitbox": "–"
+    }
+   ]
+  },
+  {
+   "id": "cliffwait",
+   "label": "Ledge Hang",
+   "category": "Defensive",
+   "source": "vanilla",
+   "startup": "–",
+   "faf": "–",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "no hitboxes",
+     "Damage": "no hitboxes",
+     "Angle": "no hitboxes",
+     "BKB / KBG": "no hitboxes",
+     "On shield": "no hitboxes",
+     "ID": "–",
+     "Hitbox": "–"
+    }
+   ]
+  },
+  {
+   "id": "cliffclimb",
+   "label": "Ledge Climb",
+   "category": "Defensive",
+   "source": "vanilla",
+   "startup": "–",
+   "faf": "33",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "no hitboxes",
+     "Damage": "no hitboxes",
+     "Angle": "no hitboxes",
+     "BKB / KBG": "no hitboxes",
+     "On shield": "no hitboxes",
+     "ID": "–",
+     "Hitbox": "–"
+    }
+   ]
+  },
+  {
+   "id": "cliffescape",
+   "label": "Ledge Roll",
+   "category": "Defensive",
+   "source": "hdr",
+   "startup": "–",
+   "faf": "50",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "no hitboxes",
+     "Damage": "no hitboxes",
+     "Angle": "no hitboxes",
+     "BKB / KBG": "no hitboxes",
+     "On shield": "no hitboxes",
+     "ID": "–",
+     "Hitbox": "–"
+    }
+   ]
+  },
+  {
+   "id": "cliffjump1",
+   "label": "Ledge Jump",
+   "category": "Defensive",
+   "source": "vanilla",
+   "startup": "–",
+   "faf": "13",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "no hitboxes",
+     "Damage": "no hitboxes",
+     "Angle": "no hitboxes",
+     "BKB / KBG": "no hitboxes",
+     "On shield": "no hitboxes",
+     "ID": "–",
+     "Hitbox": "–"
+    }
+   ]
+  },
+  {
+   "id": "cliffjump2",
+   "label": "Ledge Jump",
+   "category": "Defensive",
+   "source": "vanilla",
+   "startup": "–",
+   "faf": "30",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "no hitboxes",
+     "Damage": "no hitboxes",
+     "Angle": "no hitboxes",
+     "BKB / KBG": "no hitboxes",
+     "On shield": "no hitboxes",
+     "ID": "–",
+     "Hitbox": "–"
+    }
+   ]
+  },
+  {
+   "id": "landinglight",
+   "label": "Landing",
+   "category": "Other",
+   "source": "vanilla",
+   "startup": "–",
+   "faf": "2",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "no hitboxes",
+     "Damage": "no hitboxes",
+     "Angle": "no hitboxes",
+     "BKB / KBG": "no hitboxes",
+     "On shield": "no hitboxes",
+     "ID": "–",
+     "Hitbox": "–"
+    }
+   ]
+  },
+  {
+   "id": "landingheavy",
+   "label": "Landing",
+   "category": "Other",
+   "source": "vanilla",
+   "startup": "–",
+   "faf": "6",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "no hitboxes",
+     "Damage": "no hitboxes",
+     "Angle": "no hitboxes",
+     "BKB / KBG": "no hitboxes",
+     "On shield": "no hitboxes",
+     "ID": "–",
+     "Hitbox": "–"
+    }
+   ]
+  },
+  {
+   "id": "guardon",
+   "label": "Shield",
+   "category": "Other",
+   "source": "vanilla",
+   "startup": "–",
+   "faf": "8",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "no hitboxes",
+     "Damage": "no hitboxes",
+     "Angle": "no hitboxes",
+     "BKB / KBG": "no hitboxes",
+     "On shield": "no hitboxes",
+     "ID": "–",
+     "Hitbox": "–"
+    }
+   ]
+  },
+  {
+   "id": "guard",
+   "label": "Shield",
+   "category": "Other",
+   "source": "vanilla",
+   "startup": "–",
+   "faf": "–",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "no hitboxes",
+     "Damage": "no hitboxes",
+     "Angle": "no hitboxes",
+     "BKB / KBG": "no hitboxes",
+     "On shield": "no hitboxes",
+     "ID": "–",
+     "Hitbox": "–"
+    }
+   ]
+  },
+  {
+   "id": "guardoff",
+   "label": "Shield",
+   "category": "Other",
+   "source": "vanilla",
+   "startup": "–",
+   "faf": "12",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "no hitboxes",
+     "Damage": "no hitboxes",
+     "Angle": "no hitboxes",
+     "BKB / KBG": "no hitboxes",
+     "On shield": "no hitboxes",
+     "ID": "–",
+     "Hitbox": "–"
+    }
+   ]
+  }
+ ],
+ "notes": "◆ Final Mix replaces the vanilla animation, which changes when the move ends. Final Mix replaces the animation (34 -> 38 frames). Down Tilt Final Mix replaces the animation (76 -> 75 frames). Forward Air Final Mix replaces the animation (64 -> 63 frames). Back Air Peach’s attacks, specials and throws are read from the Final Mix fighter scripts and motion list. Frames shown are real game frames, not animation frames. ‡ Animation speed changes mid-move. Up Tilt, Neutral Air, Up Air, Grab, Forward Throw, Back Throw FAF is the motion list cancel frame. Up Air has two cancel frames listed, 45 and 43; this page uses 43. Neutral Special (Air, Hit) has 56 and 55; this page uses 55. Base game scripts were not read for this page, so no hit data is listed and FAF is the base game cancel frame. Neutral Special, Neutral Special (Hit), Neutral Special (Air), Neutral Special (Air, Hit), Side Special (End), Down Throw Shown with no hitboxes on the word of project notes, not a script. Up Special (Open) The box on Peach’s hip is a search box, not a hitbox. When it finds a foe, the 15% hit comes from Side Special (Hit End). Touching a wall in the first 24 frames of the leap also plays the bounce, at 0.6 speed. Side Special (Jump) FAF here is the animation’s length: the motion list sets no cancel frame for this action. Up Special (Start), Up Special (Air, Start), Up Special (Open), Side Special (Jump) Head and arms are intangible on frames 14-20. Up Smash The hitboxes follow Peach’s left leg and knee. Down Tilt Shield advantage for aerials assumes Peach lands right after the hit. Neutral Air, Forward Air, Back Air, Up Air, Down Air Damage comes from the turnip item, which has no table here. Down Special Landing lag and fighter attributes are unchanged. Timing from fighter_param_motion (escape_n_cancel_frame), not the animation. Spot Dodge Intangible on frames 3-15. Spot Dodge Timing from fighter_param_motion (escape_f_cancel_frame), not the animation. Forward Roll Intangible on frames 4-13. Forward Roll, Back Roll Timing from fighter_param_motion (escape_b_cancel_frame), not the animation. Back Roll FAF is Final Mix's runtime calculation rather than a param: the air dodge stalls for 28 frames and ends once the fighter has fallen 35 units, so it follows their gravity and fall speed. Air Dodge, Air Dodge (Directional) Intangible on frames 4-26. Air Dodge, Air Dodge (Directional) Landing lag is 10 frames, from common's `landing_frame_escape_air` — the param Final Mix's air dodge status hands the landing when the dodge ends on the ground. Air Dodge Landing lag is 10 frames, from param_motion's `landing_frame_escape_air_slide_max` — the param Final Mix's air dodge status hands the landing when the dodge ends on the ground. Air Dodge (Directional) Held: the animation is a hold placeholder, so this ends on release or on a state change rather than on a fixed frame. Shield"
+}

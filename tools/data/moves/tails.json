@@ -1,0 +1,46 @@
+{
+ "name": "Tails",
+ "series": "Sonic the Hedgehog series",
+ "base": "Sonic",
+ "summary": "Sonic's two-tailed friend. He flies with his tails, shoots a bouncing energy ball that stuns, and can grab an opponent out of the air and carry them.",
+ "moves": {
+  "Neutral Special": {
+   "alt": "Energy Ball",
+   "desc": "He shoots an energy ball that stuns opponents in its path. The ball bounces off the ground and walls."
+  },
+  "Forward Special": {
+   "alt": "Air Lift",
+   "desc": "He leaps forward looking for an opponent to grab. On a grab he carries them forward and kicks them away."
+  },
+  "Up Special": {
+   "alt": "Tail Copter",
+   "desc": "He flies with his tails. Each press of the special button flaps upward, up to 8 times."
+  },
+  "Down Special": {
+   "alt": "Spin Dash",
+   "desc": "A fast dash forward. Hold the special button to power it up."
+  },
+  "Final Smash": {
+   "alt": "Tornado Plane",
+   "desc": "He boards the Tornado and flies off screen. Move the reticle up and down with the stick and press special to send the plane through; it passes three times before he jumps out."
+  }
+ },
+ "tech": [
+  {
+   "title": "Tail Copter height comes from flapping",
+   "points": [
+    "The height comes from pressing special repeatedly. Holding up alone rises only about a third as far."
+   ]
+  },
+  {
+   "title": "Final Smash must be steered",
+   "points": [
+    "With no input the plane misses. Steered, it did 46% in testing."
+   ]
+  }
+ ],
+ "finalMixChanges": [
+  "Tail Copter is capped at 52 frames of flight, after which he is helpless. Sideways drift during it is x0.75.",
+  "With the cap, the highest flight from the ground fell from about 94 to about 75 units."
+ ]
+}

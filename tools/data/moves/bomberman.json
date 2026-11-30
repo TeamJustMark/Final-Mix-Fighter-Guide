@@ -1,0 +1,120 @@
+{
+ "name": "Bomberman",
+ "series": "Bomberman",
+ "base": "Pac-Man",
+ "summary": "Bomberman, taken from the Ultimate S mod, plays around a placed bomb that he or anyone else can knock about and that he detonates with a second press. Many of his strong hits are fire explosions; he weighs 87 and can wall jump.",
+ "moves": {
+  "Jab": {
+   "desc": "Three hits: 2% on frame 3, 2.5%, then 3% that launches at angle 40."
+  },
+  "Forward Tilt": {
+   "desc": "7-8% on frame 6. Can be angled: up sends at 60 degrees, down pops the opponent up with 4 frames of bonus hitstun."
+  },
+  "Up Tilt": {
+   "desc": "7% on frame 5, sending up and slightly behind (angle 110)."
+  },
+  "Down Tilt": {
+   "desc": "7% on frame 5, launching upwards (angle 80)."
+  },
+  "Dash Attack": {
+   "desc": "11% on frame 7, then a weaker 8% hit from frame 12 that sends straight up."
+  },
+  "Forward Smash": {
+   "desc": "A fire hit for 18% on frame 17. Bomberman holds a bomb during the wind-up."
+  },
+  "Up Smash": {
+   "desc": "14% on frame 7, 13% from frame 9."
+  },
+  "Down Smash": {
+   "desc": "Fire hits on both sides for 18% on frame 14."
+  },
+  "Neutral Air": {
+   "desc": "One fire hit on frame 13 for about 13.5%. Landing lag 8."
+  },
+  "Forward Air": {
+   "desc": "10% on frame 5. Landing lag 8."
+  },
+  "Back Air": {
+   "desc": "Two hits: 2% on frame 4, then 9% on frame 9. Landing lag 9."
+  },
+  "Up Air": {
+   "desc": "10% on frame 9, sending upwards. Landing lag 10."
+  },
+  "Down Air": {
+   "desc": "A multi-hit: 1% hits every 4 frames from frame 8, then a 5% launcher on frame 22. Landing lag 9."
+  },
+  "Neutral Special": {
+   "alt": "Boxing Glove",
+   "desc": "A dashing punch that charges while held: 6% uncharged up to 16% at full charge. Jump or shield cancels the charge."
+  },
+  "Forward Special": {
+   "alt": "Explosive Suplex",
+   "desc": "Dashes forward to grab (grab box out on frame 15). If it connects he carries the opponent flying until they land, ending in a 12% fire explosion."
+  },
+  "Up Special": {
+   "alt": "Bomber Jet",
+   "desc": "Shoots upwards with a fire hit on frame 11 (10%, then 6%). He is helpless after it. Final Mix scales its rise to 0.85x and sideways travel to 0.6x."
+  },
+  "Down Special": {
+   "alt": "Bomb Place / Detonate",
+   "desc": "Places a bomb (out on frame 10 on the ground, 16 in the air). A second press detonates it for 13% fire damage. The bomb can be attacked: 1% of damage launches it."
+  },
+  "Grab": {
+   "desc": "Grabs on frame 6 (dash grab 10, pivot grab 11)."
+  },
+  "Pummel": {
+   "desc": "1% per hit."
+  },
+  "Forward Throw": {
+   "desc": "A 3% fire hit, then a 9% throw at 45 degrees."
+  },
+  "Back Throw": {
+   "desc": "5%, thrown at 45 degrees with high knockback growth (130)."
+  },
+  "Up Throw": {
+   "desc": "7%, straight up."
+  },
+  "Down Throw": {
+   "desc": "A 3% fire hit, then a 5% throw sending upwards (angle 74)."
+  },
+  "Final Smash": {
+   "alt": "Ultra Bomb",
+   "desc": "Bomberman creates an enormous bomb that becomes too heavy to hold and explodes: one 40% hit. In the Final Mix check it did 42% and KO'd the dummy."
+  }
+ },
+ "tech": [
+  {
+   "title": "The bomb",
+   "points": [
+    "Down special places a bomb; pressing down special again detonates it for 13% (angle 45).",
+    "The bomb has 1 HP: any hit launches it, and a flying bomb explodes when its own hitbox connects.",
+    "It lasts 240 frames if left alone.",
+    "In a Bomberman ditto each player's press only detonates their own bomb.",
+    "The bomb reuses Pac-Man's fire hydrant slot, with the water turned off."
+   ]
+  },
+  {
+   "title": "Boxing Glove charge",
+   "points": [
+    "Hold special to charge; damage scales from 6% to 16%.",
+    "Pressing jump or shield during the charge cancels it.",
+    "The charge counter is only cleared when the punch comes out or when he is KO'd, and starting the move with a full charge goes straight to the punch."
+   ]
+  },
+  {
+   "title": "Attributes",
+   "points": [
+    "Weight 87, run speed 1.75, initial dash 1.92, fall speed 1.62, air speed 1.071.",
+    "Full hop and short hop height are both listed as 18.0.",
+    "He can wall jump."
+   ]
+  }
+ ],
+ "finalMixChanges": [
+  "Neutral air damage x0.9 (15% to about 13.5%): it read past Final Mix's highest neutral air and made up 21% of his damage in CPU matches.",
+  "Up special rise x0.85 and sideways travel x0.6: recovery reach fell from 211 to 107 in the probe.",
+  "He gets no other rows: unlike the other added fighters he has only this single-move trim.",
+  "Ported from Ultimate S to run without the CSK plugin; the plugin code itself is unchanged from Ultimate S.",
+  "His Final Smash and victory cameras use his own files."
+ ]
+}

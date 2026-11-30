@@ -1,0 +1,146 @@
+{
+ "name": "Dread Samus",
+ "series": "Metroid Dread",
+ "base": "Samus",
+ "summary": "A Samus overhaul that replaces most of her moves with abilities from Metroid Dread: free-aim beam and missiles, Flash Shift, a Grapple Beam up special, a toggled Morph Ball and melee counters. Final Mix tunes her to feel snappier and less floaty than Samus.",
+ "moves": {
+  "Jab": {
+   "desc": "The first hit links into the second more reliably than Samus's."
+  },
+  "Forward Tilt": {
+   "desc": "The standing melee counter from Metroid Dread."
+  },
+  "Up Tilt": {
+   "desc": "The slide/morphed counter from Metroid Dread."
+  },
+  "Down Tilt": {
+   "desc": "The slide from Metroid Dread. It also keeps Speed Booster going."
+  },
+  "Dash Attack": {
+   "desc": "The dash counter from Metroid Dread."
+  },
+  "Up Smash": {
+   "desc": "Uses the base game's Samus up smash."
+  },
+  "Down Smash": {
+   "desc": "A double downward arm cannon blast."
+  },
+  "Neutral Air": {
+   "alt": "Screw Attack"
+  },
+  "Forward Air": {
+   "desc": "The aerial counter from Metroid Dread."
+  },
+  "Back Air": {
+   "desc": "Uses the base game's Samus back air."
+  },
+  "Up Air": {
+   "desc": "An upward arm cannon blast."
+  },
+  "Down Air": {
+   "desc": "Uses the base game's Samus down air."
+  },
+  "Neutral Special": {
+   "alt": "Free Aim",
+   "desc": "Enters Free Aim: hold attack to charge the beam and release to fire, aiming through a full 360 degrees. Hold shield to switch to missiles. Press special again to leave Free Aim."
+  },
+  "Forward Special": {
+   "alt": "Flash Shift",
+   "desc": "She zooms forward at high speed and deals no damage. In Final Mix it can be used once per charge and recharges after each use."
+  },
+  "Up Special": {
+   "alt": "Grapple Beam",
+   "desc": "A tether that can be angled through 90 degrees. In Final Mix it latches onto ledges and reels her in, and pulls her to an opponent it hits for a kick."
+  },
+  "Down Special": {
+   "alt": "Morph Ball",
+   "desc": "Toggles Morph Ball. In the ball, attack places a bomb and she can jump; special again leaves the ball, facing the way the stick is held."
+  },
+  "Grab": {
+   "desc": "A normal hand swipe. She does not use the Grapple Beam to grab."
+  },
+  "Pummel": {
+   "desc": "She rapidly shoots the opponent."
+  },
+  "Forward Throw": {
+   "desc": "A spin kick followed by a jump kick, based on the E.M.M.I. counter from Metroid Dread."
+  },
+  "Back Throw": {
+   "desc": "A one-handed throw over the shoulder."
+  },
+  "Up Throw": {
+   "desc": "She throws the opponent upwards, then blasts them with her arm cannon."
+  },
+  "Down Throw": {
+   "desc": "She slams the opponent down, holds them with one foot and fires a charge shot."
+  }
+ },
+ "tech": [
+  {
+   "title": "Free Aim (neutral special)",
+   "points": [
+    "Free Aim can be jump-cancelled.",
+    "Ice Missiles replace Super Missiles.",
+    "Fully charging a missile fires three Homing Missiles."
+   ]
+  },
+  {
+   "title": "Flash Shift recharge",
+   "points": [
+    "Final Mix allows one per charge. The charge is spent on use and returns 60 frames after the shift ends.",
+    "Mashing the input while it is spent costs about 4 frames compared with not mashing."
+   ]
+  },
+  {
+   "title": "Grapple Beam (up special)",
+   "points": [
+    "The beam fires in a straight line along her forearm.",
+    "If it finds a ledge it goes taut, reels her in and she grabs the ledge.",
+    "If it hits an opponent, once per airtime, the target is held, she is pulled in and kicks (6%), then hops without spending her midair jump.",
+    "A shielding grounded target is not latched."
+   ]
+  },
+  {
+   "title": "Morph Ball and bombs",
+   "points": [
+    "Bombs are not affected by gravity and explode after 50 frames (Samus: 72).",
+    "She can only bomb-jump while morphed."
+   ]
+  },
+  {
+   "title": "Speed Booster",
+   "points": [
+    "Running without interruption for a short while activates Speed Booster, which greatly raises her movement speed.",
+    "Down special, down tilt, jumping, wall jumping or holding forward keeps it going.",
+    "Flick the stick down while running to store a Shinespark."
+   ]
+  },
+  {
+   "title": "Shinespark",
+   "points": [
+    "A stored Shinespark lasts about 5 seconds.",
+    "While it is stored, jump with the stick at neutral to use it. A neutral jump in Morph Ball does a Ball Spark.",
+    "She pauses briefly, then flies at high speed for a short time or until she hits a surface. It can be aimed in 8 directions.",
+    "She has armour while aiming and is fully invincible while flying."
+   ]
+  },
+  {
+   "title": "Movement",
+   "points": [
+    "Short hop height is 13 (Samus 18) and air speed is 1.43 (Samus 1.03).",
+    "Final Mix sets gravity 0.12, fall speed 2.0 and fast-fall speed 2.75, with sharper air acceleration. The heavier gravity is switched off during up special.",
+    "Her rolls are animated after SenseMove from Metroid: Other M, and she has a forward spin-jump animation.",
+    "Final Mix adds a ledge-dash allowance for her: an air dodge from the ledge with the floor within 5 units under her feet lands instead of gliding over the stage."
+   ]
+  }
+ ],
+ "finalMixChanges": [
+  "Flash Shift is one use per charge with a 60-frame recharge, instead of up to three in a row.",
+  "The Grapple Beam catches ledges, is drawn as a straight beam, and pulls her to an opponent for a 6% kick and a hop.",
+  "Gravity, fall speed and fast-fall speed are raised so she feels snappier and less floaty than Samus and Dark Samus.",
+  "Up smash, back air and down air use the base game's animations, so their effects and hitboxes line up.",
+  "The grab flicker is fixed: the caught fighter no longer jumps out of place, and the stray grab beam is hidden.",
+  "A ledge-dash allowance was added for her.",
+  "Her normals, aerials and throws get Final Mix's standard \"zoner\" adjustment set for added fighters, and aerial landing lag is 1-2 frames shorter."
+ ]
+}

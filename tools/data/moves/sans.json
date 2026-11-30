@@ -1,0 +1,46 @@
+{
+ "name": "Sans",
+ "series": "Undertale",
+ "base": "Palutena",
+ "summary": "Sans fights with bones and Gaster Blasters: an alternating white/blue bone neutral special, a beam side special, a teleport and a paralysing Bone Cage. His normal moves are slow to come out (average startup 13.8 frames against a roster median of 8.7).",
+ "moves": {
+  "Neutral Special": {
+   "alt": "Special Attack!",
+   "desc": "Alternates between a White Bone, which rehits the opponent, and a Blue Bone, which poisons them."
+  },
+  "Forward Special": {
+   "alt": "Gaster Blaster",
+   "desc": "Summons a Gaster Blaster that shoots an electric beam."
+  },
+  "Up Special": {
+   "alt": "Shortcut",
+   "desc": "Teleports in any direction. Sans cannot attack or be attacked while taking the shortcut. Final Mix scales its sideways travel to 0.75x."
+  },
+  "Final Smash": {
+   "alt": "Mega Gaster Blaster",
+   "desc": "Spawns a giant Gaster Blaster that damages opponents caught in the beam. In the Final Mix check it KO'd the dummy at 105%."
+  }
+ },
+ "tech": [
+  {
+   "title": "White and Blue Bones",
+   "points": [
+    "The neutral special alternates each use: the White Bone rehits the opponent, the Blue Bone poisons them."
+   ]
+  },
+  {
+   "title": "Shortcut",
+   "points": [
+    "The teleport can go in any direction and Sans cannot be hit during it.",
+    "He is helpless after it."
+   ]
+  }
+ ],
+ "finalMixChanges": [
+  "Final Mix applies its standard added-fighter adjustments to this slot: jab damage x1.5 and able to act 4 frames sooner; tilts about 11-12% more damage and 1-2 frames less endlag; dash attack knockback growth x1.25 with base knockback -33; aerials end 2-6 frames sooner; down air knockback growth x0.71; throws end 2-3 frames sooner; aerial landing lag 1-2 frames lower.",
+  "Up special sideways travel is scaled to 0.75x: recovery reach fell from 224 to 129 in the probe.",
+  "The side special's beam is drawn in Final Mix (it reuses a Kazuya beam effect and only shows with One Slot Effects active).",
+  "His Final Smash and victory cameras use his own files.",
+  "The 11-11 balance pass flagged up air (about 15.9%) as above the usual range but inside the maximum, and changed nothing."
+ ]
+}

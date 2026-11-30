@@ -1,0 +1,600 @@
+{
+ "roster": [
+  [
+   "mario",
+   "Mario",
+   "Long Jump / Ground Pound",
+   "On the ground, a speedy forward leap. In the air, a fast drop that slams foes."
+  ],
+  [
+   "donkey",
+   "Donkey Kong",
+   "Air Cargo Carry",
+   "In the air DK grabs foes and carries them, as in his forward throw."
+  ],
+  [
+   "link",
+   "Link",
+   "Shield Bash (Dash Attack)",
+   "Charges in shield-first, blocking projectiles as he goes."
+  ],
+  [
+   "samus",
+   "Samus",
+   "Missile",
+   "Hold for homing, flick for Super Missiles. Landing cancels the firing."
+  ],
+  [
+   "samusd",
+   "Dark Samus",
+   "Shinespark (Up Special)",
+   "Charges skyward wrapped in darkness. Set the direction before the charge."
+  ],
+  [
+   "yoshi",
+   "Yoshi",
+   "Egg Roll",
+   "The faster the egg rolls, the harder it hits. Quick recovery for follow-ups."
+  ],
+  [
+   "kirby",
+   "Kirby",
+   "Hammer Flip",
+   "Huge at full charge, but it starts to hurt Kirby. Land during it to cut lag."
+  ],
+  [
+   "fox",
+   "Fox",
+   "Shortened Fox Illusion",
+   "Press special again to stop short. Your timing sets the distance."
+  ],
+  [
+   "pikachu",
+   "Pikachu",
+   "Quick Attack",
+   "Aim the first dash at the ground to skip the landing lag with an aerial action."
+  ],
+  [
+   "luigi",
+   "Luigi",
+   "Thunderhand",
+   "Hold special for a close-range shock instead of a fireball, with more endlag."
+  ],
+  [
+   "ness",
+   "Ness",
+   "PK Thunder",
+   "Use it again while the bolt is still out for a weak shock around Ness."
+  ],
+  [
+   "captain",
+   "Captain Falcon",
+   "Falcon Kick",
+   "Strongest at the start. In the air it restores your double jump."
+  ],
+  [
+   "purin",
+   "Jigglypuff",
+   "Naptime Surprise (Rest)",
+   "Foes launched by Rest are set on fire. What a surprise!"
+  ],
+  [
+   "peach",
+   "Peach",
+   "Low Gliding &amp; Float Cancelling",
+   "Hold jump while crouching to float low; aerials then land with less lag."
+  ],
+  [
+   "daisy",
+   "Daisy",
+   "Crystal Smash! (Neutral Special)",
+   "Punch the ground to summon crystals. In the air, she dives forward."
+  ],
+  [
+   "koopa",
+   "Bowser",
+   "Crouching Armor",
+   "While crouching, weaker attacks won't make Bowser flinch."
+  ],
+  [
+   "ice_climber",
+   "Ice Climbers",
+   "Desynchronization",
+   "Popo and Nana can act separately, for example while Popo is holding a grab."
+  ],
+  [
+   "sheik",
+   "Sheik",
+   "Burst Grenade",
+   "Angle up to throw it higher. The blast pulls foes toward Sheik."
+  ],
+  [
+   "zelda",
+   "Zelda",
+   "Hit Cancel Phantom Slash",
+   "Start charging right out of a hit and the phantom appears in front of Zelda."
+  ],
+  [
+   "mariod",
+   "Dr. Mario",
+   "Chill Pill",
+   "Hold special for a close-range freezing pulse instead of a megavitamin."
+  ],
+  [
+   "pichu",
+   "Pichu",
+   "Charge",
+   "Electric moves hurt Pichu but build charge. Charged, they hit harder."
+  ],
+  [
+   "falco",
+   "Falco",
+   "Low Air Phantasm",
+   "Jump out of a run and press special at once for a low Phantasm."
+  ],
+  [
+   "marth",
+   "Marth",
+   "Dancing Blade Down",
+   "Tilt down on the third swing to slash low and spike foes downward."
+  ],
+  [
+   "lucina",
+   "Lucina",
+   "Differences from Marth",
+   "Even damage along a shorter blade, and much faster in the air."
+  ],
+  [
+   "younglink",
+   "Young Link",
+   "Fire Arrow",
+   "Arrows burn what they hit and set off explosives. Fast fall while firing."
+  ],
+  [
+   "ganon",
+   "Ganondorf",
+   "Dead Man's Drift (Neutral Special)",
+   "Rise on dark magic and drift down; end it with an attack, jump or special."
+  ],
+  [
+   "mewtwo",
+   "Mewtwo",
+   "Disable",
+   "It can't stun airborne foes. It launches them away instead."
+  ],
+  [
+   "roy",
+   "Roy",
+   "Double-Edge Dance",
+   "A four-hit combo. Press up, down or back during it to change the swings."
+  ],
+  [
+   "chrom",
+   "Chrom",
+   "Differences from Roy",
+   "Even damage along the blade; a bit faster than Roy, but less safe."
+  ],
+  [
+   "gamewatch",
+   "Mr. Game &amp; Watch",
+   "Parachute",
+   "Press special after being launched up; the chute knocks away nearby foes."
+  ],
+  [
+   "metaknight",
+   "Meta Knight",
+   "Drill Rush",
+   "Steer the drill. It stops on hit, and then he isn't left helpless."
+  ],
+  [
+   "pit",
+   "Pit",
+   "Upperdash Arm",
+   "Weaker but safer in the air. On the ground, jump to cancel the dash."
+  ],
+  [
+   "pitb",
+   "Dark Pit",
+   "Differences from Pit",
+   "Moves and falls faster. Built for the ground, where Pit is built for the air."
+  ],
+  [
+   "szerosuit",
+   "Zero Suit Samus",
+   "Flip Jump",
+   "Hold special to bury or spike the foe you land on. You can jump out of it."
+  ],
+  [
+   "wario",
+   "Wario",
+   "Jumping off the Wario Bike",
+   "Jump off any time. In the air it uses your midair jump."
+  ],
+  [
+   "snake",
+   "Snake",
+   "Moving while Grabbing",
+   "Hold left or right to drag a grabbed foe; press attack while walking to throw."
+  ],
+  [
+   "ike",
+   "Ike",
+   "Quick Draw's Instant KO",
+   "Charge until Ragnell burns blue; a well-timed hit KOs instantly."
+  ],
+  [
+   "ptrainer",
+   "Pok&eacute;mon Trainer",
+   "Pledge Synergy",
+   "After a switch, the last Pok&eacute;mon's element boosts neutral special."
+  ],
+  [
+   "diddy",
+   "Diddy Kong",
+   "Banana Peel",
+   "One peel at a time; each vanishes after being thrown ten times."
+  ],
+  [
+   "lucas",
+   "Lucas",
+   "Offense Up",
+   "About two seconds of charging powers up Lucas's next smash attack."
+  ],
+  [
+   "sonic",
+   "Sonic",
+   "Spin Boost",
+   "Jump to cancel on hit or past the ledge. In the air, it ends when he lands."
+  ],
+  [
+   "dedede",
+   "King Dedede",
+   "Gordo Throw",
+   "Pick a direction to change the bounce; air dodge into a Gordo to re-toss it."
+  ],
+  [
+   "pikmin",
+   "Olimar",
+   "Lead Pikmin",
+   "He attacks with the front Pikmin. His antenna light shows its colour."
+  ],
+  [
+   "lucario",
+   "Lucario",
+   "Aura",
+   "Aura power follows its meter, up to 1.16&times; at maximum."
+  ],
+  [
+   "robot",
+   "R.O.B.",
+   "Fuel Gauge",
+   "Fuel shows on his chassis and by his damage, going green to yellow to red."
+  ],
+  [
+   "toonlink",
+   "Toon Link",
+   "Roc's Feather",
+   "Toon Link can jump twice in midair."
+  ],
+  [
+   "wolf",
+   "Wolf",
+   "Wolf Flash",
+   "Angle it up or down. Land the claw and Wolf doesn't go into special fall."
+  ],
+  [
+   "murabito",
+   "Villager",
+   "Shovel Pogo",
+   "In the air, Villager bounces on foes with the shovel."
+  ],
+  [
+   "rockman",
+   "Mega Man",
+   "Hard Knuckle Meteor",
+   "Down air only spikes foes up close, before the fist flies off."
+  ],
+  [
+   "wiifit",
+   "Wii Fit Trainer",
+   "Canceling Header",
+   "Shield before the header to drop the ball and stay in normal fall."
+  ],
+  [
+   "rosetta",
+   "Rosalina &amp; Luma",
+   "Luma Warp",
+   "Sends Luma forward instantly; charge it to send Luma farther."
+  ],
+  [
+   "littlemac",
+   "Little Mac",
+   "Power Meter",
+   "The KO meter fills as he deals damage and parries, and drains when he's hit."
+  ],
+  [
+   "gekkouga",
+   "Greninja",
+   "Water Shuriken",
+   "More charge, less range. At full charge, you can dash out of the throw."
+  ],
+  [
+   "palutena",
+   "Palutena",
+   "Power Board",
+   "Hits (even on shield) charge it: side = yellow, up = blue, down = red."
+  ],
+  [
+   "pacman",
+   "PAC-MAN",
+   "Only One Fire Hydrant",
+   "One hydrant at a time; trying again makes a puff of smoke that spikes."
+  ],
+  [
+   "reflet",
+   "Robin",
+   "Floating with Wind",
+   "Robin floats while the wind tome has uses left; floating drains them fast."
+  ],
+  [
+   "shulk",
+   "Shulk",
+   "Arts Cancelling",
+   "On a tilt or aerial hit, open the Art wheel to cancel the attack."
+  ],
+  [
+   "koopajr",
+   "Bowser Jr.",
+   "Clown Kart Dash and Jump",
+   "Jump to cancel the dash. In the air, this uses your double jump."
+  ],
+  [
+   "duckhunt",
+   "Duck Hunt",
+   "Wild Gunman",
+   "A random gunman fires straight ahead; wait three seconds for the next."
+  ],
+  [
+   "ryu",
+   "Ryu",
+   "Hadoken's Power",
+   "Input ↓↘→ (facing right) for 1.2&times; power."
+  ],
+  [
+   "ken",
+   "Ken",
+   "Drive Rush",
+   "Dash forward out of basic attacks to extend combos, once per jump."
+  ],
+  [
+   "cloud",
+   "Cloud",
+   "Limit Break's Charge",
+   "Charges only as Cloud deals damage; it releases on a special or a KO."
+  ],
+  [
+   "kamui",
+   "Corrin",
+   "Omega Yato",
+   "Most swings hit twice at the blade's centre. A fiery hit means you landed it."
+  ],
+  [
+   "bayonetta",
+   "Bayonetta",
+   "Aerial Cancels",
+   "Cancel her aerials into an air dodge or a special."
+  ],
+  [
+   "inkling",
+   "Inkling",
+   "Running Out of Ink",
+   "Low ink weakens specials and smashes. Refill with shield during neutral special."
+  ],
+  [
+   "ridley",
+   "Ridley",
+   "Tail Pogo",
+   "A downward tail thrust in the air; he bounces up off the ground or a fighter."
+  ],
+  [
+   "simon",
+   "Simon",
+   "Holy Water",
+   "You can air dodge out of the toss and catch the bottle in midair."
+  ],
+  [
+   "richter",
+   "Richter",
+   "Differences from Simon",
+   "Moves and falls faster, and pulls foes in where Simon keeps them out."
+  ],
+  [
+   "krool",
+   "King K. Rool",
+   "Belly Crack",
+   "The belly's super armor takes four hits per stock."
+  ],
+  [
+   "shizue",
+   "Isabelle",
+   "Instant Balloon Trip Cancel",
+   "Cancel right at the start to spend all fuel on a burst of speed."
+  ],
+  [
+   "gaogaen",
+   "Incineroar",
+   "Hitfalling",
+   "Fast fall an air attack the moment it hits."
+  ],
+  [
+   "packun",
+   "Piranha Plant",
+   "Adaptive Roots",
+   "Throws change its form: forward = Prickly, down = Putrid, back = regular."
+  ],
+  [
+   "jack",
+   "Joker",
+   "Rebellion Gauge",
+   "Dealing damage fills it; then summon Arsene for new, stronger specials."
+  ],
+  [
+   "brave",
+   "Hero",
+   "Storing Command Selection",
+   "Menu spells stay until you use one; used spells skip the next two rolls."
+  ],
+  [
+   "buddy",
+   "Banjo &amp; Kazooie",
+   "Beak Bomb",
+   "Costs a Red Feather, which refreshes over time. Shield shortens the distance."
+  ],
+  [
+   "dolly",
+   "Terry",
+   "Meter Management",
+   "His meter cap starts at 1 bar and grows by one with each lost stock, up to 5."
+  ],
+  [
+   "master",
+   "Byleth",
+   "Areadbhar in the Air",
+   "An upward arc. Flick to move forward a little and angle it up."
+  ],
+  [
+   "tantan",
+   "Min Min",
+   "Changing into a Dragon",
+   "The Dragon ARM is boosted after a throw or while the Final Smash is ready."
+  ],
+  [
+   "pickel",
+   "Steve",
+   "keepInventory = off",
+   "A KO costs half your iron and all your gold and diamonds."
+  ],
+  [
+   "edge",
+   "Sephiroth",
+   "Winged Form",
+   "At 80% or more a wing grows: more power and speed, and two midair jumps."
+  ],
+  [
+   "eflame_first",
+   "Pyra / Mythra",
+   "Two Swords of the Aegis",
+   "Pyra hits hardest with the beam, Mythra with the blade."
+  ],
+  [
+   "demon",
+   "Kazuya",
+   "Rage Drive",
+   "In Rage on the ground: → plus held attack or special, or down special."
+  ],
+  [
+   "trail",
+   "Sora",
+   "Magic",
+   "Cycles Firaga (several shots), Blizzaga (combos) and Thundaga (damage)."
+  ]
+ ],
+ "new": [
+  [
+   "papermario",
+   "Paper Mario",
+   "Paper Mario series",
+   "Mario as he looks in his papercraft adventures, with a moveset all his own. He sits right after Dr. Mario and has 16 colours to choose from instead of the usual 8."
+  ],
+  [
+   "conker",
+   "Conker",
+   "Conker's Bad Fur Day",
+   "The red squirrel joins next to Banjo &amp; Kazooie, bringing a complete moveset of his own."
+  ],
+  [
+   "dreadsamus",
+   "Dread Samus",
+   "Metroid Dread",
+   "The veteran bounty hunter returns in her Dread suit, right after Samus, with a moveset rebuilt from her latest mission: a Flash Shift dash that recharges after each use, a free-aim beam and missiles, a Grapple Beam that latches onto ledges, and Dread's melee counters on her tilts, dash attack and forward air."
+  ],
+  [
+   "bandana",
+   "Bandana Dee",
+   "Kirby series",
+   "King Dedede's spear-carrying Waddle Dee, next to Kirby. Forward air throws the spear instead of swinging it, so space it like a projectile."
+  ],
+  [
+   "maskedman",
+   "Masked Man",
+   "Mother 3",
+   "The mysterious commander of the Pigmask Army stands beside Lucas, with a full moveset of his own."
+  ],
+  [
+   "blood",
+   "Blood Falcon",
+   "F-Zero",
+   "Captain Falcon's dark double, right after the Captain himself, with his own take on the Falcon's moves."
+  ],
+  [
+   "tails",
+   "Tails",
+   "Sonic the Hedgehog series",
+   "Sonic's two-tailed friend flies in right after him, spinning his tails to stay airborne."
+  ],
+  [
+   "knuckles",
+   "Knuckles",
+   "Sonic the Hedgehog series",
+   "The guardian of the Master Emerald follows Tails, punching his way through with his spiked fists."
+  ],
+  [
+   "shadow",
+   "Shadow",
+   "Sonic the Hedgehog series",
+   "The Ultimate Lifeform completes a quartet of Sonic fighters. Hold down special to keep it going."
+  ],
+  [
+   "rockmanx",
+   "X",
+   "Mega Man X",
+   "Mega Man's successor follows him on the select screen, and his armour shows on his model in battle."
+  ],
+  [
+   "phoenix",
+   "Phoenix Wright",
+   "Ace Attorney",
+   "The defence attorney comes complete: his own Final Smash, a Classic Mode route and fighter tips. When a Turnabout turns the case his way, his moves change with it."
+  ],
+  [
+   "hunter",
+   "Monster Hunter",
+   "Monster Hunter series",
+   "A hunter from Capcom's series, after Phoenix, also with her own Final Smash, Classic Mode route and fighter tips."
+  ],
+  [
+   "nu",
+   "Nu-13",
+   "BlazBlue",
+   "A Final Mix exclusive from <i>BlazBlue</i>: an artificial girl built as a living weapon, who fights from range with summoned swords like Calamity Sword and Gravity Seed. Four colours are <b>Lambda&#8209;11</b>, her quieter counterpart."
+  ],
+  [
+   "bomberman",
+   "Bomberman",
+   "Bomberman series",
+   "Fresh from blowing up mazes, Bomberman sets bombs and blasts his way in, right after PAC-MAN."
+  ],
+  [
+   "sans",
+   "Sans",
+   "Undertale",
+   "The skeleton from Undertale, next to Steve. His side special fires a beam across the stage."
+  ],
+  [
+   "cuphead",
+   "Cuphead",
+   "Cuphead",
+   "The last cell on the select screen. His super card meter shows beside his portrait on the battle screen."
+  ]
+ ]
+}

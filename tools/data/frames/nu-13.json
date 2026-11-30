@@ -1,0 +1,1926 @@
+{
+ "records": [
+  {
+   "id": "attack11",
+   "label": "Jab 1",
+   "category": "Jabs",
+   "source": "finalmix",
+   "startup": "5",
+   "faf": "16",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "5-8",
+     "Damage": "3",
+     "Angle": "85°",
+     "BKB / KBG": "30 fixed",
+     "On shield": "",
+     "ID": "0, 1",
+     "Hitbox": "armr, trans"
+    }
+   ],
+   "move": "Jab"
+  },
+  {
+   "id": "attack12",
+   "label": "Jab 2",
+   "category": "Jabs",
+   "source": "finalmix",
+   "startup": "7",
+   "faf": "18",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "7-11",
+     "Damage": "3",
+     "Angle": "90°",
+     "BKB / KBG": "30 fixed",
+     "On shield": "",
+     "ID": "0, 1",
+     "Hitbox": "kneel, trans"
+    }
+   ],
+   "move": "Jab"
+  },
+  {
+   "id": "attack13",
+   "label": "Jab 3",
+   "category": "Jabs",
+   "source": "finalmix",
+   "startup": "8",
+   "faf": "27",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "8-11",
+     "Damage": "6",
+     "Angle": "50°",
+     "BKB / KBG": "60 / 80",
+     "On shield": "",
+     "ID": "0, 1",
+     "Hitbox": "kneer, trans"
+    }
+   ],
+   "move": "Jab"
+  },
+  {
+   "id": "attacks3",
+   "label": "Forward Tilt",
+   "category": "Tilt Attacks",
+   "source": "finalmix",
+   "startup": "22",
+   "faf": "32",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "22-27",
+     "Damage": "2",
+     "Angle": "33°",
+     "BKB / KBG": "60 / 90",
+     "On shield": "",
+     "ID": "0",
+     "Hitbox": "trans"
+    }
+   ],
+   "move": "Forward Tilt"
+  },
+  {
+   "id": "attackhi3",
+   "label": "Up Tilt",
+   "category": "Tilt Attacks",
+   "source": "finalmix",
+   "startup": "10",
+   "faf": "35",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "10-12",
+     "Damage": "2",
+     "Angle": "70°",
+     "BKB / KBG": "60 / 90",
+     "On shield": "",
+     "ID": "0",
+     "Hitbox": "trans"
+    },
+    {
+     "Active": "13-18",
+     "Damage": "2",
+     "Angle": "70°",
+     "BKB / KBG": "60 / 90",
+     "On shield": "",
+     "ID": "0",
+     "Hitbox": "trans"
+    }
+   ],
+   "move": "Up Tilt"
+  },
+  {
+   "id": "attacklw3",
+   "label": "Down Tilt",
+   "category": "Tilt Attacks",
+   "source": "finalmix",
+   "startup": "9",
+   "faf": "29",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "9-14",
+     "Damage": "2",
+     "Angle": "41°",
+     "BKB / KBG": "42 / 110",
+     "On shield": "",
+     "ID": "0, 1",
+     "Hitbox": "trans"
+    }
+   ],
+   "move": "Down Tilt"
+  },
+  {
+   "id": "attackdash",
+   "label": "Dash Attack",
+   "category": "Dash Attack",
+   "source": "finalmix",
+   "startup": "12",
+   "faf": "42",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "12-14",
+     "Damage": "12",
+     "Angle": "Sakurai",
+     "BKB / KBG": "50 / 60",
+     "On shield": "",
+     "ID": "0",
+     "Hitbox": "trans"
+    }
+   ],
+   "move": "Dash Attack"
+  },
+  {
+   "id": "attacks4start",
+   "label": "Forward Smash — startup",
+   "category": "Smash Attacks",
+   "source": "finalmix",
+   "startup": "–",
+   "faf": "30",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "no hitboxes",
+     "Damage": "no hitboxes",
+     "Angle": "no hitboxes",
+     "BKB / KBG": "no hitboxes",
+     "On shield": "no hitboxes",
+     "ID": "–",
+     "Hitbox": "–"
+    }
+   ],
+   "move": "Forward Smash"
+  },
+  {
+   "id": "attacks4hold",
+   "label": "Forward Smash — charge",
+   "category": "Smash Attacks",
+   "source": "finalmix",
+   "startup": "–",
+   "faf": "61",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "no hitboxes",
+     "Damage": "no hitboxes",
+     "Angle": "no hitboxes",
+     "BKB / KBG": "no hitboxes",
+     "On shield": "no hitboxes",
+     "ID": "–",
+     "Hitbox": "–"
+    }
+   ],
+   "move": "Forward Smash"
+  },
+  {
+   "id": "attackhi4start",
+   "label": "Up Smash — startup",
+   "category": "Smash Attacks",
+   "source": "finalmix",
+   "startup": "–",
+   "faf": "15",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "no hitboxes",
+     "Damage": "no hitboxes",
+     "Angle": "no hitboxes",
+     "BKB / KBG": "no hitboxes",
+     "On shield": "no hitboxes",
+     "ID": "–",
+     "Hitbox": "–"
+    }
+   ],
+   "move": "Up Smash"
+  },
+  {
+   "id": "attacklw4start",
+   "label": "Down Smash — startup",
+   "category": "Smash Attacks",
+   "source": "finalmix",
+   "startup": "–",
+   "faf": "9",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "no hitboxes",
+     "Damage": "no hitboxes",
+     "Angle": "no hitboxes",
+     "BKB / KBG": "no hitboxes",
+     "On shield": "no hitboxes",
+     "ID": "–",
+     "Hitbox": "–"
+    }
+   ],
+   "move": "Down Smash"
+  },
+  {
+   "id": "attacks4",
+   "label": "Forward Smash",
+   "category": "Smash Attacks",
+   "source": "finalmix",
+   "startup": "7",
+   "faf": "60",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "7-11",
+     "Damage": "21",
+     "Angle": "270°",
+     "BKB / KBG": "70 / 60",
+     "On shield": "",
+     "ID": "0, 1, 2",
+     "Hitbox": "throw"
+    }
+   ],
+   "move": "Forward Smash"
+  },
+  {
+   "id": "attackhi4",
+   "label": "Up Smash",
+   "category": "Smash Attacks",
+   "source": "finalmix",
+   "startup": "5",
+   "faf": "45",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "5-7",
+     "Damage": "4",
+     "Angle": "90°",
+     "BKB / KBG": "130 fixed",
+     "On shield": "",
+     "ID": "0",
+     "Hitbox": "trans"
+    },
+    {
+     "Active": "8-14",
+     "Damage": "12",
+     "Angle": "88°",
+     "BKB / KBG": "80 / 75",
+     "On shield": "",
+     "ID": "0",
+     "Hitbox": "top (conditional)"
+    }
+   ],
+   "move": "Up Smash"
+  },
+  {
+   "id": "attacklw4",
+   "label": "Down Smash",
+   "category": "Smash Attacks",
+   "source": "finalmix",
+   "startup": "5",
+   "faf": "26",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "5-7",
+     "Damage": "5",
+     "Angle": "270°",
+     "BKB / KBG": "70 / 0",
+     "On shield": "",
+     "ID": "0",
+     "Hitbox": "rot"
+    }
+   ],
+   "move": "Down Smash"
+  },
+  {
+   "id": "attackairn",
+   "label": "Neutral Air",
+   "category": "Aerial Attacks",
+   "source": "finalmix",
+   "startup": "11",
+   "faf": "44",
+   "landing": "10",
+   "autocancel": "1-10, 30–",
+   "hits": [
+    {
+     "Active": "11-16",
+     "Damage": "2",
+     "Angle": "33°",
+     "BKB / KBG": "60 / 90",
+     "On shield": "",
+     "ID": "0, 1, 2",
+     "Hitbox": "lwingnc"
+    },
+    {
+     "Active": "17-23",
+     "Damage": "2",
+     "Angle": "33°",
+     "BKB / KBG": "60 / 90",
+     "On shield": "",
+     "ID": "0, 1, 2",
+     "Hitbox": "lwingnc"
+    }
+   ],
+   "move": "Neutral Air"
+  },
+  {
+   "id": "attackairf",
+   "label": "Forward Air",
+   "category": "Aerial Attacks",
+   "source": "finalmix",
+   "startup": "6",
+   "faf": "35",
+   "landing": "9",
+   "autocancel": "1-5, 33–",
+   "hits": [
+    {
+     "Active": "6-9",
+     "Damage": "13",
+     "Angle": "Sakurai",
+     "BKB / KBG": "15 / 105",
+     "On shield": "",
+     "ID": "0, 1",
+     "Hitbox": "legr, kneer"
+    },
+    {
+     "Active": "10-29",
+     "Damage": "9",
+     "Angle": "Sakurai",
+     "BKB / KBG": "10 / 100",
+     "On shield": "",
+     "ID": "0, 1",
+     "Hitbox": "legr, kneer"
+    }
+   ],
+   "move": "Forward Air"
+  },
+  {
+   "id": "attackairb",
+   "label": "Back Air",
+   "category": "Aerial Attacks",
+   "source": "finalmix",
+   "startup": "22",
+   "faf": "43",
+   "landing": "14",
+   "autocancel": "1-7, 35–",
+   "hits": [
+    {
+     "Active": "22-24",
+     "Damage": "16",
+     "Angle": "70°",
+     "BKB / KBG": "50 / 100",
+     "On shield": "",
+     "ID": "0",
+     "Hitbox": "yrotn"
+    }
+   ],
+   "move": "Back Air"
+  },
+  {
+   "id": "attackairhi",
+   "label": "Up Air",
+   "category": "Aerial Attacks",
+   "source": "finalmix",
+   "startup": "16",
+   "faf": "34",
+   "landing": "12",
+   "autocancel": "1-9, 37–",
+   "hits": [
+    {
+     "Active": "16-18",
+     "Damage": "2",
+     "Angle": "70°",
+     "BKB / KBG": "60 / 90",
+     "On shield": "",
+     "ID": "0, 1",
+     "Hitbox": "lwingnc"
+    },
+    {
+     "Active": "19-23",
+     "Damage": "2",
+     "Angle": "70°",
+     "BKB / KBG": "60 / 90",
+     "On shield": "",
+     "ID": "0, 1, 2",
+     "Hitbox": "weaponnrb, weaponnlc, weaponnla"
+    }
+   ],
+   "move": "Up Air"
+  },
+  {
+   "id": "attackairlw",
+   "label": "Down Air",
+   "category": "Aerial Attacks",
+   "source": "finalmix",
+   "startup": "16",
+   "faf": "57",
+   "landing": "17",
+   "autocancel": "1-15, 57–",
+   "hits": [
+    {
+     "Active": "16-27",
+     "Damage": "1",
+     "Angle": "70°",
+     "BKB / KBG": "60 / 90",
+     "On shield": "",
+     "ID": "0, 1",
+     "Hitbox": "lwingnc"
+    }
+   ],
+   "move": "Down Air"
+  },
+  {
+   "id": "specialhi",
+   "label": "Up Special",
+   "category": "Special Attacks",
+   "source": "finalmix",
+   "startup": "8",
+   "faf": "55",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "8-10",
+     "Damage": "2",
+     "Angle": "85°",
+     "BKB / KBG": "90 / 90",
+     "On shield": "",
+     "ID": "0",
+     "Hitbox": "throw"
+    },
+    {
+     "Active": "11-18",
+     "Damage": "2",
+     "Angle": "85°",
+     "BKB / KBG": "90 / 90",
+     "On shield": "",
+     "ID": "0",
+     "Hitbox": "throw"
+    }
+   ],
+   "move": "Up Special"
+  },
+  {
+   "id": "specialairhi",
+   "label": "Up Special (air)",
+   "category": "Special Attacks",
+   "source": "finalmix",
+   "startup": "8",
+   "faf": "45",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "8-10",
+     "Damage": "2",
+     "Angle": "70°",
+     "BKB / KBG": "90 / 90",
+     "On shield": "",
+     "ID": "0",
+     "Hitbox": "throw"
+    },
+    {
+     "Active": "11-18",
+     "Damage": "2",
+     "Angle": "70°",
+     "BKB / KBG": "90 / 90",
+     "On shield": "",
+     "ID": "0",
+     "Hitbox": "throw"
+    },
+    {
+     "Active": "intangible 1–3",
+     "Damage": "intangible 1–3",
+     "Angle": "intangible 1–3",
+     "BKB / KBG": "intangible 1–3",
+     "On shield": "intangible 1–3",
+     "ID": "–",
+     "Hitbox": "–"
+    }
+   ],
+   "move": "Up Special"
+  },
+  {
+   "id": "specialairlw",
+   "label": "Down Special (air)",
+   "category": "Special Attacks",
+   "source": "finalmix",
+   "startup": "16",
+   "faf": "45",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "16-19",
+     "Damage": "12",
+     "Angle": "270°",
+     "BKB / KBG": "70 / 60",
+     "On shield": "",
+     "ID": "0, 1, 2, 3",
+     "Hitbox": "newbone0, newbone1, newbone2, newbone3"
+    }
+   ],
+   "move": "Down Special"
+  },
+  {
+   "id": "specialnd",
+   "label": "Neutral Special — Sword Summoner (neutral)",
+   "category": "Special Attacks",
+   "source": "finalmix",
+   "startup": "12",
+   "faf": "39",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "12-22",
+     "Damage": "2",
+     "Angle": "60°",
+     "BKB / KBG": "70 fixed",
+     "On shield": "",
+     "ID": "0, 1",
+     "Hitbox": "newbone0"
+    }
+   ],
+   "move": "Neutral Special"
+  },
+  {
+   "id": "specialndd",
+   "label": "Neutral Special — Sword Summoner (neutral, follow-up)",
+   "category": "Special Attacks",
+   "source": "finalmix",
+   "startup": "–",
+   "faf": "44",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "1-43",
+     "Damage": "0",
+     "Angle": "0°",
+     "BKB / KBG": "0 / 0",
+     "On shield": "",
+     "ID": "0",
+     "Hitbox": "topn (0-damage contact sensor)"
+    },
+    {
+     "Active": "state-dependent",
+     "Damage": "2",
+     "Angle": "70°",
+     "BKB / KBG": "85 fixed",
+     "On shield": "",
+     "ID": "0",
+     "Hitbox": "newbone0 (conditional)"
+    },
+    {
+     "Active": "state-dependent",
+     "Damage": "2",
+     "Angle": "70°",
+     "BKB / KBG": "85 fixed",
+     "On shield": "",
+     "ID": "0",
+     "Hitbox": "newbone1 (conditional)"
+    },
+    {
+     "Active": "state-dependent",
+     "Damage": "2",
+     "Angle": "70°",
+     "BKB / KBG": "85 fixed",
+     "On shield": "",
+     "ID": "0",
+     "Hitbox": "newbone2 (conditional)"
+    },
+    {
+     "Active": "state-dependent",
+     "Damage": "2",
+     "Angle": "70°",
+     "BKB / KBG": "85 fixed",
+     "On shield": "",
+     "ID": "0",
+     "Hitbox": "newbone3 (conditional)"
+    }
+   ],
+   "move": "Neutral Special"
+  },
+  {
+   "id": "specialn4d",
+   "label": "Neutral Special — Sword Summoner (back)",
+   "category": "Special Attacks",
+   "source": "finalmix",
+   "startup": "–",
+   "faf": "55",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "5-54",
+     "Damage": "0",
+     "Angle": "0°",
+     "BKB / KBG": "0 / 0",
+     "On shield": "",
+     "ID": "0, 1",
+     "Hitbox": "topn (0-damage contact sensor)"
+    },
+    {
+     "Active": "state-dependent",
+     "Damage": "2",
+     "Angle": "240°",
+     "BKB / KBG": "85 fixed",
+     "On shield": "",
+     "ID": "0",
+     "Hitbox": "throw (conditional)"
+    },
+    {
+     "Active": "state-dependent",
+     "Damage": "2",
+     "Angle": "240°",
+     "BKB / KBG": "85 fixed",
+     "On shield": "",
+     "ID": "0",
+     "Hitbox": "newbone0 (conditional)"
+    },
+    {
+     "Active": "state-dependent",
+     "Damage": "2",
+     "Angle": "240°",
+     "BKB / KBG": "85 fixed",
+     "On shield": "",
+     "ID": "0",
+     "Hitbox": "newbone1 (conditional)"
+    },
+    {
+     "Active": "state-dependent",
+     "Damage": "2",
+     "Angle": "240°",
+     "BKB / KBG": "85 fixed",
+     "On shield": "",
+     "ID": "0",
+     "Hitbox": "newbone2 (conditional)"
+    }
+   ],
+   "move": "Neutral Special"
+  },
+  {
+   "id": "specialn4dd",
+   "label": "Neutral Special — Sword Summoner (back, follow-up)",
+   "category": "Special Attacks",
+   "source": "finalmix",
+   "startup": "–",
+   "faf": "53",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "1-52",
+     "Damage": "0",
+     "Angle": "0°",
+     "BKB / KBG": "0 / 0",
+     "On shield": "",
+     "ID": "0",
+     "Hitbox": "topn (0-damage contact sensor)"
+    },
+    {
+     "Active": "state-dependent",
+     "Damage": "2",
+     "Angle": "120°",
+     "BKB / KBG": "95 fixed",
+     "On shield": "",
+     "ID": "0",
+     "Hitbox": "throw (conditional)"
+    },
+    {
+     "Active": "state-dependent",
+     "Damage": "2",
+     "Angle": "120°",
+     "BKB / KBG": "95 fixed",
+     "On shield": "",
+     "ID": "0",
+     "Hitbox": "newbone0 (conditional)"
+    },
+    {
+     "Active": "state-dependent",
+     "Damage": "2",
+     "Angle": "120°",
+     "BKB / KBG": "95 fixed",
+     "On shield": "",
+     "ID": "0",
+     "Hitbox": "newbone1 (conditional)"
+    },
+    {
+     "Active": "state-dependent",
+     "Damage": "2",
+     "Angle": "120°",
+     "BKB / KBG": "95 fixed",
+     "On shield": "",
+     "ID": "0",
+     "Hitbox": "newbone2 (conditional)"
+    },
+    {
+     "Active": "state-dependent",
+     "Damage": "2",
+     "Angle": "120°",
+     "BKB / KBG": "95 fixed",
+     "On shield": "",
+     "ID": "0",
+     "Hitbox": "newbone3 (conditional)"
+    }
+   ],
+   "move": "Neutral Special"
+  },
+  {
+   "id": "specialn6d",
+   "label": "Neutral Special — Sword Summoner (forward)",
+   "category": "Special Attacks",
+   "source": "finalmix",
+   "startup": "10",
+   "faf": "42",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "10-15",
+     "Damage": "2",
+     "Angle": "50°",
+     "BKB / KBG": "80 fixed",
+     "On shield": "",
+     "ID": "0",
+     "Hitbox": "throw"
+    }
+   ],
+   "move": "Neutral Special"
+  },
+  {
+   "id": "specialn6dd",
+   "label": "Neutral Special — Sword Summoner (forward, follow-up)",
+   "category": "Special Attacks",
+   "source": "finalmix",
+   "startup": "–",
+   "faf": "54",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "1-53",
+     "Damage": "0",
+     "Angle": "0°",
+     "BKB / KBG": "0 / 0",
+     "On shield": "",
+     "ID": "0",
+     "Hitbox": "throw (0-damage contact sensor)"
+    },
+    {
+     "Active": "state-dependent",
+     "Damage": "2",
+     "Angle": "110°",
+     "BKB / KBG": "95 fixed",
+     "On shield": "",
+     "ID": "0",
+     "Hitbox": "newbone0 (conditional)"
+    },
+    {
+     "Active": "state-dependent",
+     "Damage": "2",
+     "Angle": "110°",
+     "BKB / KBG": "95 fixed",
+     "On shield": "",
+     "ID": "0",
+     "Hitbox": "newbone1 (conditional)"
+    },
+    {
+     "Active": "state-dependent",
+     "Damage": "2",
+     "Angle": "110°",
+     "BKB / KBG": "95 fixed",
+     "On shield": "",
+     "ID": "0",
+     "Hitbox": "newbone2 (conditional)"
+    },
+    {
+     "Active": "state-dependent",
+     "Damage": "2",
+     "Angle": "110°",
+     "BKB / KBG": "95 fixed",
+     "On shield": "",
+     "ID": "0",
+     "Hitbox": "newbone3 (conditional)"
+    }
+   ],
+   "move": "Neutral Special"
+  },
+  {
+   "id": "specialn2d",
+   "label": "Neutral Special — Sword Summoner (down)",
+   "category": "Special Attacks",
+   "source": "finalmix",
+   "startup": "9",
+   "faf": "36",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "9-14",
+     "Damage": "2",
+     "Angle": "50°",
+     "BKB / KBG": "90 / 0",
+     "On shield": "",
+     "ID": "0",
+     "Hitbox": "throw"
+    }
+   ],
+   "move": "Neutral Special"
+  },
+  {
+   "id": "specialn2dd",
+   "label": "Neutral Special — Sword Summoner (down, follow-up)",
+   "category": "Special Attacks",
+   "source": "finalmix",
+   "startup": "–",
+   "faf": "44",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "1-43",
+     "Damage": "0",
+     "Angle": "0°",
+     "BKB / KBG": "0 / 0",
+     "On shield": "",
+     "ID": "0",
+     "Hitbox": "throw (0-damage contact sensor)"
+    },
+    {
+     "Active": "state-dependent",
+     "Damage": "2",
+     "Angle": "280°",
+     "BKB / KBG": "60 / 0",
+     "On shield": "",
+     "ID": "0",
+     "Hitbox": "newbone0 (conditional)"
+    },
+    {
+     "Active": "state-dependent",
+     "Damage": "2",
+     "Angle": "280°",
+     "BKB / KBG": "60 / 0",
+     "On shield": "",
+     "ID": "0",
+     "Hitbox": "newbone1 (conditional)"
+    },
+    {
+     "Active": "state-dependent",
+     "Damage": "2",
+     "Angle": "280°",
+     "BKB / KBG": "60 / 0",
+     "On shield": "",
+     "ID": "0",
+     "Hitbox": "newbone2 (conditional)"
+    },
+    {
+     "Active": "state-dependent",
+     "Damage": "2",
+     "Angle": "280°",
+     "BKB / KBG": "60 / 0",
+     "On shield": "",
+     "ID": "0",
+     "Hitbox": "newbone3 (conditional)"
+    }
+   ],
+   "move": "Neutral Special"
+  },
+  {
+   "id": "specialairnd",
+   "label": "Neutral Special — Sword Summoner (air, neutral)",
+   "category": "Special Attacks",
+   "source": "finalmix",
+   "startup": "6",
+   "faf": "47",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "6-11",
+     "Damage": "2",
+     "Angle": "60°",
+     "BKB / KBG": "70 fixed",
+     "On shield": "",
+     "ID": "0, 1",
+     "Hitbox": "throw"
+    }
+   ],
+   "move": "Neutral Special"
+  },
+  {
+   "id": "specialairndd",
+   "label": "Neutral Special — Sword Summoner (air, neutral, follow-up)",
+   "category": "Special Attacks",
+   "source": "finalmix",
+   "startup": "–",
+   "faf": "31",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "1-30",
+     "Damage": "0",
+     "Angle": "0°",
+     "BKB / KBG": "0 / 0",
+     "On shield": "",
+     "ID": "0",
+     "Hitbox": "throw (0-damage contact sensor)"
+    },
+    {
+     "Active": "state-dependent",
+     "Damage": "2",
+     "Angle": "107°",
+     "BKB / KBG": "95 fixed",
+     "On shield": "",
+     "ID": "0",
+     "Hitbox": "newbone0 (conditional)"
+    },
+    {
+     "Active": "state-dependent",
+     "Damage": "2",
+     "Angle": "107°",
+     "BKB / KBG": "95 fixed",
+     "On shield": "",
+     "ID": "0",
+     "Hitbox": "newbone1 (conditional)"
+    },
+    {
+     "Active": "state-dependent",
+     "Damage": "2",
+     "Angle": "107°",
+     "BKB / KBG": "95 fixed",
+     "On shield": "",
+     "ID": "0",
+     "Hitbox": "newbone2 (conditional)"
+    },
+    {
+     "Active": "state-dependent",
+     "Damage": "2",
+     "Angle": "107°",
+     "BKB / KBG": "95 fixed",
+     "On shield": "",
+     "ID": "0",
+     "Hitbox": "newbone3 (conditional)"
+    }
+   ],
+   "move": "Neutral Special"
+  },
+  {
+   "id": "specialairnud",
+   "label": "Neutral Special — Sword Summoner (air, up)",
+   "category": "Special Attacks",
+   "source": "finalmix",
+   "startup": "6",
+   "faf": "41",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "6-11",
+     "Damage": "2",
+     "Angle": "30°",
+     "BKB / KBG": "50 fixed",
+     "On shield": "",
+     "ID": "0, 1",
+     "Hitbox": "throw"
+    }
+   ],
+   "move": "Neutral Special"
+  },
+  {
+   "id": "specialairnudd",
+   "label": "Neutral Special — Sword Summoner (air, up, follow-up)",
+   "category": "Special Attacks",
+   "source": "finalmix",
+   "startup": "–",
+   "faf": "31",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "1-30",
+     "Damage": "0",
+     "Angle": "0°",
+     "BKB / KBG": "0 / 0",
+     "On shield": "",
+     "ID": "0",
+     "Hitbox": "throw (0-damage contact sensor)"
+    },
+    {
+     "Active": "state-dependent",
+     "Damage": "2",
+     "Angle": "260°",
+     "BKB / KBG": "70 fixed",
+     "On shield": "",
+     "ID": "0",
+     "Hitbox": "newbone0 (conditional)"
+    },
+    {
+     "Active": "state-dependent",
+     "Damage": "2",
+     "Angle": "260°",
+     "BKB / KBG": "70 fixed",
+     "On shield": "",
+     "ID": "0",
+     "Hitbox": "newbone1 (conditional)"
+    },
+    {
+     "Active": "state-dependent",
+     "Damage": "2",
+     "Angle": "260°",
+     "BKB / KBG": "70 fixed",
+     "On shield": "",
+     "ID": "0",
+     "Hitbox": "newbone2 (conditional)"
+    },
+    {
+     "Active": "state-dependent",
+     "Damage": "2",
+     "Angle": "260°",
+     "BKB / KBG": "70 fixed",
+     "On shield": "",
+     "ID": "0",
+     "Hitbox": "newbone3 (conditional)"
+    }
+   ],
+   "move": "Neutral Special"
+  },
+  {
+   "id": "specialairnld",
+   "label": "Neutral Special — Sword Summoner (air, down)",
+   "category": "Special Attacks",
+   "source": "finalmix",
+   "startup": "7",
+   "faf": "41",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "7-12",
+     "Damage": "2",
+     "Angle": "80°",
+     "BKB / KBG": "70 fixed",
+     "On shield": "",
+     "ID": "0, 1",
+     "Hitbox": "throw"
+    }
+   ],
+   "move": "Neutral Special"
+  },
+  {
+   "id": "specialairnldd",
+   "label": "Neutral Special — Sword Summoner (air, down, follow-up)",
+   "category": "Special Attacks",
+   "source": "finalmix",
+   "startup": "–",
+   "faf": "31",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "1-30",
+     "Damage": "0",
+     "Angle": "0°",
+     "BKB / KBG": "0 / 0",
+     "On shield": "",
+     "ID": "0",
+     "Hitbox": "throw (0-damage contact sensor)"
+    },
+    {
+     "Active": "state-dependent",
+     "Damage": "2",
+     "Angle": "90°",
+     "BKB / KBG": "102 fixed",
+     "On shield": "",
+     "ID": "0",
+     "Hitbox": "newbone0 (conditional)"
+    },
+    {
+     "Active": "state-dependent",
+     "Damage": "2",
+     "Angle": "90°",
+     "BKB / KBG": "102 fixed",
+     "On shield": "",
+     "ID": "0",
+     "Hitbox": "newbone1 (conditional)"
+    },
+    {
+     "Active": "state-dependent",
+     "Damage": "2",
+     "Angle": "90°",
+     "BKB / KBG": "102 fixed",
+     "On shield": "",
+     "ID": "0",
+     "Hitbox": "newbone2 (conditional)"
+    },
+    {
+     "Active": "state-dependent",
+     "Damage": "2",
+     "Angle": "90°",
+     "BKB / KBG": "102 fixed",
+     "On shield": "",
+     "ID": "0",
+     "Hitbox": "newbone3 (conditional)"
+    }
+   ],
+   "move": "Neutral Special"
+  },
+  {
+   "id": "catch",
+   "label": "Grab",
+   "category": "Grabs",
+   "source": "finalmix",
+   "startup": "6",
+   "faf": "31",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "6-7",
+     "Damage": "–",
+     "Angle": "–",
+     "BKB / KBG": "– / –",
+     "On shield": "–",
+     "ID": "0, 1",
+     "Hitbox": "grab"
+    }
+   ],
+   "move": "Grab"
+  },
+  {
+   "id": "catchdash",
+   "label": "Dash Grab",
+   "category": "Grabs",
+   "source": "finalmix",
+   "startup": "8",
+   "faf": "31",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "8-9",
+     "Damage": "–",
+     "Angle": "–",
+     "BKB / KBG": "– / –",
+     "On shield": "–",
+     "ID": "0, 1",
+     "Hitbox": "grab"
+    }
+   ],
+   "move": "Grab"
+  },
+  {
+   "id": "catchturn",
+   "label": "Pivot Grab",
+   "category": "Grabs",
+   "source": "finalmix",
+   "startup": "7",
+   "faf": "30",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "7-8",
+     "Damage": "–",
+     "Angle": "–",
+     "BKB / KBG": "– / –",
+     "On shield": "–",
+     "ID": "0, 1",
+     "Hitbox": "grab"
+    }
+   ],
+   "move": "Grab"
+  },
+  {
+   "id": "catchattack",
+   "label": "Pummel",
+   "category": "Grabs",
+   "source": "finalmix",
+   "startup": "6",
+   "faf": "7",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "6-7",
+     "Damage": "3",
+     "Angle": "Sakurai",
+     "BKB / KBG": "40 fixed",
+     "On shield": "",
+     "ID": "0",
+     "Hitbox": "throw (hits the grabbed fighter only)"
+    }
+   ],
+   "move": "Pummel"
+  },
+  {
+   "id": "catchwait",
+   "label": "Grab — hold",
+   "category": "Grabs",
+   "source": "finalmix",
+   "startup": "–",
+   "faf": "–",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "no hitboxes",
+     "Damage": "no hitboxes",
+     "Angle": "no hitboxes",
+     "BKB / KBG": "no hitboxes",
+     "On shield": "no hitboxes",
+     "ID": "–",
+     "Hitbox": "–"
+    }
+   ],
+   "move": "Grab"
+  },
+  {
+   "id": "throwf",
+   "label": "Forward Throw",
+   "category": "Throws",
+   "source": "finalmix",
+   "startup": "17",
+   "faf": "40",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "9-10",
+     "Damage": "5",
+     "Angle": "70°",
+     "BKB / KBG": "80 / 60",
+     "On shield": "",
+     "ID": "0",
+     "Hitbox": "throw (hits the grabbed fighter only)"
+    },
+    {
+     "Active": "17-19",
+     "Damage": "6",
+     "Angle": "70°",
+     "BKB / KBG": "80 / 60",
+     "On shield": "",
+     "ID": "0",
+     "Hitbox": "throw (hits the grabbed fighter only)"
+    },
+    {
+     "Active": "17",
+     "Damage": "1",
+     "Angle": "70°",
+     "BKB / KBG": "80 / 60",
+     "On shield": "–",
+     "ID": "0",
+     "Hitbox": "throw (release)"
+    },
+    {
+     "Active": "1-16",
+     "Damage": "1",
+     "Angle": "90°",
+     "BKB / KBG": "60 / 14",
+     "On shield": "–",
+     "ID": "0",
+     "Hitbox": "bystander collateral"
+    }
+   ],
+   "move": "Forward Throw"
+  },
+  {
+   "id": "throwb",
+   "label": "Back Throw",
+   "category": "Throws",
+   "source": "finalmix",
+   "startup": "35",
+   "faf": "48",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "33",
+     "Damage": "10",
+     "Angle": "70°",
+     "BKB / KBG": "60 / 90",
+     "On shield": "",
+     "ID": "0",
+     "Hitbox": "throw"
+    },
+    {
+     "Active": "35",
+     "Damage": "2",
+     "Angle": "70°",
+     "BKB / KBG": "90 / 30",
+     "On shield": "–",
+     "ID": "0",
+     "Hitbox": "throw (release)"
+    },
+    {
+     "Active": "1-34",
+     "Damage": "3",
+     "Angle": "45°",
+     "BKB / KBG": "60 / 100",
+     "On shield": "–",
+     "ID": "0",
+     "Hitbox": "bystander collateral"
+    }
+   ],
+   "move": "Back Throw"
+  },
+  {
+   "id": "throwhi",
+   "label": "Up Throw",
+   "category": "Throws",
+   "source": "finalmix",
+   "startup": "36",
+   "faf": "45",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "36-37",
+     "Damage": "12",
+     "Angle": "90°",
+     "BKB / KBG": "80 / 60",
+     "On shield": "",
+     "ID": "0",
+     "Hitbox": "throw"
+    },
+    {
+     "Active": "36",
+     "Damage": "1",
+     "Angle": "90°",
+     "BKB / KBG": "80 / 60",
+     "On shield": "–",
+     "ID": "0",
+     "Hitbox": "throw (release)"
+    },
+    {
+     "Active": "1-35",
+     "Damage": "1",
+     "Angle": "90°",
+     "BKB / KBG": "60 / 14",
+     "On shield": "–",
+     "ID": "0",
+     "Hitbox": "bystander collateral"
+    }
+   ],
+   "move": "Up Throw"
+  },
+  {
+   "id": "throwlw",
+   "label": "Down Throw",
+   "category": "Throws",
+   "source": "finalmix",
+   "startup": "18",
+   "faf": "33",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "18",
+     "Damage": "1",
+     "Angle": "90°",
+     "BKB / KBG": "100 fixed",
+     "On shield": "",
+     "ID": "0",
+     "Hitbox": "throw"
+    },
+    {
+     "Active": "19",
+     "Damage": "1",
+     "Angle": "250°",
+     "BKB / KBG": "90 fixed",
+     "On shield": "",
+     "ID": "0",
+     "Hitbox": "throw"
+    },
+    {
+     "Active": "20",
+     "Damage": "1",
+     "Angle": "90°",
+     "BKB / KBG": "100 fixed",
+     "On shield": "",
+     "ID": "0",
+     "Hitbox": "throw"
+    },
+    {
+     "Active": "21",
+     "Damage": "1",
+     "Angle": "250°",
+     "BKB / KBG": "90 fixed",
+     "On shield": "",
+     "ID": "0",
+     "Hitbox": "throw"
+    },
+    {
+     "Active": "22",
+     "Damage": "1",
+     "Angle": "90°",
+     "BKB / KBG": "100 fixed",
+     "On shield": "",
+     "ID": "0",
+     "Hitbox": "throw"
+    },
+    {
+     "Active": "23",
+     "Damage": "1",
+     "Angle": "250°",
+     "BKB / KBG": "90 fixed",
+     "On shield": "",
+     "ID": "0",
+     "Hitbox": "throw"
+    },
+    {
+     "Active": "24",
+     "Damage": "1",
+     "Angle": "90°",
+     "BKB / KBG": "100 fixed",
+     "On shield": "",
+     "ID": "0",
+     "Hitbox": "throw"
+    },
+    {
+     "Active": "25-26",
+     "Damage": "1",
+     "Angle": "250°",
+     "BKB / KBG": "90 fixed",
+     "On shield": "",
+     "ID": "0",
+     "Hitbox": "throw"
+    },
+    {
+     "Active": "27",
+     "Damage": "2",
+     "Angle": "64°",
+     "BKB / KBG": "70 / 50",
+     "On shield": "",
+     "ID": "0",
+     "Hitbox": "throw"
+    },
+    {
+     "Active": "18",
+     "Damage": "0",
+     "Angle": "270°",
+     "BKB / KBG": "30 fixed",
+     "On shield": "–",
+     "ID": "0",
+     "Hitbox": "throw (release)"
+    },
+    {
+     "Active": "1-17",
+     "Damage": "5",
+     "Angle": "45°",
+     "BKB / KBG": "60 / 100",
+     "On shield": "–",
+     "ID": "0",
+     "Hitbox": "bystander collateral"
+    }
+   ],
+   "move": "Down Throw"
+  },
+  {
+   "id": "cliffattackquick",
+   "label": "Ledge Attack",
+   "category": "Defensive",
+   "source": "finalmix",
+   "startup": "25",
+   "faf": "56",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "25-26",
+     "Damage": "8",
+     "Angle": "Sakurai",
+     "BKB / KBG": "70 / 50",
+     "On shield": "",
+     "ID": "0, 1",
+     "Hitbox": "throw"
+    },
+    {
+     "Active": "intangible 1–20",
+     "Damage": "intangible 1–20",
+     "Angle": "intangible 1–20",
+     "BKB / KBG": "intangible 1–20",
+     "On shield": "intangible 1–20",
+     "ID": "–",
+     "Hitbox": "–"
+    }
+   ]
+  },
+  {
+   "id": "downattacku",
+   "label": "Get-Up Attack (Face Up)",
+   "category": "Defensive",
+   "source": "finalmix",
+   "startup": "14",
+   "faf": "46",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "14-16",
+     "Damage": "6",
+     "Angle": "33°",
+     "BKB / KBG": "80 / 50",
+     "On shield": "",
+     "ID": "0, 1, 2",
+     "Hitbox": "lwingnc"
+    },
+    {
+     "Active": "17-23",
+     "Damage": "6",
+     "Angle": "33°",
+     "BKB / KBG": "80 / 50",
+     "On shield": "",
+     "ID": "0, 1, 2",
+     "Hitbox": "lwingnc"
+    },
+    {
+     "Active": "intangible 1–25",
+     "Damage": "intangible 1–25",
+     "Angle": "intangible 1–25",
+     "BKB / KBG": "intangible 1–25",
+     "On shield": "intangible 1–25",
+     "ID": "–",
+     "Hitbox": "–"
+    }
+   ]
+  },
+  {
+   "id": "downattackd",
+   "label": "Get-Up Attack (Face Down)",
+   "category": "Defensive",
+   "source": "finalmix",
+   "startup": "14",
+   "faf": "46",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "14-37",
+     "Damage": "6",
+     "Angle": "Sakurai",
+     "BKB / KBG": "80 / 50",
+     "On shield": "",
+     "ID": "0, 1",
+     "Hitbox": "topn"
+    },
+    {
+     "Active": "intangible 1–25",
+     "Damage": "intangible 1–25",
+     "Angle": "intangible 1–25",
+     "BKB / KBG": "intangible 1–25",
+     "On shield": "intangible 1–25",
+     "ID": "–",
+     "Hitbox": "–"
+    }
+   ]
+  },
+  {
+   "id": "slipattack",
+   "label": "Trip Attack",
+   "category": "Defensive",
+   "source": "finalmix",
+   "startup": "20",
+   "faf": "50",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "20-21",
+     "Damage": "10",
+     "Angle": "Sakurai",
+     "BKB / KBG": "80 / 50",
+     "On shield": "",
+     "ID": "0",
+     "Hitbox": "topn"
+    },
+    {
+     "Active": "30-31",
+     "Damage": "10",
+     "Angle": "Sakurai",
+     "BKB / KBG": "80 / 50",
+     "On shield": "",
+     "ID": "0",
+     "Hitbox": "topn"
+    },
+    {
+     "Active": "intangible 1–17",
+     "Damage": "intangible 1–17",
+     "Angle": "intangible 1–17",
+     "BKB / KBG": "intangible 1–17",
+     "On shield": "intangible 1–17",
+     "ID": "–",
+     "Hitbox": "–"
+    }
+   ]
+  },
+  {
+   "id": "escapef",
+   "label": "Forward Roll",
+   "category": "Defensive",
+   "source": "finalmix",
+   "startup": "–",
+   "faf": "33",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "intangible 3–18",
+     "Damage": "intangible 3–18",
+     "Angle": "intangible 3–18",
+     "BKB / KBG": "intangible 3–18",
+     "On shield": "intangible 3–18",
+     "ID": "–",
+     "Hitbox": "–"
+    }
+   ]
+  },
+  {
+   "id": "escapeb",
+   "label": "Back Roll",
+   "category": "Defensive",
+   "source": "finalmix",
+   "startup": "–",
+   "faf": "33",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "intangible 3–18",
+     "Damage": "intangible 3–18",
+     "Angle": "intangible 3–18",
+     "BKB / KBG": "intangible 3–18",
+     "On shield": "intangible 3–18",
+     "ID": "–",
+     "Hitbox": "–"
+    }
+   ]
+  },
+  {
+   "id": "nuspikechaser",
+   "label": "Ledge Attack — Spike Chaser variant",
+   "category": "Defensive",
+   "source": "finalmix",
+   "startup": "34",
+   "faf": "56",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "34-49",
+     "Damage": "11",
+     "Angle": "75°",
+     "BKB / KBG": "70 / 70",
+     "On shield": "",
+     "ID": "0",
+     "Hitbox": "newbone0"
+    },
+    {
+     "Active": "37-49",
+     "Damage": "11",
+     "Angle": "75°",
+     "BKB / KBG": "70 / 70",
+     "On shield": "",
+     "ID": "1",
+     "Hitbox": "newbone1"
+    },
+    {
+     "Active": "40-49",
+     "Damage": "11",
+     "Angle": "75°",
+     "BKB / KBG": "70 / 70",
+     "On shield": "",
+     "ID": "2",
+     "Hitbox": "newbone2"
+    },
+    {
+     "Active": "43-49",
+     "Damage": "11",
+     "Angle": "75°",
+     "BKB / KBG": "70 / 70",
+     "On shield": "",
+     "ID": "3",
+     "Hitbox": "newbone3"
+    },
+    {
+     "Active": "intangible 1–36",
+     "Damage": "intangible 1–36",
+     "Angle": "intangible 1–36",
+     "BKB / KBG": "intangible 1–36",
+     "On shield": "intangible 1–36",
+     "ID": "–",
+     "Hitbox": "–"
+    }
+   ]
+  },
+  {
+   "id": "articlenuc4storm",
+   "label": "Sickle Storm disc (article) — flight",
+   "category": "Other",
+   "source": "finalmix",
+   "startup": "1",
+   "faf": "–",
+   "landing": "–",
+   "autocancel": "",
+   "hits": [
+    {
+     "Active": "1",
+     "Damage": "12",
+     "Angle": "Sakurai",
+     "BKB / KBG": "80 / 20",
+     "On shield": "",
+     "ID": "0",
+     "Hitbox": "top (lasts until the article ends)"
+    }
+   ]
+  }
+ ],
+ "notes": "Derived from the fighter's smashline ACMD scripts and its motion list by tools/acmd_frames.py. Frames are game frames; a hitbox created on script frame N is first active on the game frame the motion reaches N, and a clear on frame C makes C-1 the last active frame. Motion-rate changes are folded in (frames shown are real game frames, not animation frames): Down Smash — startup, Forward Air, Down Air, Down Smash, Neutral Special — Sword Summoner (neutral), Neutral Special — Sword Summoner (air, neutral). FAF is the first game frame the motion list's cancel frame (or the script's own cancel) is reached. No cancel frame is set for these, so FAF is the animation length: Forward Roll, Back Roll, Jab 3, Forward Smash — startup, Forward Smash — charge, Up Smash — startup, Down Smash — startup, Up Special, Up Special (air), Down Special (air), Grab, Dash Grab, Forward Smash, Up Smash, Neutral Special — Sword Summoner (neutral), Neutral Special — Sword Summoner (neutral, follow-up), Neutral Special — Sword Summoner (back), Neutral Special — Sword Summoner (back, follow-up), Neutral Special — Sword Summoner (forward), Neutral Special — Sword Summoner (forward, follow-up), Neutral Special — Sword Summoner (down), Neutral Special — Sword Summoner (down, follow-up), Neutral Special — Sword Summoner (air, neutral), Neutral Special — Sword Summoner (air, neutral, follow-up), Neutral Special — Sword Summoner (air, up), Neutral Special — Sword Summoner (air, up, follow-up), Neutral Special — Sword Summoner (air, down), Neutral Special — Sword Summoner (air, down, follow-up). slot_balance.txt has no move rows that change this fighter's scripted moves. Parts of these scripts depend on game state the generator cannot evaluate (hit confirmation, facing, button holds); such hits are marked conditional or state-dependent: Up Smash, Neutral Special — Sword Summoner (neutral, follow-up), Neutral Special — Sword Summoner (back), Neutral Special — Sword Summoner (back, follow-up), Neutral Special — Sword Summoner (forward, follow-up), Neutral Special — Sword Summoner (down, follow-up), Neutral Special — Sword Summoner (air, neutral, follow-up), Neutral Special — Sword Summoner (air, up, follow-up), Neutral Special — Sword Summoner (air, down, follow-up). Looping scripts were unrolled for the timing shown: Forward Smash — charge, Back Throw, Down Throw, Neutral Special — Sword Summoner (neutral, follow-up), Neutral Special — Sword Summoner (back), Neutral Special — Sword Summoner (back, follow-up), Neutral Special — Sword Summoner (forward, follow-up), Neutral Special — Sword Summoner (down, follow-up), Neutral Special — Sword Summoner (air, neutral, follow-up), Neutral Special — Sword Summoner (air, up, follow-up), Neutral Special — Sword Summoner (air, down, follow-up). The script never clears these hitboxes; they are shown lasting to the end of the animation: Neutral Special — Sword Summoner (neutral, follow-up), Neutral Special — Sword Summoner (back), Neutral Special — Sword Summoner (back, follow-up), Neutral Special — Sword Summoner (forward, follow-up), Neutral Special — Sword Summoner (down, follow-up), Neutral Special — Sword Summoner (air, neutral, follow-up), Neutral Special — Sword Summoner (air, up, follow-up), Neutral Special — Sword Summoner (air, down, follow-up). No Rust game script for these motions; the mod uses the base fighter's own script unchanged, so no values are given: attack_hi4_hold, attack_lw4_hold, escape, escape_air. Not in this fighter's motion list: attack_s3_hi, attack_s3_lw, attack_s4_hi, attack_s4_lw. Shield advantage is not computed. Landing lag comes from the fighter's param row where one was readable; autocancel windows come from the script's landing-lag flag.",
+ "attributes": [
+  {
+   "group": "Weight & Size",
+   "values": [
+    [
+     "Weight",
+     "77"
+    ],
+    [
+     "Shield Radius",
+     "12.4"
+    ]
+   ]
+  },
+  {
+   "group": "Ground Movement",
+   "values": [
+    [
+     "Walk Speed",
+     "1"
+    ],
+    [
+     "Walk Accel (mul)",
+     "0.21"
+    ],
+    [
+     "Walk Accel (add)",
+     "0.105"
+    ],
+    [
+     "Initial Dash",
+     "1.33"
+    ],
+    [
+     "Run Speed",
+     "2"
+    ],
+    [
+     "Run Accel (mul)",
+     "0.096"
+    ],
+    [
+     "Run Accel (add)",
+     "0.04"
+    ],
+    [
+     "Traction",
+     "0.08"
+    ]
+   ]
+  },
+  {
+   "group": "Jumps",
+   "values": [
+    [
+     "Jumpsquat",
+     "3"
+    ],
+    [
+     "Jump Initial Y",
+     "9.691"
+    ],
+    [
+     "Full Hop Height",
+     "27.62"
+    ],
+    [
+     "Short Hop Height",
+     "12"
+    ],
+    [
+     "Air Jump Height",
+     "34.07"
+    ],
+    [
+     "Jump Count",
+     "2"
+    ],
+    [
+     "Horizontal Jump Speed",
+     "1.3"
+    ]
+   ]
+  },
+  {
+   "group": "Air Movement",
+   "values": [
+    [
+     "Air Speed",
+     "1.32"
+    ],
+    [
+     "Air Accel (add)",
+     "0.02"
+    ],
+    [
+     "Air Accel (mul)",
+     "0.08"
+    ],
+    [
+     "Air Friction",
+     "0.005"
+    ],
+    [
+     "Gravity",
+     "0.09"
+    ],
+    [
+     "Fall Speed",
+     "2.12"
+    ],
+    [
+     "Fast Fall Speed",
+     "2.89"
+    ]
+   ]
+  },
+  {
+   "group": "Landing Lag",
+   "values": [
+    [
+     "Nair",
+     "10"
+    ],
+    [
+     "Fair",
+     "9"
+    ],
+    [
+     "Bair",
+     "14"
+    ],
+    [
+     "Uair",
+     "12"
+    ],
+    [
+     "Dair",
+     "17"
+    ],
+    [
+     "Empty Landing",
+     "3"
+    ],
+    [
+     "Heavy Landing",
+     "4"
+    ]
+   ]
+  }
+ ]
+}

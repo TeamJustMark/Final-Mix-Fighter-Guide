@@ -1,0 +1,47 @@
+{
+ "name": "Conker",
+ "series": "Conker's Bad Fur Day",
+ "base": "Mario",
+ "summary": "Conker's moveset is built around his \"Context Sensitive\" down special, which becomes a different move depending on what is happening to him.",
+ "moves": {
+  "Neutral Special": {
+   "alt": "Slingshot",
+   "desc": "He shoots a nut from a slingshot. Hold diagonally up or down to angle the shot."
+  },
+  "Forward Special": {
+   "alt": "Mr. Barrel",
+   "desc": "He rides a barrel. He can jump off and let it roll on for a set distance."
+  },
+  "Up Special": {
+   "alt": "Tail Thing",
+   "desc": "He flies up using his tail, then descends slowly after the main boost."
+  },
+  "Down Special": {
+   "alt": "Context Sensitive",
+   "desc": "He stands on a pad with a lightbulb. Pressing the move again performs an action that depends on the situation."
+  },
+  "Final Smash": {
+   "alt": "Programmer's Arsenal",
+   "desc": "He hits the opponent so hard the game freezes, then lands a flurry of attacks and finishes with a giant katana slash."
+  }
+ },
+ "tech": [
+  {
+   "title": "Context Sensitive outcomes",
+   "points": [
+    "The first press starts the search; the second press performs the action.",
+    "Crossbow (no special situation): he shoots an arrow.",
+    "Counter (when hit): he stuns the opponent. The stun is stronger at higher percent.",
+    "Reflector (near a projectile): he bats the projectile away.",
+    "Anvil (in the air, over the stage): he turns into an anvil and drops.",
+    "Jetpack (in the air, off stage): he puts on a jetpack and flies forward."
+   ]
+  }
+ ],
+ "finalMixChanges": [
+  "Up special is limited to 90 frames and leaves him helpless afterwards.",
+  "His aerial side special no longer T-poses: the pack shipped only ground animations for it, so Final Mix copies them to the air names.",
+  "His Final Smash was fixed for Final Mix's own fighter kind (the plugin checked for Mario's kind).",
+  "His tilts, jab, aerials and throws get Final Mix's standard \"rush\" adjustment set for added fighters."
+ ]
+}

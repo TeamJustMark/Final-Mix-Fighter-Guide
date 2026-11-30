@@ -1,0 +1,52 @@
+{
+ "name": "Shadow",
+ "series": "Sonic the Hedgehog",
+ "base": "Wolf",
+ "summary": "Shadow is a full moveset on Wolf's extra colour slots (c120-c127) with his own Chaos specials: a Chaos Spear projectile, a dashing side special, a teleport and a hold-and-release down special. In Final Mix his ground speed is set just under Sonic's.",
+ "moves": {
+  "Neutral Special": {
+   "alt": "Chaos Spear",
+   "desc": "Shadow shoots a Chaos Spear at his foes."
+  },
+  "Forward Special": {
+   "alt": "Rocket Accel / Chaos Rocket",
+   "desc": "Shadow dashes towards his opponent. If it connects in the air he follows with a 4-hit combo."
+  },
+  "Up Special": {
+   "alt": "Chaos Warp",
+   "desc": "Shadow warps and teleports in any direction. Final Mix scales its rise to 0.9x."
+  },
+  "Down Special": {
+   "alt": "Chaos Burst / Chaos Rocket",
+   "desc": "On the ground Shadow disappears and moves forwards, then pops out with a burst of chaos when the special button is released. In the air he flies downwards and bounces off opponents."
+  },
+  "Final Smash": {
+   "alt": "The Ultimate Power",
+   "desc": "Shadow uses Chaos Control to freeze his opponents, then launches them with a Chaos Blast. In the Final Mix check it did 52.5% to a standing dummy."
+  }
+ },
+ "tech": [
+  {
+   "title": "Hold-and-release down special",
+   "points": [
+    "On the ground, hold the special button to stay hidden and keep moving forwards; Shadow pops out with the chaos burst when the button is released.",
+    "The booklet's one-line tip for him is: hold down special to keep it going."
+   ]
+  },
+  {
+   "title": "Aerial specials",
+   "points": [
+    "Air side special follows a hit with a 4-hit combo.",
+    "Air down special dives downwards and bounces off opponents; it was measured at about 9.5% with launch angle 295."
+   ]
+  }
+ ],
+ "finalMixChanges": [
+  "Ground movement is 0.97x Sonic's (walk, initial dash, run speed and run acceleration; brake equals Sonic's).",
+  "Up special rise is scaled to 0.9x (total recovery height 147 to 139 in the probe).",
+  "Standard added-fighter adjustments, Shadow's row set: jab damage x2.0 with knockback growth x2.1 and 6 frames less endlag; forward tilt damage x1.33 with base knockback -25; up tilt damage x1.2 with base knockback +12; down tilt x1.13; dash attack knockback growth x1.43 with base knockback -40; neutral air x1.17 and forward air x1.2 damage; forward air ends 9 frames sooner and back air 7; down air knockback growth x0.73; landing lag lower on forward, back, up and down air (down air by 7 frames).",
+  "Missing hold animations for the down special were added (copies of the loop animations).",
+  "His Final Smash and victory cameras now load his own camera files (camera-folder fix).",
+  "The 11-11 balance pass found no move out of range and changed nothing further."
+ ]
+}

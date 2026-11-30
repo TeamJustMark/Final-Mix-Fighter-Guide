@@ -1,0 +1,43 @@
+{
+ "name": "Masked Man",
+ "series": "Mother 3",
+ "base": "Lucas",
+ "summary": "The commander of the Pigmask Army, with specials of his own: a stunning dash, an electric sword projectile, a Bat Pack recovery and an aimed gun blast.",
+ "moves": {
+  "Neutral Special": {
+   "alt": "PSI Shield Buster",
+   "desc": "He dashes forward and stuns opponents in his path. Charging increases the damage and the stun time."
+  },
+  "Forward Special": {
+   "alt": "Lightning Sword",
+   "desc": "He shoots an electric projectile forward that damages opponents in its path."
+  },
+  "Up Special": {
+   "alt": "Bat Pack",
+   "desc": "He blasts upwards with his Bat Pack."
+  },
+  "Down Special": {
+   "alt": "Gun Charge",
+   "desc": "Hold special to move a reticle forward. On release he shoots an explosion at the reticle's position."
+  },
+  "Z Air": {
+   "desc": "He has his own air-grab animations (hang, hit, landing)."
+  },
+  "Final Smash": {
+   "alt": "Un-Masked",
+   "desc": "He rips his mask off. The flash stuns all nearby opponents and deals heavy damage."
+  }
+ },
+ "tech": [
+  {
+   "title": "Neutral special differs from Lucas's",
+   "points": [
+    "In a side-by-side test with the same input, only Masked Man played a dash motion between the start and end of neutral special; Lucas did not."
+   ]
+  }
+ ],
+ "finalMixChanges": [
+  "His tilts, jab, aerials and throws get Final Mix's standard \"rush\" adjustment set for added fighters.",
+  "His Final Smash and victory cameras were fixed to use his own camera files."
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "name": "Knuckles",
+ "series": "Sonic the Hedgehog series",
+ "base": "Sonic",
+ "summary": "The guardian of the Master Emerald. He can glide through the air and climb walls, and he digs underground to set up a follow-up.",
+ "moves": {
+  "Neutral Special": {
+   "alt": "Dig",
+   "desc": "On the ground he digs in, moves around freely underground and pops out for a follow-up. In the air he uses Drill Claw instead."
+  },
+  "Forward Special": {
+   "alt": "Glide",
+   "desc": "He glides through the air for a short time, which helps him recover. He can stick to walls and climb them."
+  },
+  "Up Special": {
+   "alt": "Spring Jump",
+   "desc": "He summons a spring and launches upwards. It does not go very high."
+  },
+  "Down Special": {
+   "alt": "Spin Dash",
+   "desc": "A dash forward that is powered up by pressing the special button rapidly."
+  },
+  "Final Smash": {
+   "alt": "Maximum Heat Knuckles Attack",
+   "desc": "He draws on the Master Emerald's power to deliver heavy smashes."
+  }
+ },
+ "tech": [
+  {
+   "title": "Glide and wall climb",
+   "points": [
+    "Gliding and climbing up walls are Knuckles's unique abilities.",
+    "His aerial side special has wall animations: cling, climb up and climb down."
+   ]
+  }
+ ],
+ "finalMixChanges": [
+  "Jab, up tilt and neutral air launch less (knockback growth x0.85) and can be cancelled earlier, because his heavy single hits led to few strings.",
+  "His other normals, aerials and throws get Final Mix's standard \"heavy rush\" adjustment set for added fighters.",
+  "His Final Smash and victory cameras were fixed to use his own camera files."
+ ]
+}

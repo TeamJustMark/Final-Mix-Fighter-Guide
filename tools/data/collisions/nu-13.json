@@ -1,0 +1,1308 @@
+{
+ "escapef": {
+  "supported": false,
+  "reason": "No fighter hitboxes in this script",
+  "hits": []
+ },
+ "escapeb": {
+  "supported": false,
+  "reason": "No fighter hitboxes in this script",
+  "hits": []
+ },
+ "attack11": {
+  "supported": true,
+  "reason": "",
+  "hits": [
+   {
+    "bone": "armr",
+    "p": [
+     -2.0,
+     0.0,
+     0.0
+    ],
+    "q": [
+     -2.0,
+     0.0,
+     0.0
+    ],
+    "radius": 4.0,
+    "start": 5.0,
+    "end": 9.0,
+    "grab": false
+   },
+   {
+    "bone": "trans",
+    "p": [
+     -2.0,
+     9.0,
+     5.0
+    ],
+    "q": [
+     -2.0,
+     9.0,
+     5.0
+    ],
+    "radius": 6.0,
+    "start": 5.0,
+    "end": 9.0,
+    "grab": false
+   }
+  ]
+ },
+ "attack12": {
+  "supported": true,
+  "reason": "",
+  "hits": [
+   {
+    "bone": "kneel",
+    "p": [
+     -2.0,
+     0.0,
+     0.0
+    ],
+    "q": [
+     -2.0,
+     0.0,
+     0.0
+    ],
+    "radius": 4.0,
+    "start": 7.0,
+    "end": 12.0,
+    "grab": false
+   },
+   {
+    "bone": "trans",
+    "p": [
+     -2.0,
+     9.0,
+     5.0
+    ],
+    "q": [
+     -2.0,
+     9.0,
+     5.0
+    ],
+    "radius": 6.0,
+    "start": 7.0,
+    "end": 12.0,
+    "grab": false
+   }
+  ]
+ },
+ "attack13": {
+  "supported": true,
+  "reason": "",
+  "hits": [
+   {
+    "bone": "kneer",
+    "p": [
+     0.0,
+     2.0,
+     0.0
+    ],
+    "q": [
+     0.0,
+     2.0,
+     0.0
+    ],
+    "radius": 6.0,
+    "start": 8.0,
+    "end": 12.0,
+    "grab": false
+   },
+   {
+    "bone": "trans",
+    "p": [
+     -2.0,
+     5.0,
+     5.0
+    ],
+    "q": [
+     -2.0,
+     5.0,
+     5.0
+    ],
+    "radius": 6.0,
+    "start": 8.0,
+    "end": 12.0,
+    "grab": false
+   }
+  ]
+ },
+ "attackdash": {
+  "supported": true,
+  "reason": "",
+  "hits": [
+   {
+    "bone": "trans",
+    "p": [
+     0.0,
+     8.0,
+     10.0
+    ],
+    "q": [
+     0.0,
+     8.0,
+     10.0
+    ],
+    "radius": 10.0,
+    "start": 12.0,
+    "end": 15.0,
+    "grab": false
+   }
+  ]
+ },
+ "attacks3s": {
+  "supported": true,
+  "reason": "",
+  "hits": [
+   {
+    "bone": "trans",
+    "p": [
+     0.0,
+     8.0,
+     20.0
+    ],
+    "q": [
+     0.0,
+     8.0,
+     20.0
+    ],
+    "radius": 10.0,
+    "start": 22.0,
+    "end": 28.0,
+    "grab": false
+   }
+  ]
+ },
+ "attackhi3": {
+  "supported": true,
+  "reason": "",
+  "hits": [
+   {
+    "bone": "trans",
+    "p": [
+     0.0,
+     20.0,
+     0.0
+    ],
+    "q": [
+     0.0,
+     20.0,
+     0.0
+    ],
+    "radius": 10.0,
+    "start": 10.0,
+    "end": 13.0,
+    "grab": false
+   },
+   {
+    "bone": "trans",
+    "p": [
+     0.0,
+     10.0,
+     10.0
+    ],
+    "q": [
+     0.0,
+     10.0,
+     10.0
+    ],
+    "radius": 12.0,
+    "start": 13.0,
+    "end": 19.0,
+    "grab": false
+   }
+  ]
+ },
+ "attacklw3": {
+  "supported": true,
+  "reason": "",
+  "hits": [
+   {
+    "bone": "trans",
+    "p": [
+     0.0,
+     5.0,
+     13.0
+    ],
+    "q": [
+     0.0,
+     5.0,
+     13.0
+    ],
+    "radius": 6.0,
+    "start": 9.0,
+    "end": 15.0,
+    "grab": false
+   },
+   {
+    "bone": "trans",
+    "p": [
+     0.0,
+     5.0,
+     23.0
+    ],
+    "q": [
+     0.0,
+     5.0,
+     23.0
+    ],
+    "radius": 6.0,
+    "start": 9.0,
+    "end": 15.0,
+    "grab": false
+   }
+  ]
+ },
+ "attacks4start": {
+  "supported": false,
+  "reason": "No fighter hitboxes in this script",
+  "hits": []
+ },
+ "attacks4hold": {
+  "supported": false,
+  "reason": "Looped or branching move script"
+ },
+ "attackhi4start": {
+  "supported": false,
+  "reason": "No fighter hitboxes in this script",
+  "hits": []
+ },
+ "attacklw4start": {
+  "supported": false,
+  "reason": "No fighter hitboxes in this script",
+  "hits": []
+ },
+ "attackairn": {
+  "supported": true,
+  "reason": "",
+  "hits": [
+   {
+    "bone": "lwingnc",
+    "p": [
+     -11.0,
+     0.0,
+     11.0
+    ],
+    "q": [
+     -11.0,
+     0.0,
+     11.0
+    ],
+    "radius": 9.0,
+    "start": 11.0,
+    "end": 17.0,
+    "grab": false
+   },
+   {
+    "bone": "lwingnc",
+    "p": [
+     -18.0,
+     0.0,
+     5.0
+    ],
+    "q": [
+     -18.0,
+     0.0,
+     5.0
+    ],
+    "radius": 9.0,
+    "start": 11.0,
+    "end": 17.0,
+    "grab": false
+   },
+   {
+    "bone": "lwingnc",
+    "p": [
+     -15.0,
+     0.0,
+     -5.0
+    ],
+    "q": [
+     -15.0,
+     0.0,
+     -5.0
+    ],
+    "radius": 9.0,
+    "start": 11.0,
+    "end": 17.0,
+    "grab": false
+   },
+   {
+    "bone": "lwingnc",
+    "p": [
+     -12.0,
+     0.0,
+     8.0
+    ],
+    "q": [
+     -12.0,
+     0.0,
+     8.0
+    ],
+    "radius": 9.0,
+    "start": 17.0,
+    "end": 24.0,
+    "grab": false
+   },
+   {
+    "bone": "lwingnc",
+    "p": [
+     -17.0,
+     0.0,
+     0.0
+    ],
+    "q": [
+     -17.0,
+     0.0,
+     0.0
+    ],
+    "radius": 9.0,
+    "start": 17.0,
+    "end": 24.0,
+    "grab": false
+   },
+   {
+    "bone": "lwingnc",
+    "p": [
+     -12.0,
+     0.0,
+     -10.0
+    ],
+    "q": [
+     -12.0,
+     0.0,
+     -10.0
+    ],
+    "radius": 9.0,
+    "start": 17.0,
+    "end": 24.0,
+    "grab": false
+   }
+  ]
+ },
+ "attackairf": {
+  "supported": true,
+  "reason": "",
+  "hits": [
+   {
+    "bone": "legr",
+    "p": [
+     -1.0,
+     0.0,
+     0.0
+    ],
+    "q": [
+     -1.0,
+     0.0,
+     0.0
+    ],
+    "radius": 3.99,
+    "start": 11.0,
+    "end": 15.0,
+    "grab": false
+   },
+   {
+    "bone": "kneer",
+    "p": [
+     0.0,
+     3.0,
+     0.0
+    ],
+    "q": [
+     0.0,
+     3.0,
+     0.0
+    ],
+    "radius": 4.66,
+    "start": 11.0,
+    "end": 15.0,
+    "grab": false
+   },
+   {
+    "bone": "legr",
+    "p": [
+     -1.0,
+     0.0,
+     0.0
+    ],
+    "q": [
+     -1.0,
+     0.0,
+     0.0
+    ],
+    "radius": 3.99,
+    "start": 15.0,
+    "end": 35.0,
+    "grab": false
+   },
+   {
+    "bone": "kneer",
+    "p": [
+     0.0,
+     3.0,
+     0.0
+    ],
+    "q": [
+     0.0,
+     3.0,
+     0.0
+    ],
+    "radius": 4.66,
+    "start": 15.0,
+    "end": 35.0,
+    "grab": false
+   }
+  ]
+ },
+ "attackairb": {
+  "supported": true,
+  "reason": "",
+  "hits": [
+   {
+    "bone": "yrotn",
+    "p": [
+     0.0,
+     2.0,
+     -13.0
+    ],
+    "q": [
+     0.0,
+     2.0,
+     -13.0
+    ],
+    "radius": 10.0,
+    "start": 22.0,
+    "end": 25.0,
+    "grab": false
+   }
+  ]
+ },
+ "attackairhi": {
+  "supported": true,
+  "reason": "",
+  "hits": [
+   {
+    "bone": "lwingnc",
+    "p": [
+     3.0,
+     -3.0,
+     0.0
+    ],
+    "q": [
+     3.0,
+     -3.0,
+     0.0
+    ],
+    "radius": 8.0,
+    "start": 16.0,
+    "end": 19.0,
+    "grab": false
+   },
+   {
+    "bone": "lwingnc",
+    "p": [
+     -6.0,
+     -1.0,
+     0.0
+    ],
+    "q": [
+     -6.0,
+     -1.0,
+     0.0
+    ],
+    "radius": 8.0,
+    "start": 16.0,
+    "end": 19.0,
+    "grab": false
+   },
+   {
+    "bone": "weaponnrb",
+    "p": [
+     0.0,
+     -6.0,
+     0.0
+    ],
+    "q": [
+     0.0,
+     -6.0,
+     0.0
+    ],
+    "radius": 8.0,
+    "start": 19.0,
+    "end": 24.0,
+    "grab": false
+   },
+   {
+    "bone": "weaponnlc",
+    "p": [
+     0.0,
+     -6.0,
+     0.0
+    ],
+    "q": [
+     0.0,
+     -6.0,
+     0.0
+    ],
+    "radius": 8.0,
+    "start": 19.0,
+    "end": 24.0,
+    "grab": false
+   },
+   {
+    "bone": "weaponnla",
+    "p": [
+     0.0,
+     -6.0,
+     0.0
+    ],
+    "q": [
+     0.0,
+     -6.0,
+     0.0
+    ],
+    "radius": 8.0,
+    "start": 19.0,
+    "end": 24.0,
+    "grab": false
+   }
+  ]
+ },
+ "attackairlw": {
+  "supported": true,
+  "reason": "",
+  "hits": [
+   {
+    "bone": "lwingnc",
+    "p": [
+     8.0,
+     -6.0,
+     0.0
+    ],
+    "q": [
+     8.0,
+     -6.0,
+     0.0
+    ],
+    "radius": 9.5,
+    "start": 9.0,
+    "end": 24.0,
+    "grab": false
+   },
+   {
+    "bone": "lwingnc",
+    "p": [
+     -3.0,
+     -5.0,
+     0.0
+    ],
+    "q": [
+     -3.0,
+     -5.0,
+     0.0
+    ],
+    "radius": 9.5,
+    "start": 9.0,
+    "end": 24.0,
+    "grab": false
+   }
+  ]
+ },
+ "specialhi": {
+  "supported": true,
+  "reason": "",
+  "hits": [
+   {
+    "bone": "throw",
+    "p": [
+     0.0,
+     10.0,
+     7.0
+    ],
+    "q": [
+     0.0,
+     10.0,
+     7.0
+    ],
+    "radius": 10.0,
+    "start": 8.0,
+    "end": 11.0,
+    "grab": false
+   },
+   {
+    "bone": "throw",
+    "p": [
+     0.0,
+     10.0,
+     7.0
+    ],
+    "q": [
+     0.0,
+     10.0,
+     7.0
+    ],
+    "radius": 13.0,
+    "start": 11.0,
+    "end": 19.0,
+    "grab": false
+   }
+  ]
+ },
+ "specialairhi": {
+  "supported": true,
+  "reason": "",
+  "hits": [
+   {
+    "bone": "throw",
+    "p": [
+     0.0,
+     10.0,
+     7.0
+    ],
+    "q": [
+     0.0,
+     10.0,
+     7.0
+    ],
+    "radius": 10.0,
+    "start": 8.0,
+    "end": 11.0,
+    "grab": false
+   },
+   {
+    "bone": "throw",
+    "p": [
+     0.0,
+     10.0,
+     7.0
+    ],
+    "q": [
+     0.0,
+     10.0,
+     7.0
+    ],
+    "radius": 13.0,
+    "start": 11.0,
+    "end": 19.0,
+    "grab": false
+   }
+  ]
+ },
+ "specialairlw": {
+  "supported": true,
+  "reason": "",
+  "hits": [
+   {
+    "bone": "newbone0",
+    "p": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "q": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "radius": 5.0,
+    "start": 16.0,
+    "end": 20.0,
+    "grab": false
+   },
+   {
+    "bone": "newbone1",
+    "p": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "q": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "radius": 6.0,
+    "start": 16.0,
+    "end": 20.0,
+    "grab": false
+   },
+   {
+    "bone": "newbone2",
+    "p": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "q": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "radius": 7.0,
+    "start": 16.0,
+    "end": 20.0,
+    "grab": false
+   },
+   {
+    "bone": "newbone3",
+    "p": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "q": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "radius": 8.0,
+    "start": 16.0,
+    "end": 20.0,
+    "grab": false
+   }
+  ]
+ },
+ "catch": {
+  "supported": true,
+  "reason": "",
+  "hits": [
+   {
+    "bone": "topn",
+    "p": [
+     0.0,
+     14.0,
+     5.0
+    ],
+    "q": [
+     0.0,
+     14.0,
+     5.0
+    ],
+    "radius": 5.0,
+    "start": 6.0,
+    "end": 8.0,
+    "grab": true
+   },
+   {
+    "bone": "topn",
+    "p": [
+     0.0,
+     6.0,
+     5.0
+    ],
+    "q": [
+     0.0,
+     6.0,
+     5.0
+    ],
+    "radius": 5.0,
+    "start": 6.0,
+    "end": 8.0,
+    "grab": true
+   }
+  ]
+ },
+ "catchdash": {
+  "supported": true,
+  "reason": "",
+  "hits": [
+   {
+    "bone": "topn",
+    "p": [
+     0.0,
+     14.0,
+     5.0
+    ],
+    "q": [
+     0.0,
+     14.0,
+     5.0
+    ],
+    "radius": 5.0,
+    "start": 8.0,
+    "end": 10.0,
+    "grab": true
+   },
+   {
+    "bone": "topn",
+    "p": [
+     0.0,
+     6.0,
+     5.0
+    ],
+    "q": [
+     0.0,
+     6.0,
+     5.0
+    ],
+    "radius": 5.0,
+    "start": 8.0,
+    "end": 10.0,
+    "grab": true
+   }
+  ]
+ },
+ "catchturn": {
+  "supported": true,
+  "reason": "",
+  "hits": [
+   {
+    "bone": "topn",
+    "p": [
+     0.0,
+     14.0,
+     -5.0
+    ],
+    "q": [
+     0.0,
+     14.0,
+     -5.0
+    ],
+    "radius": 5.0,
+    "start": 7.0,
+    "end": 9.0,
+    "grab": true
+   },
+   {
+    "bone": "topn",
+    "p": [
+     0.0,
+     6.0,
+     -5.0
+    ],
+    "q": [
+     0.0,
+     6.0,
+     -5.0
+    ],
+    "radius": 5.0,
+    "start": 7.0,
+    "end": 9.0,
+    "grab": true
+   }
+  ]
+ },
+ "catchwait": {
+  "supported": false,
+  "reason": "No fighter hitboxes in this script",
+  "hits": []
+ },
+ "catchattack": {
+  "supported": true,
+  "reason": "",
+  "hits": [
+   {
+    "bone": "throw",
+    "p": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "q": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "radius": 4.1,
+    "start": 6.0,
+    "end": 8.0,
+    "grab": false
+   }
+  ]
+ },
+ "throwf": {
+  "supported": true,
+  "reason": "",
+  "hits": [
+   {
+    "bone": "throw",
+    "p": [
+     0.0,
+     -1.0,
+     2.0
+    ],
+    "q": [
+     0.0,
+     -1.0,
+     2.0
+    ],
+    "radius": 10.0,
+    "start": 9.0,
+    "end": 11.0,
+    "grab": false
+   },
+   {
+    "bone": "throw",
+    "p": [
+     0.0,
+     -1.0,
+     2.0
+    ],
+    "q": [
+     0.0,
+     -1.0,
+     2.0
+    ],
+    "radius": 10.0,
+    "start": 17.0,
+    "end": 20.0,
+    "grab": false
+   }
+  ]
+ },
+ "throwb": {
+  "supported": false,
+  "reason": "Looped or branching move script"
+ },
+ "throwhi": {
+  "supported": true,
+  "reason": "",
+  "hits": [
+   {
+    "bone": "throw",
+    "p": [
+     0.0,
+     -1.0,
+     2.0
+    ],
+    "q": [
+     0.0,
+     -1.0,
+     2.0
+    ],
+    "radius": 10.0,
+    "start": 36.0,
+    "end": 38.0,
+    "grab": false
+   }
+  ]
+ },
+ "throwlw": {
+  "supported": false,
+  "reason": "Looped or branching move script"
+ },
+ "attacks4s": {
+  "supported": true,
+  "reason": "",
+  "hits": [
+   {
+    "bone": "throw",
+    "p": [
+     0.0,
+     -8.0,
+     0.0
+    ],
+    "q": [
+     0.0,
+     -8.0,
+     0.0
+    ],
+    "radius": 7.0,
+    "start": 7.0,
+    "end": 12.0,
+    "grab": false
+   },
+   {
+    "bone": "throw",
+    "p": [
+     0.0,
+     -18.0,
+     0.0
+    ],
+    "q": [
+     0.0,
+     -18.0,
+     0.0
+    ],
+    "radius": 7.0,
+    "start": 7.0,
+    "end": 12.0,
+    "grab": false
+   },
+   {
+    "bone": "throw",
+    "p": [
+     0.0,
+     -28.0,
+     0.0
+    ],
+    "q": [
+     0.0,
+     -28.0,
+     0.0
+    ],
+    "radius": 7.0,
+    "start": 7.0,
+    "end": 12.0,
+    "grab": false
+   }
+  ]
+ },
+ "attackhi4": {
+  "supported": false,
+  "reason": "Conditional game state affects this script"
+ },
+ "attacklw4": {
+  "supported": true,
+  "reason": "",
+  "hits": [
+   {
+    "bone": "rot",
+    "p": [
+     0.0,
+     -1.0,
+     2.0
+    ],
+    "q": [
+     0.0,
+     -1.0,
+     2.0
+    ],
+    "radius": 5.0,
+    "start": 8.0,
+    "end": 12.0,
+    "grab": false
+   }
+  ]
+ },
+ "specialnd": {
+  "supported": true,
+  "reason": "",
+  "hits": [
+   {
+    "bone": "newbone0",
+    "p": [
+     0.0,
+     0.0,
+     5.0
+    ],
+    "q": [
+     0.0,
+     0.0,
+     5.0
+    ],
+    "radius": 6.0,
+    "start": 12.0,
+    "end": 23.0,
+    "grab": false
+   },
+   {
+    "bone": "newbone0",
+    "p": [
+     0.0,
+     0.0,
+     13.0
+    ],
+    "q": [
+     0.0,
+     0.0,
+     13.0
+    ],
+    "radius": 6.0,
+    "start": 12.0,
+    "end": 23.0,
+    "grab": false
+   }
+  ]
+ },
+ "specialndd": {
+  "supported": false,
+  "reason": "Looped or branching move script"
+ },
+ "specialn4d": {
+  "supported": false,
+  "reason": "Looped or branching move script"
+ },
+ "specialn4dd": {
+  "supported": false,
+  "reason": "Looped or branching move script"
+ },
+ "specialn6d": {
+  "supported": true,
+  "reason": "",
+  "hits": [
+   {
+    "bone": "throw",
+    "p": [
+     0.0,
+     0.0,
+     5.0
+    ],
+    "q": [
+     0.0,
+     0.0,
+     5.0
+    ],
+    "radius": 10.0,
+    "start": 10.0,
+    "end": 16.0,
+    "grab": false
+   }
+  ]
+ },
+ "specialn6dd": {
+  "supported": false,
+  "reason": "Looped or branching move script"
+ },
+ "specialn2d": {
+  "supported": true,
+  "reason": "",
+  "hits": [
+   {
+    "bone": "throw",
+    "p": [
+     0.0,
+     0.0,
+     5.0
+    ],
+    "q": [
+     0.0,
+     0.0,
+     5.0
+    ],
+    "radius": 10.0,
+    "start": 9.0,
+    "end": 15.0,
+    "grab": false
+   }
+  ]
+ },
+ "specialn2dd": {
+  "supported": false,
+  "reason": "Looped or branching move script"
+ },
+ "specialairnd": {
+  "supported": true,
+  "reason": "",
+  "hits": [
+   {
+    "bone": "throw",
+    "p": [
+     0.0,
+     0.0,
+     5.0
+    ],
+    "q": [
+     0.0,
+     0.0,
+     5.0
+    ],
+    "radius": 9.0,
+    "start": 6.0,
+    "end": 12.0,
+    "grab": false
+   },
+   {
+    "bone": "throw",
+    "p": [
+     0.0,
+     0.0,
+     13.0
+    ],
+    "q": [
+     0.0,
+     0.0,
+     13.0
+    ],
+    "radius": 9.0,
+    "start": 6.0,
+    "end": 12.0,
+    "grab": false
+   }
+  ]
+ },
+ "specialairndd": {
+  "supported": false,
+  "reason": "Looped or branching move script"
+ },
+ "specialairnud": {
+  "supported": true,
+  "reason": "",
+  "hits": [
+   {
+    "bone": "throw",
+    "p": [
+     0.0,
+     0.0,
+     5.0
+    ],
+    "q": [
+     0.0,
+     0.0,
+     5.0
+    ],
+    "radius": 9.0,
+    "start": 6.0,
+    "end": 12.0,
+    "grab": false
+   },
+   {
+    "bone": "throw",
+    "p": [
+     0.0,
+     0.0,
+     13.0
+    ],
+    "q": [
+     0.0,
+     0.0,
+     13.0
+    ],
+    "radius": 9.0,
+    "start": 6.0,
+    "end": 12.0,
+    "grab": false
+   }
+  ]
+ },
+ "specialairnudd": {
+  "supported": false,
+  "reason": "Looped or branching move script"
+ },
+ "specialairnld": {
+  "supported": true,
+  "reason": "",
+  "hits": [
+   {
+    "bone": "throw",
+    "p": [
+     0.0,
+     0.0,
+     5.0
+    ],
+    "q": [
+     0.0,
+     0.0,
+     5.0
+    ],
+    "radius": 9.0,
+    "start": 7.0,
+    "end": 13.0,
+    "grab": false
+   },
+   {
+    "bone": "throw",
+    "p": [
+     0.0,
+     0.0,
+     13.0
+    ],
+    "q": [
+     0.0,
+     0.0,
+     13.0
+    ],
+    "radius": 9.0,
+    "start": 7.0,
+    "end": 13.0,
+    "grab": false
+   }
+  ]
+ },
+ "specialairnldd": {
+  "supported": false,
+  "reason": "Looped or branching move script"
+ }
+}

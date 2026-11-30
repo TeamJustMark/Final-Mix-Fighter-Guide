@@ -1,0 +1,75 @@
+{
+ "name": "X",
+ "series": "Mega Man X",
+ "base": "Mega Man",
+ "summary": "X fights like Mega Man with a buster for his normal attack, but adds Hadoken, Nova Strike and Shoryuken specials, four switchable special weapons with limited uses, and armour he can equip once he has taken enough damage.",
+ "moves": {
+  "Jab": {
+   "alt": "X-Buster",
+   "desc": "Shoots up to 3 small blasts, like Mega Man's Mega Buster. The shots change damage, hit properties and effects with the selected special weapon. Standing still, press forward on the D-pad with attack to fire it."
+  },
+  "Neutral Special": {
+   "alt": "Hadoken",
+   "desc": "A powerful close-range blast. With armour equipped it becomes a long-range projectile. A selected special weapon replaces it (Fire Wave, Electric Spark, Storm Tornado or Frost Tower)."
+  },
+  "Forward Special": {
+   "alt": "Nova Strike",
+   "desc": "A flying tackle with super armour against weaker attacks. With Ultimate Armor it is much stronger and X is invincible during it."
+  },
+  "Down Special": {
+   "alt": "Special Weapons / Triad Thunder",
+   "desc": "On the ground, press or hold to cycle X's special weapons. In the air X free-falls, releases a burst of energy on landing and leaves two electric sparks on the ground."
+  },
+  "Up Taunt": {
+   "alt": "Armor Equip",
+   "desc": "Equips First Armor when X's damage is between 50% and 100%, or Ultimate Armor above 100%."
+  },
+  "Final Smash": {
+   "alt": "Giga Attack (Falcon Armor)",
+   "desc": "X equips Ultimate Armor and uses the Falcon Armor's Giga Attack: Spear Charge Shots shoot up and down across the screen. Using it lets X have Ultimate Armor early."
+  }
+ },
+ "tech": [
+  {
+   "title": "Special Weapons",
+   "points": [
+    "Press or hold down special on the ground to cycle weapons; each replaces the neutral special.",
+    "Default is Hadoken. Fire Wave (red): Flame Mammoth's stream of flames from the buster.",
+    "Electric Spark (yellow): Spark Mandrill's spark column, fired horizontally in front of X.",
+    "Storm Tornado (purple): Storm Eagle's whirlwind, which surrounds X and reflects projectiles.",
+    "Frost Tower (light blue): Frost Walrus' ice blocks, which drop below X and freeze enemies.",
+    "Each special weapon can be used 4 times per stock.",
+    "The X-Buster's shots also change with the selected weapon."
+   ]
+  },
+  {
+   "title": "First Armor (up taunt at 50-100%)",
+   "points": [
+    "Hadoken becomes a long-range projectile.",
+    "A fully charged Charge Shot goes through multiple enemies.",
+    "X can air dash: press left or right on the D-pad in the air."
+   ]
+  },
+  {
+   "title": "Ultimate Armor (up taunt above 100%, or after the Final Smash)",
+   "points": [
+    "Hadoken becomes a long-range projectile and the Charge Shot goes through multiple enemies.",
+    "Nova Strike becomes much stronger and X is invulnerable during it.",
+    "X can air dash with left or right on the D-pad."
+   ]
+  },
+  {
+   "title": "Armour shows on the model",
+   "points": [
+    "In Final Mix the equipped armour shows on X's model in battle.",
+    "His HUD portrait did not switch to the armour when this was reviewed (cosmetic)."
+   ]
+  }
+ ],
+ "finalMixChanges": [
+  "Final Mix applies its standard added-fighter adjustments to this slot: jab damage x1.5 and able to act 4 frames sooner; tilts about 11-12% more damage and 1-2 frames less endlag; dash attack knockback growth x1.25 with base knockback -33; aerials end 2-6 frames sooner; down air knockback growth x0.71; throws end 2-3 frames sooner; aerial landing lag 1-2 frames lower.",
+  "The 11-11 balance pass left X unbuffed on request: he won 9% of CPU matches against Mega Man's 56%, and no move was out of range.",
+  "An up special that could hang in the air without ending was fixed on 10-29 (the cause was Final Mix's motion patcher serving Mega Man's motion list to X's slots).",
+  "The colour shown on the character select screen now matches the colour picked (X's slots start at c95)."
+ ]
+}

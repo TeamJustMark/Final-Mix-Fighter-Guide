@@ -1,0 +1,153 @@
+{
+ "name": "Phoenix Wright",
+ "series": "Ace Attorney",
+ "base": "Captain Falcon",
+ "summary": "Phoenix searches for evidence with his down special. Holding three pieces of good evidence lets his neutral special become an Objection! that starts Turnabout Mode, where his attacks get faster and stronger and several moves change. Outside Turnabout his hits are light, so the game is about building the case and then cashing it in.",
+ "moves": {
+  "Jab": {
+   "desc": "Two hits: 3% then 6% (script values). In Turnabout the second hit is electric, damage is x1.2 and the move can be cancelled late."
+  },
+  "Forward Tilt": {
+   "desc": "Throws two sheets of paperwork, on frames 10 and 22; each sheet does 4%. There is also a low-angled version. Cancelling the move before frame 14 removes the paper."
+  },
+  "Up Tilt": {
+   "desc": "A 1% pull-in hit, then a 5% hit. In Turnabout it becomes a different move: 1%, then 9% and a 12% aura hit that send upward."
+  },
+  "Down Tilt": {
+   "desc": "A quick 4% low hit on frame 6. In Turnabout it becomes a different move with 9% and 12% aura hits."
+  },
+  "Dash Attack": {
+   "desc": "Two hits: 3% that pops the opponent up, then 6%. Outside Turnabout the script also throws an item out from his foot. Faster in Turnabout, with x1.2 damage."
+  },
+  "Forward Smash": {
+   "desc": "A long string of small dragging hits (2% each; 1% each but far more often in Turnabout) followed by an 8% launcher. In Turnabout it is faster and does x1.4 damage."
+  },
+  "Up Smash": {
+   "desc": "Tosses paperwork overhead: a 2% pull-in hit, then 10% straight up. In Turnabout the papers float up and the move becomes a longer multi-hit ending in an 11% launcher."
+  },
+  "Down Smash": {
+   "desc": "A desk drops from above and slams down; Phoenix hits both sides for 12%, sending straight up. In Turnabout it is faster, does x1.1 damage and the desk gets its own 3% downward hit."
+  },
+  "Neutral Air": {
+   "desc": "A multi-hit spin of 0.7% hits from frame 10, ending in an 8% hit on frame 32. In Turnabout it is faster, hits more often and does x1.1 damage."
+  },
+  "Forward Air": {
+   "desc": "A 3% swing that pops the opponent up; hitting a fighter gives Phoenix a small hop. Press attack again for a second 6% swing, which in Turnabout sends downward instead."
+  },
+  "Back Air": {
+   "desc": "An 8% hit on frame 10. In Turnabout it becomes a different move: 10%, then a 14% aura hit that sends down and away."
+  },
+  "Up Air": {
+   "desc": "A 10% hit above him on frame 15 that sends upward. Electric in Turnabout, faster and with x1.2 damage."
+  },
+  "Down Air": {
+   "desc": "An 8% spike for the first two frames, then a 7% hit. In Turnabout it becomes a different move (9%, then a 12% spike) and the opponent cannot tech afterwards."
+  },
+  "Neutral Special": {
+   "alt": "Hold it! / Objection!",
+   "desc": "Shouts a giant speech bubble. With fewer than three pieces of good evidence it is Hold it! (10%). With three it is Objection! (14%), which is slower, is meant to reflect projectiles, and starts Turnabout Mode when it lands."
+  },
+  "Forward Special": {
+   "alt": "Discard Evidence / Present Evidence",
+   "desc": "Outside Turnabout he throws away a piece of evidence, bad evidence first; the thrown piece does 6.5%. In Turnabout he presents evidence to fire its projectile: hold up for the first slot, down for the third, neutral for the second."
+  },
+  "Up Special": {
+   "alt": "Order in the Court!",
+   "desc": "The judge's gavel sends Phoenix upward; the hits do 8%, 10% (a spike) and 8%. It removes bad evidence at a cost of 4% to Phoenix per piece. Outside Turnabout he lands knocked down; in Turnabout it goes higher and he lands normally."
+  },
+  "Down Special": {
+   "alt": "Investigate / Cross-Examine",
+   "desc": "On the ground he looks around and picks up a random piece of evidence into the first empty slot; with all three slots full it does the side special instead. In Turnabout it is a counter that hits back for 1.25x the damage absorbed (minimum 15%, maximum 60%)."
+  },
+  "Grab": {
+   "desc": "Grabs with a speech bubble rather than his hands. Faster in Turnabout."
+  },
+  "Pummel": {
+   "desc": "0.9% per hit; faster and x1.2 in Turnabout."
+  },
+  "Forward Throw": {
+   "desc": "A missile summoned by Maya flies across and hits for 5%; the throw itself does 7%. In Turnabout the throw is a weaker 4% but Phoenix can act early afterwards."
+  },
+  "Back Throw": {
+   "desc": "The same missile throw, sending backward: 5% from the missile and 7% from the throw (4% in Turnabout, with an early cancel)."
+  },
+  "Up Throw": {
+   "desc": "Maya appears to help: a 1% hit, then a 10% throw straight up (5% in Turnabout, with an early cancel)."
+  },
+  "Down Throw": {
+   "desc": "A 2% hit, then a 6% throw that puts the opponent on the ground (2% in Turnabout, with an early cancel)."
+  },
+  "Up Taunt": {
+   "desc": "Has an alternate animation that replaces it after the taunt has been used more than 16 times."
+  },
+  "Down Taunt": {
+   "desc": "Maya comes out beside him. It cannot be started while Maya is already on the field."
+  },
+  "Final Smash": {
+   "alt": "Ace Attorney",
+   "desc": "A 9% opening swing takes the opponent to a courtroom scene, where Phoenix uses his collected evidence to prove their guilt, then launches them for 10%. If Phoenix is in Turnabout and the victim is at 100% or more, they are KO'd outright. Turnabout and all evidence end with it."
+  }
+ },
+ "tech": [
+  {
+   "title": "Evidence",
+   "points": [
+    "Phoenix has three evidence slots, filled by down special on the ground.",
+    "The game text says there are 6 good and 6 bad pieces; the code has seven good kinds (phone, document, vase, knife, photo, watch, Maya plush) and six bad kinds (samurai, glasses, tree, bottle, Servbot, plunger).",
+    "Each search gives good evidence about 80% of the time, and always gives good evidence once two bad pieces are held. He never picks up a kind he already holds.",
+    "Bad evidence is cleared with side special (thrown first) or with up special (4% to Phoenix per piece).",
+    "Three pieces of good evidence are needed for Objection! and Turnabout Mode."
+   ]
+  },
+  {
+   "title": "Turnabout Mode",
+   "points": [
+    "Starts when Objection! lands on a fighter (or on certain projectiles) while Phoenix holds three pieces of good evidence.",
+    "Lasts 1920 frames (32 seconds); the game tip says about 30 seconds. Each KO scored during it adds 5 seconds.",
+    "Ends when the timer runs out, when Phoenix is KO'd, or after his Final Smash; all evidence is cleared when it ends.",
+    "Most attacks run faster (animation speed x0.7 to x0.9) and do more damage (x1.1 to x1.4), and many can be cancelled before they finish.",
+    "Up tilt, down tilt, back air and down air are replaced by stronger aura versions. Down special becomes a counter and side special fires evidence projectiles.",
+    "A smash attack started in Turnabout keeps its Turnabout version even if the timer runs out during it.",
+    "In Home-Run Contest he starts with three pieces of evidence and Turnabout already active."
+   ]
+  },
+  {
+   "title": "Evidence projectiles (Turnabout side special)",
+   "points": [
+    "Cell phone: three homing projectiles (3% each in the script).",
+    "Photograph: three quick projectiles in a line (3% each).",
+    "Watch: a single projectile straight forward (9%).",
+    "Knife: three projectiles that fan out (4% each).",
+    "Flower vase: a projectile that travels in an arc (9%).",
+    "Autopsy report: a projectile that hovers in place, then explodes (10% at the centre, 7% at the edge).",
+    "Maya plush: a slow projectile of small hits that explodes after a couple of seconds (9%).",
+    "Choosing the slot with the buttons rather than the stick gives the shot x1.25 damage."
+   ]
+  },
+  {
+   "title": "Maya assists",
+   "points": [
+    "Phoenix can call his assistant Maya onto the field for an attack; what she does depends on the input.",
+    "One input has her raise a reflector in front of Phoenix (when attack is held); the other has her attack for 10%.",
+    "In Turnabout her attack becomes a multi-hit version, and a further input has her fire up to three shots of 9% each, continued with a button press.",
+    "Only one Maya can be out at a time; the assists and the down taunt are locked while she is on the field."
+   ]
+  },
+  {
+   "title": "Forward air follow-up",
+   "points": [
+    "After the first forward air swing there is a window (frames 18 to 38; from frame 14 in Turnabout) where pressing attack starts a second swing.",
+    "Hitting a fighter with the first swing cancels Phoenix's fall and gives him a small hop."
+   ]
+  }
+ ],
+ "finalMixChanges": [
+  "Final Mix raises his damage through its balance table: jab x1.4, forward tilt x1.6 (angled x1.11), up tilt x1.3, down tilt x1.2, dash attack x1.3, forward air x1.8, forward smash x1.5, up smash x1.3, down smash x1.2. Smashes and forward air also get more knockback, and down air gets less (x0.71). The damage figures in the move notes are the script values before these multipliers.",
+  "Several moves end a few frames sooner and aerial landing lag is 1 to 2 frames shorter.",
+  "Up special rises less: x0.75 at first, then x0.65 outside Turnabout from 15 November (Turnabout stays at x0.75).",
+  "The second sheet of forward tilt no longer spikes: its angle changed from 300 to 361. The first sheet still sends downward.",
+  "Turnabout has its own copy of the balance table, so each mode can be tuned separately. The numbers are currently the same in both.",
+  "His up special keeps its own fall: knocked down on landing normally, a normal landing in Turnabout.",
+  "His Final Smash was checked on 18 November and plays through to the KO."
+ ]
+}

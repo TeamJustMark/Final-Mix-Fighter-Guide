@@ -1,0 +1,44 @@
+{
+ "name": "Bandana Dee",
+ "series": "Kirby series",
+ "base": "Sephiroth",
+ "summary": "King Dedede's spear-carrying Waddle Dee. His specials throw spears, fire a chargeable wave beam, fly upwards on a spinning spear and dash with a parasol.",
+ "moves": {
+  "Forward Air": {
+   "desc": "He throws the spear instead of swinging it, so it is spaced like a projectile."
+  },
+  "Neutral Special": {
+   "alt": "Waddle Triple Throw",
+   "desc": "He throws up to three spears the way he is facing. The longer the charge, the more spears."
+  },
+  "Forward Special": {
+   "alt": "Wave Beam",
+   "desc": "He shoots an electric wave beam. At full charge the beam explodes on impact or just before it vanishes."
+  },
+  "Up Special": {
+   "alt": "Waddle Copter",
+   "desc": "He spins his spear over his head and flies upwards."
+  },
+  "Down Special": {
+   "alt": "Parasol Twirl",
+   "desc": "He dashes with his parasol, damaging anyone in his path."
+  },
+  "Final Smash": {
+   "alt": "Megaton Punch",
+   "desc": "He jumps into the air, then dives at the stage and slams the ground with a Megaton Punch. The shock damages opponents around him."
+  }
+ },
+ "tech": [
+  {
+   "title": "Forward air wall animations",
+   "points": [
+    "He has forward air animations named for a wall, a wall ending and a wall jump. No written source explains them."
+   ]
+  }
+ ],
+ "finalMixChanges": [
+  "Up special is trimmed: rise x0.7 and capped at 85 frames (its rise measured about 122 before).",
+  "His normals, aerials and throws get Final Mix's standard \"zoner\" adjustment set for added fighters.",
+  "His Final Smash and victory cameras were fixed to use his own camera files."
+ ]
+}

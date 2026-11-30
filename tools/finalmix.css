@@ -1,0 +1,143 @@
+
+/* ================= Final Mix edition =================
+   The guide's own minimal risograph layout, reprinted on Final Mix's grey stock in its four inks:
+   red, yellow, green and blue over charcoal. Layout, type and spacing are the original's. */
+:root{
+  --cream:#d3d1dc; --cream-deep:#c5c3d0;
+  --berry:#33323a; --berry-dark:#2a2a2d; --ink:#2a2a2d;
+  --yellow:#eeb21f; --orange:#d0362f; --slate:#2d5bb0; --navy:#33323a;
+  --p1:#d0362f; --p2:#2d5bb0; --p3:#eeb21f; --p4:#2c9a45;
+  --red:#d0362f; --blue:#2d5bb0; --green:#2c9a45; --grey:#5d5b68;
+  /* lighter pulls of the inks, for lettering printed on charcoal */
+  --t1:#f6a59f; --t2:#a9c3f3; --t3:#f6cd5e; --t4:#8fdca2;
+}
+body::after{opacity:.2;}
+
+/* headline ink: red, with the yellow offset and a blue ghost */
+h1{color:var(--red);text-shadow:5px 3px 0 var(--yellow), -2px -2px 0 rgba(45,91,176,.4);}
+.sub,.release-version,#fighter-count,.hint{color:var(--grey);opacity:1;}
+.crumb.here{background:var(--red);}
+.crumb-sep{color:var(--berry);}
+.ready .bar-b{background:var(--red);}
+.ready .rtext{color:#f3f1ea;text-shadow:3px 2px 0 var(--berry-dark), 5px 4px 0 rgba(238,178,31,.75);}
+.fm-brand{margin-left:auto;font-style:italic;font-weight:900;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--grey);}
+
+/* lettering on charcoal */
+.tag.c0 .pnum{color:var(--t1);} .tag.c1 .pnum{color:var(--t2);} .tag.c2 .pnum{color:var(--t3);} .tag.c3 .pnum{color:var(--t4);}
+.mode.m0 .mtitle{color:var(--t1);} .mode.m1 .mtitle{color:var(--t3);} .mode.m2 .mtitle{color:var(--t4);}
+.tile.selected{background:#e4e3eb;}
+.tile.accent{border-color:#9c231e;}
+.tile.accent .tname{color:#f3f1ea;}
+.note{color:#f3f1ea;}
+#fighter-search{background:#eceaf1;}
+.move-badge.fm-source{background:var(--red);color:#f3f1ea;}
+.move-badge.ultimate-source{background:var(--navy);}
+.hdr,.move-badge.hdr-source{color:var(--ink);}
+.anim-track span{background:var(--red);}
+.anim-buttons #anim-play{background:var(--red);border-color:var(--red);color:#f3f1ea;}
+.anim-scrub input,.anim-options input{accent-color:var(--red);}
+.ddesc a,.vtext a,.release-overview a,.move-animation a{color:var(--blue);}
+
+/* ---- roster: each portrait printed in one ink; the full-colour plate fades in on hover ---- */
+.fighter .pwrap{position:relative;display:block;width:100%;aspect-ratio:454/300;overflow:hidden;}
+.fighter .pwrap img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;aspect-ratio:auto;transition:opacity .32s ease;}
+.fighter .pwrap img.full{opacity:0;}
+.fighter:hover .pwrap img.full,.fighter:focus-visible .pwrap img.full,.fighter:active .pwrap img.full{opacity:1;}
+.fighter:hover .pwrap img.riso,.fighter:focus-visible .pwrap img.riso{opacity:0;}
+.riso{filter:url(#duo-ink) drop-shadow(4px 3px 0 rgba(238,178,31,.85));}
+.btnimg.riso{filter:url(#duo-ink);}
+.fighter.ink0 img.riso{filter:url(#duo-red) drop-shadow(4px 3px 0 rgba(238,178,31,.8));}
+.fighter.ink1 img.riso{filter:url(#duo-blue) drop-shadow(4px 3px 0 rgba(238,178,31,.8));}
+.fighter.ink2 img.riso{filter:url(#duo-yellow) drop-shadow(4px 3px 0 rgba(208,54,47,.5));}
+.fighter.ink3 img.riso{filter:url(#duo-green) drop-shadow(4px 3px 0 rgba(238,178,31,.8));}
+.fighter{transition:transform .16s ease, box-shadow .2s ease, border-color .2s ease;}
+.fighter.ink0:hover{border-color:var(--red);box-shadow:6px 6px 0 rgba(208,54,47,.6), -3px -3px 0 rgba(238,178,31,.5);}
+.fighter.ink1:hover{border-color:var(--blue);box-shadow:6px 6px 0 rgba(45,91,176,.6), -3px -3px 0 rgba(238,178,31,.5);}
+.fighter.ink2:hover{border-color:var(--yellow);box-shadow:6px 6px 0 rgba(238,178,31,.8), -3px -3px 0 rgba(208,54,47,.4);}
+.fighter.ink3:hover{border-color:var(--green);box-shadow:6px 6px 0 rgba(44,154,69,.6), -3px -3px 0 rgba(238,178,31,.5);}
+.fm-new{
+  position:absolute;top:6px;left:0;z-index:2;
+  background:var(--red);color:#f3f1ea;
+  font-style:italic;font-weight:900;font-size:10.5px;letter-spacing:.12em;
+  padding:2px 9px 2px 7px;box-shadow:2px 2px 0 rgba(238,178,31,.85);
+}
+
+/* new content fades in when a page or section changes */
+@keyframes fmfade{from{opacity:0;transform:translateY(6px);}to{opacity:1;transform:none;}}
+#page > *{animation:fmfade .28s ease both;}
+#stagearea > *,#advstage > *,#techstage > *,#fmstage > *{animation:fmfade .22s ease both;}
+.tile,.tag,.mode,.crumb,.fm-chip,.fm-entry,.fm-challenger{transition:transform .14s ease, box-shadow .18s ease, border-color .18s ease, background-color .18s ease;}
+
+/* roster filter */
+.fm-filter{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px;max-width:520px;}
+.fm-chip{appearance:none;cursor:pointer;font:inherit;font-style:italic;font-weight:900;font-size:12px;letter-spacing:.08em;text-transform:uppercase;
+  min-height:40px;padding:6px 14px;border:3px solid var(--berry);background:transparent;color:var(--berry);}
+.fm-chip[aria-pressed="true"]{background:var(--navy);color:#efe9f2;box-shadow:3px 3px 0 rgba(238,178,31,.75);}
+.fm-chip:focus-visible{outline:3px dashed var(--berry);outline-offset:3px;}
+
+/* entry to the Final Mix pages: one quiet bar with the four inks */
+.fm-entry{appearance:none;border:none;cursor:pointer;font:inherit;text-align:left;width:100%;max-width:520px;margin-top:20px;
+  display:flex;align-items:stretch;background:var(--navy);box-shadow:4px 4px 0 rgba(238,178,31,.75);}
+.fm-entry:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 rgba(238,178,31,.85);}
+.fm-entry:focus-visible{outline:3px dashed var(--berry);outline-offset:4px;}
+.fm-entry .fe-body{flex:1;padding:11px 16px 12px;min-width:0;}
+.fm-entry .fe-title{display:block;font-style:italic;font-weight:900;font-size:16px;letter-spacing:.06em;text-transform:uppercase;color:#efe9f2;}
+.fm-entry .fe-desc{display:block;margin-top:3px;font-weight:700;font-size:12.5px;line-height:1.5;color:#d8d3e4;}
+.fm-entry .fe-panels{flex:none;display:flex;width:40px;}
+.fm-entry .fe-panels i{flex:1;}
+.fm-entry .fe-panels i:nth-child(1){background:var(--red);} .fm-entry .fe-panels i:nth-child(2){background:var(--yellow);}
+.fm-entry .fe-panels i:nth-child(3){background:var(--green);} .fm-entry .fe-panels i:nth-child(4){background:var(--blue);}
+
+/* fighter card on each training page */
+.fm-card{margin-top:22px;border:3px solid var(--berry);border-left-width:10px;background:var(--cream-deep);
+  padding:12px 18px 14px;max-width:860px;box-shadow:4px 4px 0 rgba(238,178,31,.8);}
+.fm-card.new{border-left-color:var(--red);}
+.fm-card .fc-tag{display:inline-block;background:var(--navy);color:#efe9f2;font-style:italic;font-weight:900;font-size:11.5px;letter-spacing:.1em;padding:4px 12px;margin-right:10px;box-shadow:2px 2px 0 rgba(238,178,31,.8);}
+.fm-card.new .fc-tag{background:var(--red);}
+.fm-card .fc-title{font-style:italic;font-weight:900;font-size:15px;color:var(--berry-dark);}
+.fm-card p{margin-top:8px;font-weight:700;font-size:14.5px;line-height:1.6;color:var(--berry-dark);max-width:70ch;}
+.fm-card .fc-meta{font-size:12.5px;color:var(--grey);}
+.fm-measured{font-size:11px;line-height:1.6;color:var(--grey);}
+
+/* Final Mix pages */
+.fm-roster{margin-top:22px;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:16px;}
+.fm-challenger{appearance:none;cursor:pointer;font:inherit;text-align:left;display:flex;gap:14px;align-items:flex-start;padding:12px;
+  background:var(--cream-deep);border:3px solid var(--berry);box-shadow:4px 4px 0 rgba(238,178,31,.8), -2px -2px 0 rgba(45,91,176,.3);}
+.fm-challenger:hover{transform:translate(-2px,-2px);}
+.fm-challenger:focus-visible{outline:3px dashed var(--berry);outline-offset:4px;}
+.fm-challenger .pwrap{position:relative;flex:none;width:84px;height:84px;border:2px solid var(--berry);overflow:hidden;}
+.fm-challenger .pwrap img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .32s ease;}
+.fm-challenger .pwrap img.full{opacity:0;}
+.fm-challenger:hover .pwrap img.full,.fm-challenger:focus-visible .pwrap img.full{opacity:1;}
+.fm-challenger.ink0 img.riso{filter:url(#duo-red);} .fm-challenger.ink1 img.riso{filter:url(#duo-blue);}
+.fm-challenger.ink2 img.riso{filter:url(#duo-yellow);} .fm-challenger.ink3 img.riso{filter:url(#duo-green);}
+.fm-challenger .cn{display:block;font-style:italic;font-weight:900;font-size:17px;color:var(--berry-dark);text-transform:uppercase;letter-spacing:.03em;}
+.fm-challenger .cs{display:block;font-weight:900;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--grey);margin-top:2px;}
+.fm-challenger .cx{display:block;font-weight:700;font-size:13px;line-height:1.5;color:var(--berry-dark);margin-top:6px;}
+.fm-src{margin-top:26px;font-size:12px;line-height:1.6;color:var(--grey);max-width:75ch;}
+
+/* footer */
+.fm-foot{width:calc(100% - var(--page-gutter) * 2);max-width:var(--content-width);margin:clamp(40px,7vw,72px) auto 0;border-top:3px solid var(--berry);}
+.fm-foot p{margin-top:12px;font-size:12px;line-height:1.7;color:var(--grey);max-width:86ch;}
+.fm-foot b{color:var(--berry-dark);}
+
+@media (max-width:700px){.fm-challenger .pwrap{width:64px;height:64px;}.fm-brand{display:none;}}
+@media (prefers-reduced-motion: reduce){
+  #page > *,#stagearea > *,#advstage > *,#techstage > *,#fmstage > *{animation:none;}
+  .fighter .pwrap img,.fm-challenger .pwrap img,.fm-chip,.fm-entry,.fm-challenger{transition:none;}
+}
+@media (hover:none){.fm-entry:hover,.fm-challenger:hover{transform:none;}}
+
+/* move-group symbols */
+.tile .gicon{width:56%;filter:none;}
+.tile .gicon img{width:100%;height:auto;display:block;}
+.tile.accent .gicon{filter:drop-shadow(3px 2px 0 rgba(42,42,45,.55));}
+.tile.accent .gicon img{filter:brightness(0) invert(.95);}
+.tile.accent.selected{background:var(--orange);}
+@media (max-width:600px){.tile .gicon,.tile.accent .gicon{flex:0 0 34px;width:34px;}}
+
+/* select-screen art is wide: a few more columns' worth of width per card, and a shorter name plate */
+.roster{grid-template-columns:repeat(auto-fill,minmax(min(100%,clamp(118px,26vw,150px)),1fr));}
+.fighter .fname{min-height:36px;}
+.fm-challenger .pwrap{width:112px;height:74px;}
+@media (max-width:700px){.fm-challenger .pwrap{width:88px;height:58px;}}

@@ -1,0 +1,44 @@
+{
+ "name": "Blood Falcon",
+ "series": "F-Zero",
+ "base": "Captain Falcon",
+ "summary": "Captain Falcon's echo fighter: significantly faster and more slippery than Captain Falcon but lighter, built as an all-out offensive character.",
+ "moves": {
+  "Neutral Special": {
+   "alt": "Blood-up Falcon Punch",
+   "desc": "He charges a punch that is stored for later. The charge is not stored if it is cancelled."
+  },
+  "Forward Special": {
+   "alt": "Raptor Rip",
+   "desc": "He charges forward and hits with a strong uppercut. It is powerful but a little slow."
+  },
+  "Up Special": {
+   "alt": "Bloody Abyss",
+   "desc": "He jumps up to grab an opponent, then blows up to dunk them downward."
+  },
+  "Down Special": {
+   "alt": "Hop-off Falcon Kick",
+   "desc": "A flaming kick forward that hops upward off opponents it hits. In the air it travels at a sharp angle."
+  },
+  "Final Smash": {
+   "alt": "Blood Hawk",
+   "desc": "The Blood Hawk speeds in front of him and slams into opponents, launching them to a race track where he runs them over."
+  }
+ },
+ "tech": [
+  {
+   "title": "Which moves have new animations",
+   "points": [
+    "He has his own animations for forward tilt (all three angles), up tilt, forward smash (all three angles), up smash, neutral air, forward air, back air, the four specials, forward throw, down throw and the three taunts.",
+    "Jab, down tilt, dash attack, down smash, up air, down air, grab, pummel, back throw and up throw use Captain Falcon's animations."
+   ]
+  }
+ ],
+ "finalMixChanges": [
+  "Final Mix's own boost to up tilt was cut back to keep it inside HDR's range: the damage multiplier went from 1.2 to 1.08 and the added base knockback from 12 to 4.",
+  "Down tilt launches less and can be cancelled earlier; forward air hits a little harder; neutral air can be cancelled earlier for strings.",
+  "His other normals, aerials and throws get Final Mix's standard \"heavy rush\" adjustment set for added fighters.",
+  "He was left unbuffed despite a low CPU win rate (26% against Captain Falcon's 50% in the same test); the balance pass only trims.",
+  "His Final Smash and victory cameras were fixed to use his own camera files."
+ ]
+}

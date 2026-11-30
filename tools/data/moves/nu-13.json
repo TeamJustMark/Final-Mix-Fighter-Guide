@@ -1,0 +1,151 @@
+{
+ "name": "Nu-13",
+ "series": "BlazBlue",
+ "base": "Snake",
+ "summary": "Nu-13 is built on Snake's slot with her own fighter kind. She fights with summoned swords: most normals are multi-hit sword-wing swings, and her neutral special, Sword Summoner, places swords near the opponent and chains into follow-ups. Lambda-11 colours share the same moveset with their own name, voice and blade colours.",
+ "moves": {
+  "Jab": {
+   "desc": "Three hits dealing 3%, 3% and 6%."
+  },
+  "Forward Tilt": {
+   "desc": "A sword-wing swing in front of her. Its hitbox deals 2% at a low forward angle."
+  },
+  "Up Tilt": {
+   "desc": "A sword-wing swing overhead, then in front. Each hitbox deals 2% and sends upward."
+  },
+  "Down Tilt": {
+   "desc": "A low sword-wing swing with two hitboxes ahead of her, 2% each."
+  },
+  "Dash Attack": {
+   "alt": "Zwei Blade",
+   "desc": "A running slash that lunges forward and deals 12%."
+  },
+  "Forward Smash": {
+   "alt": "Calamity Sword",
+   "desc": "A large sword drops out of a summoning circle in front of her. It deals 21% and sends straight down; a charge raises the damage."
+  },
+  "Up Smash": {
+   "alt": "Luminous Slave",
+   "desc": "A 4% launching hit at her body and a floor burst, then a sword rises above her for 12%. The rising sword does not hit if the first hits already connected."
+  },
+  "Down Smash": {
+   "alt": "Gravity Seed",
+   "desc": "A 5% downward strike, then a field on the floor that pulls opponents towards it for 230 ticks without dealing damage. The pull also moves shielding opponents."
+  },
+  "Neutral Air": {
+   "desc": "Two sets of sword-wing hits around her, 2% per hitbox."
+  },
+  "Forward Air": {
+   "alt": "Flash Kick",
+   "desc": "A kick with her right leg held level. It deals 13% early and 9% late."
+  },
+  "Back Air": {
+   "alt": "Crush Trigger",
+   "desc": "A single slow hit behind her for 16%. It always sends the opponent away behind her."
+  },
+  "Up Air": {
+   "desc": "Sword-wing hits above her, 2% per hitbox, sending upward."
+  },
+  "Down Air": {
+   "desc": "Sword-wing hits below her, 1% per hitbox."
+  },
+  "Neutral Special": {
+   "alt": "Sword Summoner",
+   "desc": "Summons a sword near the opponent for 2%, then a follow-up of up to four swords at 2% each comes out by itself, on hit or after a miss. On contact, holding Special with forward, back or down picks a different follow-up, and the air version has up and down follow-ups."
+  },
+  "Forward Special": {
+   "alt": "Act Pulsar",
+   "desc": "A tap teleports her forward about 50 units. Holding Special makes her retreat back and up instead, and in the air she does a short dash."
+  },
+  "Up Special": {
+   "alt": "Supra Rage",
+   "desc": "Her recovery. She rises with sword hits of 2% each and can grab the ledge from it."
+  },
+  "Down Special": {
+   "alt": "Sickle Storm (ground) / Crescent Saber (air)",
+   "desc": "On the ground a spinning blade travels along the floor for 12%: a tap sends it away from her, holding Special starts it farther ahead and brings it back. In the air she swings a sword downward for 12%, sending straight down."
+  },
+  "Grab": {
+   "desc": "Standing, dash and pivot grabs. The dash grab keeps her dash speed for a few frames."
+  },
+  "Pummel": {
+   "desc": "A 3% slash."
+  },
+  "Forward Throw": {
+   "desc": "Two sword hits of 5% and 6%, then a 1% throw."
+  },
+  "Back Throw": {
+   "desc": "A 10% sword hit, then a 2% throw."
+  },
+  "Up Throw": {
+   "desc": "A 12% upward sword hit, then a 1% throw."
+  },
+  "Down Throw": {
+   "desc": "Drops the opponent to the floor with no damage, then stabs with swords. Tests measured 8.3 to 11.6% from the follow-up stabs."
+  },
+  "Up Taunt": {
+   "desc": "Shows a hologram."
+  },
+  "Down Taunt": {
+   "desc": "A long taunt with a hands-clasped hold. Nu says \"Ragna!\"; Lambda-11 has her own line."
+  },
+  "Final Smash": {
+   "alt": "Sword of Destruction",
+   "desc": "She lunges forward; a hit deals 17% and holds the opponent for a slash. Then 14 red swords rain down at 1.5% each and a large sword launches for 20%, about 56% in total. A missed lunge ends the move."
+  }
+ },
+ "tech": [
+  {
+   "title": "Sword Summoner chains",
+   "points": [
+    "The follow-up sword comes out by itself after the opener, on a hit or after a miss.",
+    "After a miss the follow-up starts only when the opener's hitbox has ended, and fires the four swords of a full chain.",
+    "On contact, holding Special with forward, back or down selects a different follow-up; back is relative to the way she faces.",
+    "Pressing Attack and Special together with the stick centred gives the low opener.",
+    "Neutral and down special can be B-reversed, and in the air they keep her sideways speed."
+   ]
+  },
+  {
+   "title": "Spike Chaser",
+   "points": [
+    "At 100% damage or more her ledge attack becomes Spike Chaser: four swords in a row, 11% each.",
+    "Below 100% the ledge attack is a single 8% hit."
+   ]
+  },
+  {
+   "title": "Gravity Seed field",
+   "points": [
+    "The field lasts 230 ticks and stays out after her strike ends.",
+    "It pulls opponents to its centre with no damage, including opponents holding shield.",
+    "She can attack while the field is out; Sickle Storm hit an opponent held in it in testing."
+   ]
+  },
+  {
+   "title": "Lambda-11",
+   "points": [
+    "Lambda-11 colours use the same plugin and moves as Nu-13.",
+    "She has her own name, voice bank, yellow-green sword textures and summoning circles."
+   ]
+  },
+  {
+   "title": "Movement",
+   "points": [
+    "Wavedash, waveland, ledgedash and shield drop work for her.",
+    "Her ledgedash window follows the shape used by stock fighters of her weight, and a waveland landing lasts 10 frames.",
+    "Her run speed is 2.0 units per frame and her walk speed 1.0."
+   ]
+  }
+ ],
+ "finalMixChanges": [
+  "Neutral special follow-ups also come out after a miss; the source only gave them on a hit.",
+  "B-reverse, air momentum carry and the Attack plus Special shortcut on neutral special are Final Mix additions.",
+  "The up smash's rising sword gained its own 12% hitbox.",
+  "Back air now always sends the opponent behind her.",
+  "Down smash strikes straight after the ready pose instead of waiting for a second press.",
+  "Aerial landing lag was set to Final Mix scale (10/9/14/12/17), and universal timings such as getup, tech, ledge and air dodge intangibility are Final Mix's.",
+  "The Final Smash's closing cinematic was replaced by a sword rain with the same total damage, about 56%.",
+  "Sickle Storm's travel speed, about two units per tick, is an estimate from footage.",
+  "Attack sounds and many effects were rebuilt from BlazBlue Centralfiction; normal attacks have no voice lines.",
+  "Snake's cardboard box was removed from her taunts."
+ ]
+}
